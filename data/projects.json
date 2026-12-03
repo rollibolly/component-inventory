@@ -149,7 +149,7 @@
   {
     "id": "proj-07b5a1fb",
     "name": "Weather station with pressure",
-    "description": "ESP32 weather station with air pressure, temperature and humidity on an OLED.",
+    "description": "ESP32 weather station with air pressure, temperature and humidity on an OLED. Rebuild with a proper weather-proof housing.",
     "difficulty": "Intermediate",
     "url": "",
     "requirements": [
@@ -178,9 +178,30 @@
         "note": "MP1584 for battery power"
       }
     ],
-    "status": "done",
-    "steps": [],
-    "notes": "Built: weather-station ESP32 with BME280 (esphome/weather-station.yaml) reporting temperature, humidity and pressure to Home Assistant.",
+    "status": "planned",
+    "steps": [
+      {
+        "text": "Reflash/reuse esphome/weather-station.yaml",
+        "done": false
+      },
+      {
+        "text": "Design a ventilated radiation shield or Stevenson-screen housing (sensor shaded, away from ESP heat)",
+        "done": false
+      },
+      {
+        "text": "Print the housing in a weather-resistant material (ASA/PETG)",
+        "done": false
+      },
+      {
+        "text": "Seal the electronics box, keep the BME280 outside it on a short lead",
+        "done": false
+      },
+      {
+        "text": "Mount outdoors and check readings against the old values",
+        "done": false
+      }
+    ],
+    "notes": "Earlier version was built (ESP32 + BME280, esphome/weather-station.yaml in the home-assistant repo) but has been disassembled. The ESPHome config still exists and can be reused; this time it needs a proper housing.",
     "photo": ""
   },
   {
