@@ -209,7 +209,7 @@
         "query": "12v power supply",
         "qty": 1,
         "optional": true,
-        "note": "NOT in stock - motor supply needed"
+        "note": "motor supply (S-360-12 in stock)"
       },
       {
         "query": "lead screw",
@@ -357,7 +357,7 @@
         "query": "12v power supply",
         "qty": 1,
         "optional": true,
-        "note": "NOT in stock, depends on the load"
+        "note": "S-360-12 in stock, depends on the load"
       }
     ]
   },
@@ -432,7 +432,7 @@
       {
         "query": "raspberry pi computer",
         "qty": 1,
-        "note": "NOT in stock - camera needs a Pi"
+        "note": "BTT CB1 module in stock, but it needs a carrier board with a CSI port"
       }
     ]
   },

@@ -2061,5 +2061,871 @@
     "photo": "led-box-clear.jpg",
     "confidence": "low",
     "added": "2026-12-03"
+  },
+  {
+    "id": "item-0b024776",
+    "name": "BigTreeTech CB1 compute module",
+    "category": "Microcontroller",
+    "quantity": 1,
+    "description": "Small Linux compute module (BTT CB1 V2.2) with Kingston RAM and a WiFi chip, for running Klipper",
+    "location": "3D printer parts",
+    "notes": "Needs a carrier board (e.g. BTT Pi/Manta) to be used. Could take the place of a Raspberry Pi for camera and Klipper projects.",
+    "source": "",
+    "tags": [
+      "btt",
+      "cb1",
+      "klipper",
+      "linux",
+      "computer",
+      "raspberry pi alternative",
+      "3d printer"
+    ],
+    "specs": {
+      "model": "BTT CB1 V2.2",
+      "soc": "Allwinner H616",
+      "wifi": "2.4 GHz (BTT module)",
+      "use": "Klipper host for 3D printers"
+    },
+    "photo": "btt-cb1-module.jpg",
+    "confidence": "high",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-373b4192",
+    "name": "Creality3D mainboard V1.1.4",
+    "category": "Module",
+    "quantity": 1,
+    "description": "Original Ender-3 style 8-bit mainboard with 4 stepper drivers and screw terminals",
+    "location": "3D printer parts",
+    "notes": "Has 4 soldered stepper drivers, so it can run 3 axes + extruder. Check the input voltage selector before powering.",
+    "source": "",
+    "tags": [
+      "creality",
+      "ender",
+      "mainboard",
+      "3d printer",
+      "stepper driver",
+      "marlin"
+    ],
+    "specs": {
+      "model": "Creality3D V1.1.4",
+      "drivers": "4 x A4988-style, soldered",
+      "mcu": "ATmega1284P (assumed)",
+      "usb": "mini-USB",
+      "power": "12/24 V (check the voltage on the label)"
+    },
+    "photo": "creality-board-v114.jpg",
+    "confidence": "high",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-07c663d0",
+    "name": "Ender display (4.3 in knob screen)",
+    "category": "Display",
+    "quantity": 1,
+    "description": "Black Ender-branded screen housing with a click knob, LCD controller for a Creality printer",
+    "location": "3D printer parts",
+    "notes": "Model not visible (looks like the Ender-3 V2 style display), check the back.",
+    "source": "",
+    "tags": [
+      "ender",
+      "display",
+      "lcd",
+      "creality",
+      "3d printer",
+      "knob"
+    ],
+    "specs": {
+      "type": "printer controller display",
+      "input": "rotary knob",
+      "brand": "Creality Ender"
+    },
+    "photo": "ender-display.jpg",
+    "confidence": "medium",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-887c51d2",
+    "name": "LCD 12864 controller board (Creality)",
+    "category": "Display",
+    "quantity": 1,
+    "description": "Green LCD 12864 ESD4K board with the EXP1/EXP2 headers, rear of a printer display",
+    "location": "3D printer parts",
+    "notes": "This is the back of the board only. Screen and encoder status unknown.",
+    "source": "",
+    "tags": [
+      "lcd",
+      "12864",
+      "creality",
+      "3d printer",
+      "display",
+      "buzzer"
+    ],
+    "specs": {
+      "type": "graphic LCD 128x64",
+      "board": "12864ZW-10",
+      "connectors": "EXP1, EXP2",
+      "extras": "buzzer"
+    },
+    "photo": "lcd-12864-board.jpg",
+    "confidence": "high",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-81a1378f",
+    "name": "Printer endstop module with mount (X axis)",
+    "category": "Switch",
+    "quantity": 1,
+    "description": "Microswitch endstop on a small PCB with a JST connector, mounted on a black plastic bracket with two T-nuts",
+    "location": "3D printer parts",
+    "notes": "Looks like the Ender-3 X-axis endstop bracket.",
+    "source": "",
+    "tags": [
+      "endstop",
+      "limit switch",
+      "microswitch",
+      "3d printer",
+      "switch"
+    ],
+    "specs": {
+      "type": "mechanical endstop",
+      "connector": "JST (2-pin)",
+      "mount": "black plastic bracket with T-nuts"
+    },
+    "photo": "endstop-x-axis.jpg",
+    "confidence": "medium",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-705a17da",
+    "name": "Triangle accelerometer board with cable",
+    "category": "Sensor",
+    "quantity": 1,
+    "description": "Small black triangular PCB with an 8-pin JST connector and a long multi-colour cable, probably an ADXL345-style board for input shaping",
+    "location": "3D printer parts",
+    "notes": "Chip marking is too small to read. Check the board against ADXL345 or LIS2DW pinouts before connecting.",
+    "source": "",
+    "tags": [
+      "accelerometer",
+      "adxl345",
+      "klipper",
+      "input shaper",
+      "sensor",
+      "3d printer",
+      "vibration"
+    ],
+    "specs": {
+      "type": "accelerometer (assumed)",
+      "interface": "SPI (CS, SCK, SDA, SDO labels)",
+      "use": "Klipper input shaper"
+    },
+    "photo": "accelerometer-triangle-board.jpg",
+    "confidence": "medium",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-5f229dc2",
+    "name": "V6-style hotend with heater block",
+    "category": "Mechanical",
+    "quantity": 1,
+    "description": "Aluminium finned heatsink with heat break and an orange silicone-sock heater block, plus a separate black coupler piece",
+    "location": "3D printer parts",
+    "notes": "No heater cartridge or thermistor visible in the photo, and nozzle not seen.",
+    "source": "",
+    "tags": [
+      "hotend",
+      "3d printer",
+      "v6",
+      "extruder",
+      "heater block",
+      "heatsink"
+    ],
+    "specs": {
+      "type": "V6-style hotend (assumed)",
+      "parts": "heatsink, heat break, heater block in silicone sock, black coupler"
+    },
+    "photo": "hotend-v6-style.jpg",
+    "confidence": "medium",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-cd0f898a",
+    "name": "Red printed housing with PTFE tube and connector",
+    "category": "Module",
+    "quantity": 1,
+    "description": "3D-printed red case with a clear PTFE tube on a blue push-fit collet and a black connector",
+    "location": "3D printer parts",
+    "notes": "Cannot tell its function from the photo (maybe a filament sensor or a toolhead part). Open it up to check.",
+    "source": "",
+    "tags": [
+      "ptfe",
+      "filament",
+      "sensor",
+      "3d printer",
+      "extruder"
+    ],
+    "specs": {
+      "housing": "3D-printed (red)",
+      "tube": "PTFE with push-fit collet",
+      "connector": "black plug-in header"
+    },
+    "photo": "red-printed-housing.jpg",
+    "confidence": "low",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-9949cb4a",
+    "name": "30 mm fan 24 V",
+    "category": "Fan",
+    "quantity": 2,
+    "description": "Small brushless fans with blue label (pengda Technology), 24 V",
+    "location": "3D printer parts",
+    "notes": "Two small fans in the photo. Voltage read from the label, current not readable.",
+    "source": "",
+    "tags": [
+      "fan",
+      "30mm",
+      "24v",
+      "cooling",
+      "3d printer"
+    ],
+    "specs": {
+      "size": "30 x 30 mm",
+      "voltage": "24 V DC",
+      "type": "axial brushless",
+      "connector": "2-pin"
+    },
+    "photo": "fan-30mm-24v.jpg",
+    "confidence": "medium",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-33cd3124",
+    "name": "40 mm Creality fan 24 V",
+    "category": "Fan",
+    "quantity": 1,
+    "description": "Creality DC brushless fan, 24 V, with red/black leads",
+    "location": "3D printer parts",
+    "notes": "",
+    "source": "",
+    "tags": [
+      "fan",
+      "40mm",
+      "24v",
+      "creality",
+      "cooling",
+      "3d printer"
+    ],
+    "specs": {
+      "size": "40 x 40 mm",
+      "voltage": "24 V DC",
+      "type": "axial brushless"
+    },
+    "photo": "fan-40mm-creality.jpg",
+    "confidence": "high",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-d6425c39",
+    "name": "40 mm GDSTIME fan 24 V",
+    "category": "Fan",
+    "quantity": 2,
+    "description": "Two GDSTIME brushless fans, ball bearing, one slim 0.05 A and one 0.14 A",
+    "location": "3D printer parts",
+    "notes": "One of each current rating.",
+    "source": "",
+    "tags": [
+      "fan",
+      "40mm",
+      "24v",
+      "gdstime",
+      "cooling",
+      "3d printer"
+    ],
+    "specs": {
+      "size": "40 mm",
+      "voltage": "24 V DC",
+      "current": "0.05 A and 0.14 A",
+      "bearing": "dual ball"
+    },
+    "photo": "fan-40mm-gdstime.jpg",
+    "confidence": "high",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-dccd3d61",
+    "name": "5015 blower fan 24 V",
+    "category": "Fan",
+    "quantity": 3,
+    "description": "50x15 mm radial blower fans: two DOCENG FW245015-DD (24 V 0.17 A) plus one more with a blue label",
+    "location": "3D printer parts",
+    "notes": "The third blower (blue label, hobbymarket.ro tag on the wire) is assumed to be the same rating, check its label.",
+    "source": "",
+    "tags": [
+      "blower",
+      "fan",
+      "5015",
+      "24v",
+      "cooling",
+      "3d printer"
+    ],
+    "specs": {
+      "size": "50 x 15 mm blower",
+      "voltage": "24 V DC",
+      "current": "0.17 A (DOCENG)"
+    },
+    "photo": "blower-5015-doceng.jpg",
+    "confidence": "high",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-a6bdf4e5",
+    "name": "Brass shaft couplers with thin threaded rods",
+    "category": "Mechanical",
+    "quantity": 5,
+    "description": "Bag with five brass connectors for motor shafts (set screws, different bores) and six thin threaded rods",
+    "location": "",
+    "notes": "Bores not measured. Rods count (6) from the photo.",
+    "source": "",
+    "tags": [
+      "coupler",
+      "brass",
+      "shaft",
+      "motor",
+      "threaded rod",
+      "mechanical"
+    ],
+    "specs": {
+      "couplers": "5 brass, assorted bore",
+      "rods": "6 thin threaded, probably M3 (not measured)"
+    },
+    "photo": "brass-couplers-rods.jpg",
+    "confidence": "medium",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-fc3798d9",
+    "name": "Rigid shaft coupler 5-5 mm (blue)",
+    "category": "Mechanical",
+    "quantity": 1,
+    "description": "Blue aluminium rigid coupling, 5 to 5 mm, in its bag with label",
+    "location": "",
+    "notes": "A spare, in addition to the one fitted on the NEMA 17.",
+    "source": "",
+    "tags": [
+      "coupler",
+      "shaft",
+      "stepper",
+      "mechanical",
+      "5mm"
+    ],
+    "specs": {
+      "type": "rigid coupler",
+      "bore": "5 mm to 5 mm",
+      "color": "blue"
+    },
+    "photo": "coupler-blue-5-5mm.jpg",
+    "confidence": "high",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-bac66178",
+    "name": "12 V 30 A power supply (S-360-12)",
+    "category": "Power",
+    "quantity": 1,
+    "description": "Metal-case mains power supply 360 W, label S-360-12 AC 220 V in, 12 V DC 30 A out",
+    "location": "",
+    "notes": "Mains voltage. Great for LED strips, steppers and pumps. Mind the exposed terminals.",
+    "source": "",
+    "tags": [
+      "power supply",
+      "12v",
+      "psu",
+      "mains",
+      "switching",
+      "360w"
+    ],
+    "specs": {
+      "model": "S-360-12",
+      "input": "220 V AC +-20% 50/60 Hz",
+      "output": "12 V DC 30 A",
+      "power": "360 W"
+    },
+    "photo": "psu-12v-30a-s360.jpg",
+    "confidence": "high",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-1c2787e7",
+    "name": "Plastic cable drag chain (long)",
+    "category": "Mechanical",
+    "quantity": 1,
+    "description": "Black cable chain, many links, about a metre or more long",
+    "location": "",
+    "notes": "Measure link size and total length before choosing a project.",
+    "source": "",
+    "tags": [
+      "cable chain",
+      "drag chain",
+      "cable carrier",
+      "mechanical",
+      "3d printer",
+      "cnc"
+    ],
+    "specs": {
+      "type": "drag chain / cable carrier",
+      "material": "plastic",
+      "length": "about 1 m (estimate)",
+      "inner size": "not measured"
+    },
+    "photo": "cable-chain.jpg",
+    "confidence": "medium",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-4cc97e98",
+    "name": "Resistor kit 600 pcs (Optimus Digital)",
+    "category": "Resistor",
+    "quantity": 600,
+    "description": "Boxed assortment of metal film resistors with colour-code chart, 600 pieces",
+    "location": "",
+    "notes": "Quantity taken from the box label. Values are not listed in the photo, check the sleeves.",
+    "source": "Optimus Digital",
+    "tags": [
+      "resistor",
+      "kit",
+      "assortment",
+      "metal film",
+      "optimus digital",
+      "through-hole"
+    ],
+    "specs": {
+      "type": "metal film",
+      "count": "600 (per box, unopened count assumed)",
+      "extras": "bonus photoresistor, thermistor and LEDs listed on the box"
+    },
+    "photo": "resistor-kit-600.jpg",
+    "confidence": "high",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-47904f19",
+    "name": "Taped metal film resistors (bundle)",
+    "category": "Resistor",
+    "quantity": 300,
+    "description": "Several taped strips of blue metal film resistors with a colour-code chart sticker",
+    "location": "",
+    "notes": "Count is an estimate from the photo. Values unknown, read the bands or the pen note on the tape.",
+    "source": "",
+    "tags": [
+      "resistor",
+      "metal film",
+      "taped",
+      "through-hole"
+    ],
+    "specs": {
+      "type": "metal film",
+      "value": "not visible (handwritten note on the tape)",
+      "count": "about 300 (very rough)"
+    },
+    "photo": "resistors-taped-bundle.jpg",
+    "confidence": "low",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-2b0329cd",
+    "name": "Servo horns and screws (bag)",
+    "category": "Mechanical",
+    "quantity": 1,
+    "description": "Bag with black servo horns (star, cross, disc, arms) and small screws and bushings",
+    "location": "",
+    "notes": "Likely the accessory bag from an MG996R-class servo.",
+    "source": "",
+    "tags": [
+      "servo",
+      "horn",
+      "mechanical",
+      "accessories"
+    ],
+    "specs": {
+      "contents": "servo horns of several shapes, screws, bushings"
+    },
+    "photo": "servo-horns-bag.jpg",
+    "confidence": "medium",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-63e6fc29",
+    "name": "Breadboard 400 points (half size)",
+    "category": "Module",
+    "quantity": 2,
+    "description": "Two white solderless breadboards with power rails on both sides",
+    "location": "",
+    "notes": "Point count judged from the column count.",
+    "source": "",
+    "tags": [
+      "breadboard",
+      "prototyping",
+      "solderless"
+    ],
+    "specs": {
+      "size": "half size, about 30 columns",
+      "tie points": "400 (estimate)"
+    },
+    "photo": "breadboards-400.jpg",
+    "confidence": "medium",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-8055afaf",
+    "name": "GT2 20-tooth pulley (6 mm belt)",
+    "category": "Mechanical",
+    "quantity": 1,
+    "description": "Black GT2 pulley in a bag, label '2GT 20T P5 6W Pulley'",
+    "location": "",
+    "notes": "Label reads P5 = 5 mm bore, 6W = 6 mm belt. Maybe 1 or 2 pieces in the bag.",
+    "source": "",
+    "tags": [
+      "gt2",
+      "pulley",
+      "belt",
+      "3d printer",
+      "timing",
+      "mechanical"
+    ],
+    "specs": {
+      "profile": "GT2 (2GT)",
+      "teeth": "20",
+      "belt width": "6 mm",
+      "bore": "5 mm (label P5)"
+    },
+    "photo": "pulley-gt2-20t.jpg",
+    "confidence": "high",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-9388f3e6",
+    "name": "M3 screws and small hardware (labelled bags)",
+    "category": "Fasteners",
+    "quantity": 1,
+    "description": "About 20 small labelled bags: M3 screws in several lengths, nuts, washers, T-nuts, GT2 pulley",
+    "location": "3D printer parts",
+    "notes": "Counted as 1 set, the individual pieces are not counted. Sizes read from the bag labels.",
+    "source": "",
+    "tags": [
+      "m3",
+      "screw",
+      "bolt",
+      "nut",
+      "washer",
+      "shcs",
+      "bhcs",
+      "fhcs",
+      "t-nut",
+      "hammer nut",
+      "m3x6",
+      "m3x8",
+      "m3x10",
+      "m3x12",
+      "m3x16",
+      "m3x18",
+      "m3x25",
+      "hardware",
+      "3d printer"
+    ],
+    "specs": {
+      "M3 SHCS (socket head)": "M3x6, M3x16, M3x25",
+      "M3 BHCS (button head)": "M3x4, M3x8 (2 bags), M3x10, M3x12, M3x16 (2 bags), M3x18",
+      "M3 FHCS (flat head)": "M3x6, M3x10",
+      "other": "M3 hammer-head T-nuts, M3 hex nuts, M3 washers, M4x6 BHCS, M2x10 self-tapping screws",
+      "bags": "one per size"
+    },
+    "photo": "hw-m3-bags.jpg",
+    "confidence": "high",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-4448b104",
+    "name": "Brass heat-set threaded inserts (M2, M2.5, M3, M5)",
+    "category": "Fasteners",
+    "quantity": 1,
+    "description": "Several compartments of brass inserts for plastic: M5x9.5, M3x5.7, M2x3.0, M2.5",
+    "location": "3D printer parts",
+    "notes": "Counted as 1 set, the individual pieces are not counted. Roughly 50-200 per size.",
+    "source": "",
+    "tags": [
+      "insert",
+      "heat-set",
+      "threaded insert",
+      "brass",
+      "m3",
+      "m5",
+      "m2",
+      "hardware",
+      "3d printing"
+    ],
+    "specs": {
+      "M5": "M5 x 9.5",
+      "M3": "M3 x 5.7",
+      "M2": "M2 x 3.0",
+      "M2.5": "M2.5 (compartment labelled)"
+    },
+    "photo": "hw-inserts-brass.jpg",
+    "confidence": "high",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-6ccd9f8e",
+    "name": "M3 socket head screws (assorted lengths, organizer)",
+    "category": "Fasteners",
+    "quantity": 1,
+    "description": "Compartments labelled M3 16mm, M3x12 SHCS, M3x20 SHCS, in black and stainless",
+    "location": "3D printer parts",
+    "notes": "Counted as 1 set, the individual pieces are not counted.",
+    "source": "",
+    "tags": [
+      "m3",
+      "shcs",
+      "socket head",
+      "screw",
+      "m3x12",
+      "m3x16",
+      "m3x20",
+      "hardware"
+    ],
+    "specs": {
+      "M3 SHCS": "M3x12, M3x16, M3x20",
+      "finish": "black and stainless"
+    },
+    "photo": "hw-m3-socket-screws.jpg",
+    "confidence": "high",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-74fd404c",
+    "name": "M3 T-nuts (bag HNTA3-3)",
+    "category": "Fasteners",
+    "quantity": 1,
+    "description": "Bag of M3 drop-in T-nuts for aluminium profile, label M3 T-nut HNTA3-3",
+    "location": "3D printer parts",
+    "notes": "Quantity not counted.",
+    "source": "",
+    "tags": [
+      "t-nut",
+      "m3",
+      "slot nut",
+      "aluminium profile",
+      "hardware"
+    ],
+    "specs": {
+      "thread": "M3",
+      "type": "T-nut",
+      "label": "HNTA3-3"
+    },
+    "photo": "hw-tnut-bag.jpg",
+    "confidence": "medium",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-e834be71",
+    "name": "Long M3 and M5 screws (organizer)",
+    "category": "Fasteners",
+    "quantity": 1,
+    "description": "Compartments labelled M3x50, M3x40, M3x30 SHCS, M5x40 SHCS, M5x30 BHCS, plus T-nuts",
+    "location": "3D printer parts",
+    "notes": "Counted as 1 set, the individual pieces are not counted.",
+    "source": "",
+    "tags": [
+      "m3",
+      "m5",
+      "shcs",
+      "bhcs",
+      "screw",
+      "m3x30",
+      "m3x40",
+      "m3x50",
+      "m5x30",
+      "m5x40",
+      "hardware"
+    ],
+    "specs": {
+      "M3 SHCS": "M3x30, M3x40, M3x50",
+      "M5": "M5x30 BHCS, M5x40 SHCS",
+      "other": "T-slot nuts"
+    },
+    "photo": "hw-long-screws.jpg",
+    "confidence": "high",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-095c8978",
+    "name": "Wood screws, plastic fasteners and misc hardware (organizer)",
+    "category": "Fasteners",
+    "quantity": 1,
+    "description": "Organizer with wood/chipboard screws, white plastic clips and spacers, brown shelf pins, nylon bolts and misc parts",
+    "location": "",
+    "notes": "Counted as 1 set, the individual pieces are not counted. Sizes not labelled.",
+    "source": "",
+    "tags": [
+      "wood screw",
+      "plastic",
+      "spacer",
+      "hardware",
+      "assortment"
+    ],
+    "specs": {
+      "contents": "wood screws, plastic cable clips, nylon spacers, shelf support pins, small bolts"
+    },
+    "photo": "hw-misc-organizer.jpg",
+    "confidence": "low",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-b61cde43",
+    "name": "Zinc nuts, bolts and washers (organizer)",
+    "category": "Fasteners",
+    "quantity": 1,
+    "description": "Large organizer with zinc-plated machine screws, nuts, flat and spring washers, nylon bolts",
+    "location": "",
+    "notes": "Counted as 1 set, the individual pieces are not counted. Measure to find sizes.",
+    "source": "",
+    "tags": [
+      "nut",
+      "bolt",
+      "washer",
+      "machine screw",
+      "zinc",
+      "hardware",
+      "assortment"
+    ],
+    "specs": {
+      "contents": "hex nuts, machine screws, washers, nylon bolts",
+      "finish": "zinc plated",
+      "sizes": "not labelled (looks like M4-M6)"
+    },
+    "photo": "hw-zinc-organizer.jpg",
+    "confidence": "medium",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-4b427e0c",
+    "name": "Aluminium profile hardware (T-nuts, brackets, bolts)",
+    "category": "Fasteners",
+    "quantity": 1,
+    "description": "Organizer with T-slot nuts, corner brackets, T-bolts, hex nuts, socket screws, black spacers and flanged washers",
+    "location": "",
+    "notes": "Counted as 1 set, the individual pieces are not counted. Profile series (2020/3030) not confirmed.",
+    "source": "",
+    "tags": [
+      "t-slot",
+      "2020",
+      "profile",
+      "bracket",
+      "t-nut",
+      "bolt",
+      "hardware",
+      "v-slot"
+    ],
+    "specs": {
+      "contents": "T-slot nuts, corner brackets, T-bolts, M5 hex nuts, socket head and button head screws, black spacers"
+    },
+    "photo": "hw-profile-2020.jpg",
+    "confidence": "medium",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-5bbf70a6",
+    "name": "Small shielded ball bearings (organizer)",
+    "category": "Mechanical",
+    "quantity": 7,
+    "description": "Small metal-shielded bearings in an organizer compartment, some in the next bin",
+    "location": "",
+    "notes": "Count is an estimate from the photo. Measure bore and outer size.",
+    "source": "",
+    "tags": [
+      "bearing",
+      "shielded",
+      "small",
+      "623",
+      "625",
+      "mechanical"
+    ],
+    "specs": {
+      "type": "deep groove, metal shield",
+      "size": "not measured (small, 623/625 range)"
+    },
+    "photo": "bearings-small-shielded.jpg",
+    "confidence": "low",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-2ad99bde",
+    "name": "JST connector housings (white, 2-5 pin)",
+    "category": "Connector",
+    "quantity": 150,
+    "description": "Many white connector housings in several pin counts, sorted by pin number",
+    "location": "",
+    "notes": "Count is an estimate from the photo. Check pitch (XH 2.54 mm or PH 2.0 mm) before ordering crimp pins.",
+    "source": "",
+    "tags": [
+      "jst",
+      "connector",
+      "housing",
+      "xh",
+      "crimp",
+      "wire"
+    ],
+    "specs": {
+      "type": "JST-XH style (assumed, 2.54 mm)",
+      "pin counts": "2 to 5 (judged from the compartments)"
+    },
+    "photo": "jst-housings.jpg",
+    "confidence": "medium",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-47add639",
+    "name": "Crimp terminals for JST connectors",
+    "category": "Connector",
+    "quantity": 300,
+    "description": "Two compartments of loose crimp pins for the white housings",
+    "location": "",
+    "notes": "Count is an estimate from the photo.",
+    "source": "",
+    "tags": [
+      "crimp",
+      "terminal",
+      "jst",
+      "connector"
+    ],
+    "specs": {
+      "type": "crimp pins",
+      "for": "JST-XH style housings (assumed)"
+    },
+    "photo": "jst-crimps.jpg",
+    "confidence": "medium",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-6c237771",
+    "name": "Black hex nuts (three bins)",
+    "category": "Fasteners",
+    "quantity": 150,
+    "description": "Three compartments full of black nuts",
+    "location": "",
+    "notes": "Count is an estimate from the photo. Measure to identify sizes.",
+    "source": "",
+    "tags": [
+      "nut",
+      "black",
+      "hardware"
+    ],
+    "specs": {
+      "finish": "black",
+      "sizes": "unknown, probably three different sizes"
+    },
+    "photo": "black-nuts.jpg",
+    "confidence": "low",
+    "added": "2026-12-03"
   }
 ]
