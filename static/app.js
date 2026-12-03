@@ -9,7 +9,18 @@ const toast = msg => { const t = $('#toast'); t.textContent = msg; t.classList.a
 const ICONS = { led: '💡', micro: '🧠', motor: '⚙️', servo: '🦾', sensor: '📡', resistor: '〰️', capacitor: '🔋', display: '🖥️', wire: '🧵', switch: '🔘', battery: '🔋', transistor: '🔻' };
 const icon = c => { const k = Object.keys(ICONS).find(k => (c || '').toLowerCase().includes(k)); return k ? ICONS[k] : '🔧'; };
 
-let items = [], cat = '', timer;
+let items = [], cat = '', timer, reviewOnly = false;
+const CONF = { high: 'High confidence', medium: 'Medium – please verify', low: 'Low – needs checking' };
+const confBadge = c => c ? `<span class="conf ${c}" title="Identification confidence">${CONF[c]}</span>` : '';
+function openLightbox(src, caption) {
+  $('#lbImg').src = src; $('#lbCap').innerHTML = `${esc(caption)} <a href="${esc(src)}" target="_blank" rel="noopener">open in new tab ↗</a>`;
+  if (!$('#lightbox').open) $('#lightbox').showModal();
+}
+const closeLightbox = () => $('#lightbox').close();
+$('#lightbox').addEventListener('close', () => $('#lbImg').removeAttribute('src'));
+$('#lightbox').onclick = e => { if (e.target.tagName !== 'A') closeLightbox(); };
+$('#itemPhotoPrev').onclick = () => openLightbox($('#itemPhotoPrev').src, editing?.name || 'Photo');
+$('#reviewBtn').onclick = () => { reviewOnly = !reviewOnly; $('#reviewBtn').classList.toggle('on', reviewOnly); renderItems(); };
 let editing = null, editingProj = null, pendingPhoto = null;
 
 // ---------- tabs
@@ -28,6 +39,7 @@ async function loadItems() {
 }
 async function loadMeta() {
   const m = await api('/api/meta');
+  $('#reviewBtn').textContent = m.review ? `⚠ Needs review (${m.review})` : '⚠ Needs review';
   $('#stats').textContent = `${m.count} part types · ${m.units} pieces`;
   $('#catFilter').innerHTML = '<option value="">All categories</option>' + m.categories.map(c => `<option ${c === cat ? 'selected' : ''}>${esc(c)}</option>`).join('');
   $('#catList').innerHTML = m.categories.map(c => `<option value="${esc(c)}">`).join('');
@@ -35,16 +47,22 @@ async function loadMeta() {
   document.querySelectorAll('.chip').forEach(c => c.onclick = () => { cat = cat === c.dataset.c ? '' : c.dataset.c; loadMeta(); loadItems(); });
 }
 function renderItems() {
+  const shown = reviewOnly ? items.filter(i => i.confidence === 'low' || i.confidence === 'medium') : items;
+  const all = items; items = shown;
+  try { renderCards(); } finally { items = all; }
+}
+function renderCards() {
   if (!items.length) {
     $('#items').innerHTML = `<div class="empty">Nothing found.<br>Add parts with “＋ Add part”, or show Claude a photo of a component.</div>`;
     return;
   }
   $('#items').innerHTML = items.map(i => `
-    <div class="card click" data-id="${i.id}">
+    <div class="card click ${i.confidence ? 'c-' + i.confidence : ''}" data-id="${i.id}">
       <div class="top">
-        ${i.photo ? `<img src="/photos/${esc(i.photo)}" alt="">` : `<div class="ph">${icon(i.category)}</div>`}
+        ${i.photo ? `<img class="zoomable" src="/photos/${esc(i.photo)}" alt="${esc(i.name)}" title="Click to enlarge">` : `<div class="ph">${icon(i.category)}</div>`}
         <div><div class="cat">${esc(i.category || 'Uncategorised')}</div><h3>${esc(i.name)}</h3></div>
       </div>
+      ${confBadge(i.confidence)}
       ${i.description ? `<div class="muted">${esc(i.description)}</div>` : ''}
       <div class="specs">${Object.entries(i.specs || {}).map(([k, v]) => `<span class="tag">${esc(k)}: ${esc(v)}</span>`).join('')}</div>
       ${i.location ? `<div class="muted">📍 ${esc(i.location)}</div>` : ''}
@@ -55,10 +73,16 @@ function renderItems() {
   document.querySelectorAll('#items .card').forEach(card => {
     const item = items.find(i => i.id === card.dataset.id);
     card.onclick = () => openItem(item);
+    const im = card.querySelector('img.zoomable');
+    if (im) im.onclick = e => { e.stopPropagation(); openLightbox(im.src, item.name); };
     card.querySelectorAll('.qty button').forEach(b => b.onclick = async e => {
       e.stopPropagation();
-      await api('/api/items/' + item.id, 'PUT', { quantity: Math.max(0, item.quantity + +b.dataset.d) });
-      loadItems(); loadMeta();
+      // update immediately so fast repeated clicks are not lost, then persist
+      item.quantity = Math.max(0, item.quantity + +b.dataset.d);
+      card.querySelector('.qty b').textContent = item.quantity;
+      card.querySelector('.qty').classList.toggle('low', item.quantity === 0);
+      try { await api('/api/items/' + item.id, 'PUT', { quantity: item.quantity }); loadMeta(); }
+      catch (err) { toast('Could not save: ' + err.message); loadItems(); }
     });
   });
 }
@@ -71,7 +95,7 @@ function openItem(item) {
   const f = $('#itemForm');
   $('#itemTitle').textContent = item ? 'Edit part' : 'Add part';
   $('#itemDelete').hidden = !item;
-  f.name.value = item?.name ?? ''; f.category.value = item?.category ?? ''; f.quantity.value = item?.quantity ?? 1;
+  f.name.value = item?.name ?? ''; f.confidence.value = item?.confidence ?? ''; f.category.value = item?.category ?? ''; f.quantity.value = item?.quantity ?? 1;
   f.description.value = item?.description ?? ''; f.location.value = item?.location ?? '';
   f.notes.value = item?.notes ?? ''; f.tags.value = (item?.tags ?? []).join(', ');
   f.specs.value = Object.entries(item?.specs ?? {}).map(([k, v]) => `${k}: ${v}`).join('\n');
@@ -90,7 +114,7 @@ $('#itemForm').addEventListener('submit', async e => {
   const f = e.target;
   const specs = {};
   f.specs.value.split('\n').forEach(l => { const [k, ...v] = l.split(':'); if (k.trim() && v.length) specs[k.trim()] = v.join(':').trim(); });
-  const body = { name: f.name.value, category: f.category.value, quantity: f.quantity.value, description: f.description.value,
+  const body = { name: f.name.value, confidence: f.confidence.value, category: f.category.value, quantity: f.quantity.value, description: f.description.value,
     location: f.location.value, notes: f.notes.value, tags: f.tags.value, specs };
   const saved = editing ? await api('/api/items/' + editing.id, 'PUT', body) : await api('/api/items', 'POST', body);
   if (pendingPhoto) await api(`/api/items/${saved.id}/photo`, 'POST', pendingPhoto);

@@ -37,7 +37,7 @@ def new_id(prefix):
 
 
 def tokens(s):
-    return [t for t in re.split(r"[^a-z0-9.+#-]+", str(s).lower()) if t]
+    return [t for t in re.split(r"[^\w.+#-]+", str(s).lower()) if t]
 
 
 def haystack(item):
@@ -50,7 +50,7 @@ def haystack(item):
 def matches(item, query):
     h = haystack(item)
     # each keyword must start a word, so "led" matches "LED" but not "controlled"
-    return all(re.search(r"(?<![a-z0-9])" + re.escape(t), h) for t in tokens(query))
+    return all(re.search(r"(?<!\w)" + re.escape(t), h) for t in tokens(query))
 
 
 def analyse_project(project, items):
@@ -89,7 +89,26 @@ class Handler(BaseHTTPRequestHandler):
 
     def read_json(self):
         n = int(self.headers.get("Content-Length") or 0)
-        return json.loads(self.rfile.read(n) or b"{}") if n else {}
+        data = json.loads(self.rfile.read(n) or b"{}") if n else {}
+        if not isinstance(data, dict):
+            raise ValueError("JSON body must be an object")
+        return data
+
+    def handle_one_request(self):
+        # Never drop the connection: turn any error into a clean JSON response.
+        try:
+            super().handle_one_request()
+        except (BrokenPipeError, ConnectionResetError):
+            pass
+
+    def dispatch(self, fn):
+        try:
+            fn()
+        except (ValueError, TypeError, KeyError) as e:  # bad client input (incl. invalid JSON)
+            self.send_json({"error": f"bad request: {e}"}, 400)
+        except Exception as e:  # noqa: BLE001 - e.g. corrupt data file
+            print("ERROR", self.path, repr(e), file=sys.stderr)
+            self.send_json({"error": f"server error: {e}"}, 500)
 
     def send_file(self, path):
         if not path.is_file():
@@ -104,6 +123,9 @@ class Handler(BaseHTTPRequestHandler):
 
     # ---- routing
     def do_GET(self):
+        self.dispatch(self._get)
+
+    def _get(self):
         u = urlparse(self.path)
         path = unquote(u.path)
         q = parse_qs(u.query)
@@ -127,7 +149,8 @@ class Handler(BaseHTTPRequestHandler):
             items = load("inventory.json")
             cats = sorted({i.get("category", "") for i in items if i.get("category")})
             return self.send_json({"categories": cats, "count": len(items),
-                                   "units": sum(int(i.get("quantity", 0) or 0) for i in items)})
+                                   "units": sum(int(i.get("quantity", 0) or 0) for i in items),
+                                   "review": sum(1 for i in items if i.get("confidence") in ("low", "medium"))})
         if path.startswith("/photos/"):
             f = (PHOTOS / path[len("/photos/"):]).resolve()
             if PHOTOS.resolve() not in f.parents:
@@ -140,6 +163,9 @@ class Handler(BaseHTTPRequestHandler):
         return self.send_file(f)
 
     def do_POST(self):
+        self.dispatch(self._post)
+
+    def _post(self):
         path = urlparse(self.path).path
         body = self.read_json()
         with LOCK:
@@ -176,6 +202,9 @@ class Handler(BaseHTTPRequestHandler):
         return self.send_json({"error": "not found"}, 404)
 
     def do_PUT(self):
+        self.dispatch(self._put)
+
+    def _put(self):
         path = urlparse(self.path).path
         body = self.read_json()
         with LOCK:
@@ -193,6 +222,9 @@ class Handler(BaseHTTPRequestHandler):
         return self.send_json({"error": "not found"}, 404)
 
     def do_DELETE(self):
+        self.dispatch(self._delete)
+
+    def _delete(self):
         path = urlparse(self.path).path
         with LOCK:
             for prefix, fname in (("/api/items/", "inventory.json"), ("/api/projects/", "projects.json")):
@@ -213,6 +245,9 @@ def clean_item(b, partial=False):
     for k in ("category", "description", "location", "notes", "source", "photo"):
         if k in b or not partial:
             out[k] = str(b.get(k, "") or "").strip()
+    if "confidence" in b or not partial:  # how sure the identification is: high / medium / low / "" (verified/unset)
+        c = str(b.get("confidence", "") or "").strip().lower()
+        out["confidence"] = c if c in ("high", "medium", "low") else ""
     if "quantity" in b or not partial:
         try:
             out["quantity"] = max(0, int(b.get("quantity", 1)))

@@ -9,10 +9,12 @@ When the user shows a picture of a component: identify it, then add it by either
 - editing `data/inventory.json` directly (the server re-reads files on each request).
 
 Item fields: `id` (`item-xxxxxxxx`), `name`, `category`, `quantity`, `description`, `specs` (object),
-`location`, `tags` (list), `notes`, `photo` (filename in data/photos), `added` (ISO date).
+`confidence`, `location`, `tags` (list), `notes`, `photo` (filename in data/photos), `added` (ISO date).
 Before adding, search existing items (`GET /api/items?q=...`) and bump `quantity` instead of duplicating.
 Use consistent categories: LED, Microcontroller, Motor, Servo, Sensor, Resistor, Capacitor, Display, Wire, Switch, Battery, Transistor, IC, Module, Misc.
 Put searchable words in name/specs/tags, because project requirements match by keyword.
+`confidence` = how sure the photo identification is: `high` (markings/label clearly legible), `medium` (probably right, values assumed), `low` (best guess, e.g. blurry marking). Use `""` only for parts the user verified or typed in. The UI colour-codes it (green/amber/red) and has a "Needs review" filter; say in `notes` what to verify.
+Resize new photos to max 900px (JPEG q82) and give them descriptive filenames.
 If unsure of the exact part, say so and ask rather than guess.
 
 ## Projects

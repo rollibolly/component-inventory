@@ -23,6 +23,7 @@
     <div class="toolbar">
       <input id="search" type="search" placeholder="Search parts… e.g. “red led”, “esp32”, “5v motor”" autofocus>
       <select id="catFilter"></select>
+      <button id="reviewBtn" title="Show parts whose identification is uncertain">⚠ Needs review</button>
       <button class="primary" id="addItem">＋ Add part</button>
     </div>
     <div class="chips" id="chips"></div>
@@ -49,10 +50,17 @@
   <form method="dialog" id="itemForm">
     <h2 id="itemTitle">Add part</h2>
     <div class="photoRow">
-      <img id="itemPhotoPrev" alt="" hidden>
+      <img id="itemPhotoPrev" alt="" hidden title="Click to enlarge">
       <label class="photoBtn">📷 Photo<input type="file" id="itemPhoto" accept="image/*" hidden></label>
     </div>
-    <label>Name<input name="name" required placeholder="e.g. 5mm red LED"></label>
+    <label>Name<input name="name" required pattern=".*\S.*" title="Please enter a name" placeholder="e.g. 5mm red LED"></label>
+    <label>Identification confidence
+      <select name="confidence">
+        <option value="">Verified / not applicable</option>
+        <option value="high">🟢 High – clearly identified</option>
+        <option value="medium">🟡 Medium – probably right, please verify</option>
+        <option value="low">🔴 Low – best guess, needs checking</option>
+      </select></label>
     <div class="row">
       <label>Category<input name="category" list="catList" placeholder="LED, Microcontroller, Motor…"></label>
       <label>Quantity<input name="quantity" type="number" min="0" value="1"></label>
@@ -97,6 +105,11 @@
   </form>
 </dialog>
 
+<dialog id="lightbox">
+  <button id="lbClose" aria-label="Close">✕</button>
+  <img id="lbImg" alt="">
+  <div id="lbCap"></div>
+</dialog>
 <div id="toast"></div>
 <script src="app.js"></script>
 </body>

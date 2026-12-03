@@ -20,7 +20,8 @@
     "photo": "cement-resistor-10w-10r.jpg",
     "added": "2026-12-03",
     "name": "10 ohm 10W cement resistor",
-    "category": "Resistor"
+    "category": "Resistor",
+    "confidence": "low"
   },
   {
     "id": "item-b352262e",
@@ -45,7 +46,8 @@
     "photo": "rf-receiver-433mhz.jpg",
     "added": "2026-12-03",
     "name": "433 MHz RF receiver module",
-    "category": "Module"
+    "category": "Module",
+    "confidence": "medium"
   },
   {
     "id": "item-1546aca2",
@@ -70,7 +72,8 @@
     "photo": "rf-transmitter-fs1000a-433mhz.jpg",
     "added": "2026-12-03",
     "name": "433 MHz RF transmitter FS1000A",
-    "category": "Module"
+    "category": "Module",
+    "confidence": "high"
   },
   {
     "id": "item-3995daaf",
@@ -92,7 +95,8 @@
     "photo": "led-10w-warm-white.jpg",
     "added": "2026-12-03",
     "name": "10W warm white high-power LED",
-    "category": "LED"
+    "category": "LED",
+    "confidence": "medium"
   },
   {
     "id": "item-f5d6b124",
@@ -114,7 +118,8 @@
     "photo": "resistor-120r-1pct.jpg",
     "added": "2026-12-03",
     "name": "120 ohm metal film resistor 1%",
-    "category": "Resistor"
+    "category": "Resistor",
+    "confidence": "medium"
   },
   {
     "id": "item-7b74fdc3",
@@ -139,7 +144,8 @@
     "photo": "transistor-tip31c.jpg",
     "added": "2026-12-03",
     "name": "TIP31C NPN power transistor",
-    "category": "Transistor"
+    "category": "Transistor",
+    "confidence": "high"
   },
   {
     "id": "item-3d945af5",
@@ -166,7 +172,8 @@
     "photo": "motor-shield-l293d-arduino.jpg",
     "added": "2026-12-03",
     "name": "Motor shield for Arduino (L293D, v1.0)",
-    "category": "Module"
+    "category": "Module",
+    "confidence": "high"
   },
   {
     "id": "item-363e24ce",
@@ -190,7 +197,8 @@
     "photo": "ultrasonic-mist-maker-disc.jpg",
     "added": "2026-12-03",
     "name": "Ultrasonic mist maker disc",
-    "category": "Transducer"
+    "category": "Transducer",
+    "confidence": "medium"
   },
   {
     "id": "item-eb810183",
@@ -213,7 +221,8 @@
     "photo": "stepper-nema17-with-coupler.jpg",
     "added": "2026-12-03",
     "name": "NEMA 17 stepper motor with shaft coupler",
-    "category": "Motor"
+    "category": "Motor",
+    "confidence": "high"
   },
   {
     "id": "item-1ee5adda",
@@ -237,6 +246,7 @@
     "photo": "mosfet-pwm-module-aod4184.jpg",
     "added": "2026-12-03",
     "name": "MOSFET PWM switch module (AOD4184, 40V 50A)",
-    "category": "Module"
+    "category": "Module",
+    "confidence": "high"
   }
 ]
