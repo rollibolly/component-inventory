@@ -6,9 +6,19 @@
     "difficulty": "Beginner",
     "url": "",
     "requirements": [
-      {"query": "microcontroller", "qty": 1},
-      {"query": "led", "qty": 1},
-      {"query": "resistor", "qty": 1, "note": "220-330 ohm"}
+      {
+        "query": "microcontroller",
+        "qty": 1
+      },
+      {
+        "query": "led",
+        "qty": 1
+      },
+      {
+        "query": "resistor",
+        "qty": 1,
+        "note": "220-330 ohm"
+      }
     ]
   },
   {
@@ -18,10 +28,23 @@
     "difficulty": "Beginner",
     "url": "",
     "requirements": [
-      {"query": "microcontroller", "qty": 1},
-      {"query": "servo", "qty": 1},
-      {"query": "potentiometer", "qty": 1},
-      {"query": "jumper wire", "qty": 5, "optional": true}
+      {
+        "query": "microcontroller",
+        "qty": 1
+      },
+      {
+        "query": "servo",
+        "qty": 1
+      },
+      {
+        "query": "potentiometer",
+        "qty": 1
+      },
+      {
+        "query": "jumper wire",
+        "qty": 5,
+        "optional": true
+      }
     ]
   },
   {
@@ -31,9 +54,442 @@
     "difficulty": "Intermediate",
     "url": "",
     "requirements": [
-      {"query": "microcontroller wifi", "qty": 1, "note": "ESP32 / ESP8266"},
-      {"query": "temperature humidity sensor", "qty": 1, "note": "DHT22 / BME280"},
-      {"query": "display", "qty": 1, "note": "OLED or LCD"}
+      {
+        "query": "microcontroller wifi",
+        "qty": 1,
+        "note": "ESP32 / ESP8266"
+      },
+      {
+        "query": "temperature humidity sensor",
+        "qty": 1,
+        "note": "DHT22 / BME280"
+      },
+      {
+        "query": "display",
+        "qty": 1,
+        "note": "OLED or LCD"
+      }
+    ]
+  },
+  {
+    "id": "proj-eeace48d",
+    "name": "Terrarium controller",
+    "description": "Monitor temperature, humidity, soil moisture and water level; run pumps and switch heat/light through relays.",
+    "difficulty": "Intermediate",
+    "url": "",
+    "requirements": [
+      {
+        "query": "esp32",
+        "qty": 1
+      },
+      {
+        "query": "dht22",
+        "qty": 1,
+        "note": "air temperature + humidity"
+      },
+      {
+        "query": "ds18b20",
+        "qty": 1,
+        "note": "water / soil temperature"
+      },
+      {
+        "query": "soil moisture",
+        "qty": 1
+      },
+      {
+        "query": "water level",
+        "qty": 1
+      },
+      {
+        "query": "submersible pump",
+        "qty": 1,
+        "note": "USB pump for watering"
+      },
+      {
+        "query": "relay 8 channel",
+        "qty": 1,
+        "note": "heat, light, fogger..."
+      },
+      {
+        "query": "oled",
+        "qty": 1,
+        "optional": true,
+        "note": "local status display"
+      },
+      {
+        "query": "peristaltic",
+        "qty": 2,
+        "optional": true,
+        "note": "dosing pumps"
+      },
+      {
+        "query": "hlk-pm01",
+        "qty": 1,
+        "optional": true,
+        "note": "mains to 5V (or use solar)"
+      }
+    ]
+  },
+  {
+    "id": "proj-07b5a1fb",
+    "name": "Weather station with pressure",
+    "description": "ESP32 weather station with air pressure, temperature and humidity on an OLED.",
+    "difficulty": "Intermediate",
+    "url": "",
+    "requirements": [
+      {
+        "query": "esp32",
+        "qty": 1
+      },
+      {
+        "query": "bmp280",
+        "qty": 1,
+        "note": "CJMCU-280, check BMP vs BME"
+      },
+      {
+        "query": "dht22",
+        "qty": 1,
+        "note": "humidity"
+      },
+      {
+        "query": "oled",
+        "qty": 1
+      },
+      {
+        "query": "buck",
+        "qty": 1,
+        "optional": true,
+        "note": "MP1584 for battery power"
+      }
+    ]
+  },
+  {
+    "id": "proj-318dfb26",
+    "name": "Stepper motion rig",
+    "description": "A motor-driven linear axis or turntable: Arduino + A4988 + NEMA 17, with a pot for speed and an LCD keypad for control.",
+    "difficulty": "Intermediate",
+    "url": "",
+    "requirements": [
+      {
+        "query": "nema stepper",
+        "qty": 1
+      },
+      {
+        "query": "a4988",
+        "qty": 1
+      },
+      {
+        "query": "arduino",
+        "qty": 1,
+        "note": "Uno or Mega"
+      },
+      {
+        "query": "bracket",
+        "qty": 1,
+        "note": "motor mount"
+      },
+      {
+        "query": "coupler",
+        "qty": 1,
+        "note": "5 mm shaft"
+      },
+      {
+        "query": "potentiometer",
+        "qty": 1,
+        "optional": true,
+        "note": "speed knob"
+      },
+      {
+        "query": "lcd keypad",
+        "qty": 1,
+        "optional": true,
+        "note": "controls and display"
+      },
+      {
+        "query": "12v power supply",
+        "qty": 1,
+        "optional": true,
+        "note": "NOT in stock - motor supply needed"
+      },
+      {
+        "query": "lead screw",
+        "qty": 1,
+        "optional": true,
+        "note": "NOT in stock - for a linear axis"
+      }
+    ]
+  },
+  {
+    "id": "proj-0de90c22",
+    "name": "Ultrasonic distance meter / parking sensor",
+    "description": "Measure distance with an HC-SR04 and show it on a display, with a buzzer warning.",
+    "difficulty": "Beginner",
+    "url": "",
+    "requirements": [
+      {
+        "query": "hc-sr04",
+        "qty": 1
+      },
+      {
+        "query": "arduino",
+        "qty": 1
+      },
+      {
+        "query": "lcd keypad",
+        "qty": 1,
+        "optional": true,
+        "note": "or use the OLED"
+      },
+      {
+        "query": "buzzer",
+        "qty": 1,
+        "optional": true
+      }
+    ]
+  },
+  {
+    "id": "proj-e66cfbae",
+    "name": "433 MHz wireless remote link",
+    "description": "Send commands between two microcontrollers over 433 MHz and switch a relay at the far end.",
+    "difficulty": "Intermediate",
+    "url": "",
+    "requirements": [
+      {
+        "query": "433 transmitter",
+        "qty": 1
+      },
+      {
+        "query": "433 receiver",
+        "qty": 1
+      },
+      {
+        "query": "microcontroller",
+        "qty": 2,
+        "note": "one each side"
+      },
+      {
+        "query": "relay",
+        "qty": 1,
+        "optional": true,
+        "note": "load switching"
+      }
+    ]
+  },
+  {
+    "id": "proj-7d5f69c1",
+    "name": "Home automation relay board",
+    "description": "ESP32 over WiFi switching up to 8 relays (lights, heaters, pumps).",
+    "difficulty": "Intermediate",
+    "url": "",
+    "requirements": [
+      {
+        "query": "esp32",
+        "qty": 1
+      },
+      {
+        "query": "relay 8 channel",
+        "qty": 1
+      },
+      {
+        "query": "hlk-pm01",
+        "qty": 1,
+        "optional": true,
+        "note": "5V from mains - careful"
+      }
+    ]
+  },
+  {
+    "id": "proj-55a671b1",
+    "name": "Solar battery pack",
+    "description": "Charge Li-ion cells from a small solar panel and output a stable 5V.",
+    "difficulty": "Intermediate",
+    "url": "",
+    "requirements": [
+      {
+        "query": "solar panel",
+        "qty": 1
+      },
+      {
+        "query": "tp4056",
+        "qty": 1,
+        "note": "USB-C charger board"
+      },
+      {
+        "query": "battery holder",
+        "qty": 1,
+        "note": "4x 18650"
+      },
+      {
+        "query": "mp1584",
+        "qty": 1,
+        "note": "step-down for 5V out"
+      },
+      {
+        "query": "li-ion battery cell",
+        "qty": 4,
+        "optional": true,
+        "note": "NOT in stock - 18650 cells needed (use protected cells)"
+      }
+    ]
+  },
+  {
+    "id": "proj-41b08346",
+    "name": "PWM dimmer / motor speed controller",
+    "description": "Dim LEDs or control fan/pump speed with a MOSFET module, driven from a microcontroller or a pot.",
+    "difficulty": "Beginner",
+    "url": "",
+    "requirements": [
+      {
+        "query": "pwm mosfet",
+        "qty": 1
+      },
+      {
+        "query": "microcontroller",
+        "qty": 1
+      },
+      {
+        "query": "potentiometer",
+        "qty": 1,
+        "optional": true,
+        "note": "manual control"
+      },
+      {
+        "query": "12v power supply",
+        "qty": 1,
+        "optional": true,
+        "note": "NOT in stock, depends on the load"
+      }
+    ]
+  },
+  {
+    "id": "proj-96b15def",
+    "name": "Digital scale",
+    "description": "Weigh things with an HX711 and a load cell, shown on the OLED or LCD.",
+    "difficulty": "Intermediate",
+    "url": "",
+    "requirements": [
+      {
+        "query": "hx711",
+        "qty": 1
+      },
+      {
+        "query": "load cell bar",
+        "qty": 1,
+        "note": "NOT in stock - needs a load cell (1-50 kg)"
+      },
+      {
+        "query": "arduino",
+        "qty": 1
+      },
+      {
+        "query": "oled",
+        "qty": 1,
+        "optional": true
+      }
+    ]
+  },
+  {
+    "id": "proj-e3a135d1",
+    "name": "High-power LED lamp / grow light",
+    "description": "Light made from the 10 W / 1 W LEDs, with PWM dimming.",
+    "difficulty": "Intermediate",
+    "url": "",
+    "requirements": [
+      {
+        "query": "10w led",
+        "qty": 1,
+        "note": "chips with wires"
+      },
+      {
+        "query": "led driver module",
+        "qty": 1,
+        "note": "NOT in stock - constant-current driver needed"
+      },
+      {
+        "query": "pwm mosfet",
+        "qty": 1,
+        "optional": true,
+        "note": "dimming"
+      }
+    ]
+  },
+  {
+    "id": "proj-dc385905",
+    "name": "Pan/tilt camera",
+    "description": "Camera on a servo pan/tilt mount.",
+    "difficulty": "Advanced",
+    "url": "",
+    "requirements": [
+      {
+        "query": "camera csi",
+        "qty": 1
+      },
+      {
+        "query": "metal gear servo",
+        "qty": 2,
+        "note": "have one MG996R, need a second"
+      },
+      {
+        "query": "raspberry pi computer",
+        "qty": 1,
+        "note": "NOT in stock - camera needs a Pi"
+      }
+    ]
+  },
+  {
+    "id": "proj-c6695a4f",
+    "name": "Ultrasonic mist fogger",
+    "description": "Humidifier / fogger for the terrarium using the piezo disc.",
+    "difficulty": "Intermediate",
+    "url": "",
+    "requirements": [
+      {
+        "query": "ultrasonic mist",
+        "qty": 1
+      },
+      {
+        "query": "mist driver module",
+        "qty": 1,
+        "note": "NOT in stock - disc driver board needed"
+      },
+      {
+        "query": "pump",
+        "qty": 1,
+        "optional": true,
+        "note": "water feed"
+      }
+    ]
+  },
+  {
+    "id": "proj-d448b4e3",
+    "name": "Gear motor robot car",
+    "description": "Small two-wheel robot with the L293D motor shield, ultrasonic obstacle sensing.",
+    "difficulty": "Intermediate",
+    "url": "",
+    "requirements": [
+      {
+        "query": "dc gear motor",
+        "qty": 2,
+        "note": "have one JGA25-370, need a second"
+      },
+      {
+        "query": "motor shield",
+        "qty": 1
+      },
+      {
+        "query": "arduino",
+        "qty": 1
+      },
+      {
+        "query": "battery holder",
+        "qty": 1
+      },
+      {
+        "query": "hc-sr04",
+        "qty": 1,
+        "optional": true,
+        "note": "obstacle sensing"
+      }
     ]
   }
 ]
