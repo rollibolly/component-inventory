@@ -1,7 +1,7 @@
 [
   {
     "id": "item-35c8ae24",
-    "quantity": 1,
+    "quantity": 10,
     "description": "Ceramic-encased wirewound power resistor",
     "location": "",
     "notes": "Value read from a blurry marking - verify with a multimeter.",
@@ -21,7 +21,7 @@
     "added": "2026-12-03",
     "name": "10 ohm 10W cement resistor",
     "category": "Resistor",
-    "confidence": "low",
+    "confidence": "",
     "unit": "pcs",
     "approx": false,
     "min": 0,
@@ -29,7 +29,7 @@
       "cement-resistor-10w-10r.jpg"
     ],
     "links": [],
-    "verified": ""
+    "verified": "2026-12-03"
   },
   {
     "id": "item-b352262e",
@@ -120,7 +120,7 @@
     "added": "2026-12-03",
     "name": "10W warm white high-power LED",
     "category": "LED",
-    "confidence": "medium",
+    "confidence": "",
     "unit": "pcs",
     "approx": false,
     "min": 0,
@@ -128,38 +128,7 @@
       "led-10w-warm-white.jpg"
     ],
     "links": [],
-    "verified": ""
-  },
-  {
-    "id": "item-f5d6b124",
-    "quantity": 1,
-    "description": "",
-    "location": "",
-    "notes": "Value read from color bands - verify with a multimeter.",
-    "source": "",
-    "tags": [
-      "resistor",
-      "through-hole"
-    ],
-    "specs": {
-      "resistance": "120 ohm",
-      "tolerance": "1%",
-      "type": "metal film",
-      "bands": "brown red black black brown"
-    },
-    "photo": "resistor-120r-1pct.jpg",
-    "added": "2026-12-03",
-    "name": "120 ohm metal film resistor 1%",
-    "category": "Resistor",
-    "confidence": "medium",
-    "unit": "pcs",
-    "approx": false,
-    "min": 0,
-    "photos": [
-      "resistor-120r-1pct.jpg"
-    ],
-    "links": [],
-    "verified": ""
+    "verified": "2026-12-03"
   },
   {
     "id": "item-7b74fdc3",
@@ -576,7 +545,7 @@
       "lens": "wide angle / fisheye"
     },
     "photo": "camera-csi-wide-angle.jpg",
-    "confidence": "medium",
+    "confidence": "",
     "added": "2026-12-03",
     "name": "Camera module with wide-angle lens (CSI ribbon)",
     "category": "Camera",
@@ -587,7 +556,7 @@
       "camera-csi-wide-angle.jpg"
     ],
     "links": [],
-    "verified": ""
+    "verified": "2026-12-03"
   },
   {
     "id": "item-bfc88c2b",
@@ -607,7 +576,7 @@
       "die": "3x3 matrix"
     },
     "photo": "led-10w-soldered-wires.jpg",
-    "confidence": "low",
+    "confidence": "",
     "added": "2026-12-03",
     "name": "10W high-power LED with wires soldered on",
     "category": "LED",
@@ -618,7 +587,7 @@
       "led-10w-soldered-wires.jpg"
     ],
     "links": [],
-    "verified": ""
+    "verified": "2026-12-03"
   },
   {
     "id": "item-df9f3d85",
@@ -902,7 +871,7 @@
       "type": "tactile button on board"
     },
     "photo": "button-board.jpg",
-    "confidence": "medium",
+    "confidence": "",
     "added": "2026-12-03",
     "unit": "pcs",
     "approx": false,
@@ -911,7 +880,7 @@
       "button-board.jpg"
     ],
     "links": [],
-    "verified": ""
+    "verified": "2026-12-03"
   },
   {
     "id": "item-c000d43d",
@@ -1101,7 +1070,7 @@
       "interface": "1-wire digital"
     },
     "photo": "dht22.jpg",
-    "confidence": "medium",
+    "confidence": "",
     "added": "2026-12-03",
     "unit": "pcs",
     "approx": false,
@@ -1110,7 +1079,7 @@
       "dht22.jpg"
     ],
     "links": [],
-    "verified": ""
+    "verified": "2026-12-03"
   },
   {
     "id": "item-f8ad9d1b",
@@ -1136,7 +1105,7 @@
       "pins": "VCC, GND, SDI, SCK, CSB, SDO"
     },
     "photo": "bmp280.jpg",
-    "confidence": "medium",
+    "confidence": "",
     "added": "2026-12-03",
     "unit": "pcs",
     "approx": false,
@@ -1145,7 +1114,7 @@
       "bmp280.jpg"
     ],
     "links": [],
-    "verified": ""
+    "verified": "2026-12-03"
   },
   {
     "id": "item-1b4b61df",
@@ -1305,7 +1274,7 @@
       "type": "DS18B20 (assumed)"
     },
     "photo": "ds18b20.jpg",
-    "confidence": "medium",
+    "confidence": "",
     "added": "2026-12-03",
     "unit": "pcs",
     "approx": false,
@@ -1314,7 +1283,7 @@
       "ds18b20.jpg"
     ],
     "links": [],
-    "verified": ""
+    "verified": "2026-12-03"
   },
   {
     "id": "item-b51fefdf",
@@ -1399,7 +1368,7 @@
       "pins": "S, +, -"
     },
     "photo": "buzzer.jpg",
-    "confidence": "medium",
+    "confidence": "",
     "added": "2026-12-03",
     "unit": "pcs",
     "approx": false,
@@ -1408,7 +1377,7 @@
       "buzzer.jpg"
     ],
     "links": [],
-    "verified": ""
+    "verified": "2026-12-03"
   },
   {
     "id": "item-86a04913",
@@ -1495,7 +1464,7 @@
       "voltage": "3.3V"
     },
     "photo": "esp01.jpg",
-    "confidence": "medium",
+    "confidence": "",
     "added": "2026-12-03",
     "unit": "pcs",
     "approx": false,
@@ -1504,7 +1473,7 @@
       "esp01.jpg"
     ],
     "links": [],
-    "verified": ""
+    "verified": "2026-12-03"
   },
   {
     "id": "item-e6bd71b0",
@@ -1555,7 +1524,7 @@
       "pins": "TIP, RING1, RING2, SLEEVE"
     },
     "photo": "trrs-jack.jpg",
-    "confidence": "medium",
+    "confidence": "",
     "added": "2026-12-03",
     "unit": "pcs",
     "approx": false,
@@ -1564,7 +1533,7 @@
       "trrs-jack.jpg"
     ],
     "links": [],
-    "verified": ""
+    "verified": "2026-12-03"
   },
   {
     "id": "item-97d25b63",
@@ -2003,7 +1972,7 @@
     "id": "item-45cc80ae",
     "name": "608ZZ ball bearings (8x22x7 mm)",
     "category": "Mechanical",
-    "quantity": 31,
+    "quantity": 30,
     "description": "Shielded miniature ball bearings in three plastic tubes, plus one loose",
     "location": "",
     "notes": "Count is an estimate (about 10 per tube, 3 tubes, plus 1 loose). Size judged from appearance - measure one.",
@@ -2020,7 +1989,7 @@
       "type": "deep groove, metal shield"
     },
     "photo": "bearings-608zz-tubes.jpg",
-    "confidence": "medium",
+    "confidence": "",
     "added": "2026-12-03",
     "unit": "pcs",
     "approx": true,
@@ -2029,7 +1998,7 @@
       "bearings-608zz-tubes.jpg"
     ],
     "links": [],
-    "verified": ""
+    "verified": "2026-12-03"
   },
   {
     "id": "item-43ab2030",
@@ -2083,7 +2052,7 @@
       "size": "unknown"
     },
     "photo": "magnets-neodymium-thick.jpg",
-    "confidence": "medium",
+    "confidence": "",
     "added": "2026-12-03",
     "unit": "pcs",
     "approx": true,
@@ -2092,7 +2061,7 @@
       "magnets-neodymium-thick.jpg"
     ],
     "links": [],
-    "verified": ""
+    "verified": "2026-12-03"
   },
   {
     "id": "item-f6fef2db",
@@ -2115,7 +2084,7 @@
       "size": "unknown, thinner than the other set"
     },
     "photo": "magnets-neodymium-thin.jpg",
-    "confidence": "low",
+    "confidence": "",
     "added": "2026-12-03",
     "unit": "pcs",
     "approx": true,
@@ -2124,7 +2093,7 @@
       "magnets-neodymium-thin.jpg"
     ],
     "links": [],
-    "verified": ""
+    "verified": "2026-12-03"
   },
   {
     "id": "item-691f6078",
@@ -2150,7 +2119,7 @@
       "type": "high-power emitter"
     },
     "photo": "led-1w-highpower-pile.jpg",
-    "confidence": "medium",
+    "confidence": "",
     "added": "2026-12-03",
     "unit": "pcs",
     "approx": true,
@@ -2159,7 +2128,7 @@
       "led-1w-highpower-pile.jpg"
     ],
     "links": [],
-    "verified": ""
+    "verified": "2026-12-03"
   },
   {
     "id": "item-7dc74e19",
@@ -2183,7 +2152,7 @@
       "wires": "red + blue"
     },
     "photo": "led-10w-cool-white-wired.jpg",
-    "confidence": "medium",
+    "confidence": "",
     "added": "2026-12-03",
     "unit": "pcs",
     "approx": false,
@@ -2192,7 +2161,7 @@
       "led-10w-cool-white-wired.jpg"
     ],
     "links": [],
-    "verified": ""
+    "verified": "2026-12-03"
   },
   {
     "id": "item-006a3158",
@@ -2216,7 +2185,7 @@
       "wires": "red + blue"
     },
     "photo": "led-10w-warm-white-wired.jpg",
-    "confidence": "medium",
+    "confidence": "",
     "added": "2026-12-03",
     "unit": "pcs",
     "approx": false,
@@ -2225,13 +2194,13 @@
       "led-10w-warm-white-wired.jpg"
     ],
     "links": [],
-    "verified": ""
+    "verified": "2026-12-03"
   },
   {
     "id": "item-8384d7b2",
     "name": "10W multicolour LED chip with wires",
     "category": "LED",
-    "quantity": 4,
+    "quantity": 6,
     "description": "Four 10W COB chips with a 3x3 grid of dies that look grey/pink when off, wired with red and blue leads",
     "location": "",
     "notes": "Colour cannot be seen when they are off. Only two wires, so probably single-colour rather than RGB. Test one. One of these may be the same chip as the earlier '10W high-power LED with wires soldered on' item.",
@@ -2250,7 +2219,7 @@
       "wires": "red + blue"
     },
     "photo": "led-10w-rgb-wired.jpg",
-    "confidence": "low",
+    "confidence": "",
     "added": "2026-12-03",
     "unit": "pcs",
     "approx": false,
@@ -2259,7 +2228,7 @@
       "led-10w-rgb-wired.jpg"
     ],
     "links": [],
-    "verified": ""
+    "verified": "2026-12-03"
   },
   {
     "id": "item-2a2a66da",
@@ -2286,7 +2255,7 @@
       "wires": "red + blue"
     },
     "photo": "pumps-peristaltic.jpg",
-    "confidence": "medium",
+    "confidence": "",
     "added": "2026-12-03",
     "unit": "pcs",
     "approx": false,
@@ -2295,7 +2264,7 @@
       "pumps-peristaltic.jpg"
     ],
     "links": [],
-    "verified": ""
+    "verified": "2026-12-03"
   },
   {
     "id": "item-fc3b0dca",
@@ -2352,7 +2321,7 @@
       "leads": "red + black"
     },
     "photo": "battery-holder-4x18650.jpg",
-    "confidence": "medium",
+    "confidence": "",
     "added": "2026-12-03",
     "unit": "pcs",
     "approx": false,
@@ -2361,7 +2330,7 @@
       "battery-holder-4x18650.jpg"
     ],
     "links": [],
-    "verified": ""
+    "verified": "2026-12-03"
   },
   {
     "id": "item-625373cf",
@@ -2559,7 +2528,7 @@
       "type": "diffused, through-hole"
     },
     "photo": "led-5mm-red.jpg",
-    "confidence": "medium",
+    "confidence": "",
     "added": "2026-12-03",
     "unit": "pcs",
     "approx": true,
@@ -2568,7 +2537,7 @@
       "led-5mm-red.jpg"
     ],
     "links": [],
-    "verified": ""
+    "verified": "2026-12-03"
   },
   {
     "id": "item-fddcfd78",
@@ -2592,7 +2561,7 @@
       "type": "diffused, through-hole"
     },
     "photo": "led-5mm-yellow.jpg",
-    "confidence": "medium",
+    "confidence": "",
     "added": "2026-12-03",
     "unit": "pcs",
     "approx": true,
@@ -2601,7 +2570,7 @@
       "led-5mm-yellow.jpg"
     ],
     "links": [],
-    "verified": ""
+    "verified": "2026-12-03"
   },
   {
     "id": "item-73d9fc98",
@@ -2625,7 +2594,7 @@
       "type": "diffused, through-hole"
     },
     "photo": "led-5mm-green.jpg",
-    "confidence": "medium",
+    "confidence": "",
     "added": "2026-12-03",
     "unit": "pcs",
     "approx": true,
@@ -2634,7 +2603,7 @@
       "led-5mm-green.jpg"
     ],
     "links": [],
-    "verified": ""
+    "verified": "2026-12-03"
   },
   {
     "id": "item-c705bc34",
@@ -2658,7 +2627,7 @@
       "type": "diffused, through-hole"
     },
     "photo": "led-5mm-blue.jpg",
-    "confidence": "medium",
+    "confidence": "",
     "added": "2026-12-03",
     "unit": "pcs",
     "approx": true,
@@ -2667,7 +2636,7 @@
       "led-5mm-blue.jpg"
     ],
     "links": [],
-    "verified": ""
+    "verified": "2026-12-03"
   },
   {
     "id": "item-d836c18f",
@@ -2691,7 +2660,7 @@
       "type": "diffused, through-hole"
     },
     "photo": "led-5mm-orange.jpg",
-    "confidence": "medium",
+    "confidence": "",
     "added": "2026-12-03",
     "unit": "pcs",
     "approx": true,
@@ -2700,7 +2669,7 @@
       "led-5mm-orange.jpg"
     ],
     "links": [],
-    "verified": ""
+    "verified": "2026-12-03"
   },
   {
     "id": "item-adadaabb",
@@ -2723,7 +2692,7 @@
       "color": "unknown (white or other)"
     },
     "photo": "led-box-clear.jpg",
-    "confidence": "low",
+    "confidence": "",
     "added": "2026-12-03",
     "unit": "pcs",
     "approx": true,
@@ -2732,7 +2701,7 @@
       "led-box-clear.jpg"
     ],
     "links": [],
-    "verified": ""
+    "verified": "2026-12-03"
   },
   {
     "id": "item-0b024776",
@@ -2829,7 +2798,7 @@
       "brand": "Creality Ender"
     },
     "photo": "ender-display.jpg",
-    "confidence": "medium",
+    "confidence": "",
     "added": "2026-12-03",
     "unit": "pcs",
     "approx": false,
@@ -2838,7 +2807,7 @@
       "ender-display.jpg"
     ],
     "links": [],
-    "verified": ""
+    "verified": "2026-12-03"
   },
   {
     "id": "item-887c51d2",
@@ -2897,7 +2866,7 @@
       "mount": "black plastic bracket with T-nuts"
     },
     "photo": "endstop-x-axis.jpg",
-    "confidence": "medium",
+    "confidence": "",
     "added": "2026-12-03",
     "unit": "pcs",
     "approx": false,
@@ -2906,7 +2875,7 @@
       "endstop-x-axis.jpg"
     ],
     "links": [],
-    "verified": ""
+    "verified": "2026-12-03"
   },
   {
     "id": "item-705a17da",
@@ -2932,7 +2901,7 @@
       "use": "Klipper input shaper"
     },
     "photo": "accelerometer-triangle-board.jpg",
-    "confidence": "medium",
+    "confidence": "",
     "added": "2026-12-03",
     "unit": "pcs",
     "approx": false,
@@ -2941,7 +2910,7 @@
       "accelerometer-triangle-board.jpg"
     ],
     "links": [],
-    "verified": ""
+    "verified": "2026-12-03"
   },
   {
     "id": "item-5f229dc2",
@@ -2965,7 +2934,7 @@
       "parts": "heatsink, heat break, heater block in silicone sock, black coupler"
     },
     "photo": "hotend-v6-style.jpg",
-    "confidence": "medium",
+    "confidence": "",
     "added": "2026-12-03",
     "unit": "pcs",
     "approx": false,
@@ -2974,7 +2943,7 @@
       "hotend-v6-style.jpg"
     ],
     "links": [],
-    "verified": ""
+    "verified": "2026-12-03"
   },
   {
     "id": "item-cd0f898a",
@@ -3032,7 +3001,7 @@
       "connector": "2-pin"
     },
     "photo": "fan-30mm-24v.jpg",
-    "confidence": "medium",
+    "confidence": "",
     "added": "2026-12-03",
     "unit": "pcs",
     "approx": false,
@@ -3041,7 +3010,7 @@
       "fan-30mm-24v.jpg"
     ],
     "links": [],
-    "verified": ""
+    "verified": "2026-12-03"
   },
   {
     "id": "item-33cd3124",
@@ -3168,7 +3137,7 @@
       "rods": "6 thin threaded, probably M3 (not measured)"
     },
     "photo": "brass-couplers-rods.jpg",
-    "confidence": "medium",
+    "confidence": "",
     "added": "2026-12-03",
     "unit": "pcs",
     "approx": false,
@@ -3177,7 +3146,7 @@
       "brass-couplers-rods.jpg"
     ],
     "links": [],
-    "verified": ""
+    "verified": "2026-12-03"
   },
   {
     "id": "item-fc3798d9",
@@ -3271,7 +3240,7 @@
       "inner size": "not measured"
     },
     "photo": "cable-chain.jpg",
-    "confidence": "medium",
+    "confidence": "",
     "added": "2026-12-03",
     "unit": "pcs",
     "approx": false,
@@ -3280,7 +3249,7 @@
       "cable-chain.jpg"
     ],
     "links": [],
-    "verified": ""
+    "verified": "2026-12-03"
   },
   {
     "id": "item-4cc97e98",
@@ -3337,7 +3306,7 @@
       "count": "about 300 (very rough)"
     },
     "photo": "resistors-taped-bundle.jpg",
-    "confidence": "low",
+    "confidence": "",
     "added": "2026-12-03",
     "unit": "pcs",
     "approx": true,
@@ -3346,7 +3315,7 @@
       "resistors-taped-bundle.jpg"
     ],
     "links": [],
-    "verified": ""
+    "verified": "2026-12-03"
   },
   {
     "id": "item-2b0329cd",
@@ -3367,7 +3336,7 @@
       "contents": "servo horns of several shapes, screws, bushings"
     },
     "photo": "servo-horns-bag.jpg",
-    "confidence": "medium",
+    "confidence": "",
     "added": "2026-12-03",
     "unit": "pcs",
     "approx": false,
@@ -3376,7 +3345,7 @@
       "servo-horns-bag.jpg"
     ],
     "links": [],
-    "verified": ""
+    "verified": "2026-12-03"
   },
   {
     "id": "item-63e6fc29",
@@ -3397,7 +3366,7 @@
       "tie points": "400 (estimate)"
     },
     "photo": "breadboards-400.jpg",
-    "confidence": "medium",
+    "confidence": "",
     "added": "2026-12-03",
     "unit": "pcs",
     "approx": false,
@@ -3406,7 +3375,7 @@
       "breadboards-400.jpg"
     ],
     "links": [],
-    "verified": ""
+    "verified": "2026-12-03"
   },
   {
     "id": "item-8055afaf",
@@ -3587,7 +3556,7 @@
       "label": "HNTA3-3"
     },
     "photo": "hw-tnut-bag.jpg",
-    "confidence": "medium",
+    "confidence": "",
     "added": "2026-12-03",
     "unit": "set",
     "approx": false,
@@ -3596,7 +3565,7 @@
       "hw-tnut-bag.jpg"
     ],
     "links": [],
-    "verified": ""
+    "verified": "2026-12-03"
   },
   {
     "id": "item-e834be71",
@@ -3657,7 +3626,7 @@
       "contents": "wood screws, plastic cable clips, nylon spacers, shelf support pins, small bolts"
     },
     "photo": "hw-misc-organizer.jpg",
-    "confidence": "low",
+    "confidence": "",
     "added": "2026-12-03",
     "unit": "set",
     "approx": false,
@@ -3666,7 +3635,7 @@
       "hw-misc-organizer.jpg"
     ],
     "links": [],
-    "verified": ""
+    "verified": "2026-12-03"
   },
   {
     "id": "item-b61cde43",
@@ -3692,7 +3661,7 @@
       "sizes": "not labelled (looks like M4-M6)"
     },
     "photo": "hw-zinc-organizer.jpg",
-    "confidence": "medium",
+    "confidence": "",
     "added": "2026-12-03",
     "unit": "set",
     "approx": false,
@@ -3701,7 +3670,7 @@
       "hw-zinc-organizer.jpg"
     ],
     "links": [],
-    "verified": ""
+    "verified": "2026-12-03"
   },
   {
     "id": "item-4b427e0c",
@@ -3726,7 +3695,7 @@
       "contents": "T-slot nuts, corner brackets, T-bolts, M5 hex nuts, socket head and button head screws, black spacers"
     },
     "photo": "hw-profile-2020.jpg",
-    "confidence": "medium",
+    "confidence": "",
     "added": "2026-12-03",
     "unit": "set",
     "approx": false,
@@ -3735,13 +3704,13 @@
       "hw-profile-2020.jpg"
     ],
     "links": [],
-    "verified": ""
+    "verified": "2026-12-03"
   },
   {
     "id": "item-5bbf70a6",
     "name": "Small shielded ball bearings (organizer)",
     "category": "Mechanical",
-    "quantity": 7,
+    "quantity": 5,
     "description": "Small metal-shielded bearings in an organizer compartment, some in the next bin",
     "location": "",
     "notes": "Count is an estimate from the photo. Measure bore and outer size.",
@@ -3759,7 +3728,7 @@
       "size": "not measured (small, 623/625 range)"
     },
     "photo": "bearings-small-shielded.jpg",
-    "confidence": "low",
+    "confidence": "",
     "added": "2026-12-03",
     "unit": "pcs",
     "approx": true,
@@ -3768,7 +3737,7 @@
       "bearings-small-shielded.jpg"
     ],
     "links": [],
-    "verified": ""
+    "verified": "2026-12-03"
   },
   {
     "id": "item-2ad99bde",
@@ -3792,7 +3761,7 @@
       "pin counts": "2 to 5 (judged from the compartments)"
     },
     "photo": "jst-housings.jpg",
-    "confidence": "medium",
+    "confidence": "",
     "added": "2026-12-03",
     "unit": "pcs",
     "approx": true,
@@ -3801,7 +3770,7 @@
       "jst-housings.jpg"
     ],
     "links": [],
-    "verified": ""
+    "verified": "2026-12-03"
   },
   {
     "id": "item-47add639",
@@ -3823,7 +3792,7 @@
       "for": "JST-XH style housings (assumed)"
     },
     "photo": "jst-crimps.jpg",
-    "confidence": "medium",
+    "confidence": "",
     "added": "2026-12-03",
     "unit": "pcs",
     "approx": true,
@@ -3832,7 +3801,7 @@
       "jst-crimps.jpg"
     ],
     "links": [],
-    "verified": ""
+    "verified": "2026-12-03"
   },
   {
     "id": "item-6c237771",
@@ -3853,7 +3822,7 @@
       "sizes": "unknown, probably three different sizes"
     },
     "photo": "black-nuts.jpg",
-    "confidence": "low",
+    "confidence": "",
     "added": "2026-12-03",
     "unit": "pcs",
     "approx": true,
@@ -3862,6 +3831,6 @@
       "black-nuts.jpg"
     ],
     "links": [],
-    "verified": ""
+    "verified": "2026-12-03"
   }
 ]

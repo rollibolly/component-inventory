@@ -555,5 +555,917 @@
     "steps": [],
     "notes": "",
     "photo": ""
+  },
+  {
+    "name": "Enclosure fan and temperature controller",
+    "description": "Keeps the printer enclosure at a set temperature by speeding up the 24 V fans from a temperature reading, with a small display.",
+    "difficulty": "Beginner",
+    "requirements": [
+      {
+        "query": "microcontroller wifi",
+        "qty": 1
+      },
+      {
+        "query": "ds18b20",
+        "qty": 1
+      },
+      {
+        "query": "mosfet pwm",
+        "qty": 1,
+        "note": "one per fan channel"
+      },
+      {
+        "query": "fan 24v",
+        "qty": 2
+      },
+      {
+        "query": "oled",
+        "qty": 1
+      },
+      {
+        "query": "power supply 12",
+        "qty": 1,
+        "note": "or the printer 24 V rail via a buck converter"
+      }
+    ],
+    "id": "proj-0f5de0e1",
+    "status": "idea",
+    "steps": [
+      {
+        "text": "Print a mount for the fans",
+        "done": false
+      },
+      {
+        "text": "Wire the probe and MOSFET to the ESP32",
+        "done": false
+      },
+      {
+        "text": "Write the control loop (target temperature, fan curve)",
+        "done": false
+      },
+      {
+        "text": "Show temperature and fan speed on the OLED",
+        "done": false
+      }
+    ],
+    "notes": "Topic: 3D printing",
+    "photo": ""
+  },
+  {
+    "name": "Filament runout / jam sensor",
+    "description": "Detects when filament stops moving or runs out and pauses the print; can also notify your phone.",
+    "difficulty": "Beginner",
+    "requirements": [
+      {
+        "query": "microcontroller wifi",
+        "qty": 1
+      },
+      {
+        "query": "endstop",
+        "qty": 1,
+        "note": "used as the switch on the filament path"
+      },
+      {
+        "query": "push button",
+        "qty": 1,
+        "optional": true,
+        "note": "manual resume"
+      }
+    ],
+    "id": "proj-900d107c",
+    "status": "idea",
+    "steps": [
+      {
+        "text": "Print a holder for the switch on the filament path",
+        "done": false
+      },
+      {
+        "text": "Wire the switch to a GPIO",
+        "done": false
+      },
+      {
+        "text": "Hook the pause signal into Klipper/Octoprint or send a notification",
+        "done": false
+      }
+    ],
+    "notes": "Topic: 3D printing",
+    "photo": ""
+  },
+  {
+    "name": "Filament dry box monitor",
+    "description": "Shows humidity and temperature inside a filament dry box and controls a small heater or fan.",
+    "difficulty": "Beginner",
+    "requirements": [
+      {
+        "query": "microcontroller wifi",
+        "qty": 1
+      },
+      {
+        "query": "dht22 | bme280",
+        "qty": 1
+      },
+      {
+        "query": "oled",
+        "qty": 1
+      },
+      {
+        "query": "mosfet pwm",
+        "qty": 1
+      },
+      {
+        "query": "heat mat | ptc heater",
+        "qty": 1,
+        "note": "MISSING: heater element or PTC heater"
+      },
+      {
+        "query": "fan 24v",
+        "qty": 1,
+        "optional": true
+      }
+    ],
+    "id": "proj-7194037b",
+    "status": "idea",
+    "steps": [
+      {
+        "text": "Choose a box and seal it",
+        "done": false
+      },
+      {
+        "text": "Mount the sensor away from the heater",
+        "done": false
+      },
+      {
+        "text": "Control the heater with hysteresis",
+        "done": false
+      },
+      {
+        "text": "Show values on the OLED",
+        "done": false
+      }
+    ],
+    "notes": "Topic: 3D printing",
+    "photo": ""
+  },
+  {
+    "name": "Klipper camera with light",
+    "description": "Webcam for the printer on the BTT CB1, with a dimmable LED light and a pan/tilt option.",
+    "difficulty": "Intermediate",
+    "requirements": [
+      {
+        "query": "cb1 compute",
+        "qty": 1
+      },
+      {
+        "query": "camera module",
+        "qty": 1
+      },
+      {
+        "query": "high-power led",
+        "qty": 1,
+        "note": "for lighting"
+      },
+      {
+        "query": "mosfet pwm",
+        "qty": 1
+      },
+      {
+        "query": "metal gear servo",
+        "qty": 2,
+        "optional": true,
+        "note": "optional pan/tilt, you have one MG996R"
+      },
+      {
+        "query": "power supply 12",
+        "qty": 1
+      }
+    ],
+    "id": "proj-2882a288",
+    "status": "idea",
+    "steps": [
+      {
+        "text": "Connect the camera to the CB1",
+        "done": false
+      },
+      {
+        "text": "Set up crowsnest/mjpg-streamer",
+        "done": false
+      },
+      {
+        "text": "Wire the LED to a MOSFET and dim it",
+        "done": false
+      },
+      {
+        "text": "Print a camera mount and light holder",
+        "done": false
+      }
+    ],
+    "notes": "Topic: 3D printing",
+    "photo": ""
+  },
+  {
+    "name": "Printer power and safety control",
+    "description": "Switch printer power from Klipper/ESP32 and turn it off automatically after a print. Mains wiring: use a proper enclosure, fuse and strain relief.",
+    "difficulty": "Advanced",
+    "requirements": [
+      {
+        "query": "microcontroller wifi",
+        "qty": 1
+      },
+      {
+        "query": "relay module",
+        "qty": 1
+      },
+      {
+        "query": "power supply",
+        "qty": 1,
+        "note": "low-voltage side only"
+      }
+    ],
+    "id": "proj-54c21f31",
+    "status": "idea",
+    "steps": [
+      {
+        "text": "Plan the enclosure and fusing first",
+        "done": false
+      },
+      {
+        "text": "Wire the relay (mains side by a qualified person if unsure)",
+        "done": false
+      },
+      {
+        "text": "Integrate with Klipper's power plugin or MQTT",
+        "done": false
+      },
+      {
+        "text": "Add an auto-off delay after printing",
+        "done": false
+      }
+    ],
+    "notes": "Topic: 3D printing",
+    "photo": ""
+  },
+  {
+    "name": "Filament spool scale",
+    "description": "Weighs the spool so you know how much filament is left.",
+    "difficulty": "Beginner",
+    "requirements": [
+      {
+        "query": "hx711",
+        "qty": 1
+      },
+      {
+        "query": "load cell bar | load cell 5kg",
+        "qty": 1,
+        "note": "MISSING: a load cell (5 kg is enough)"
+      },
+      {
+        "query": "microcontroller wifi",
+        "qty": 1
+      },
+      {
+        "query": "oled",
+        "qty": 1,
+        "optional": true
+      }
+    ],
+    "id": "proj-7f544bab",
+    "status": "idea",
+    "steps": [
+      {
+        "text": "Print a spool holder with a load cell mount",
+        "done": false
+      },
+      {
+        "text": "Wire the HX711 and calibrate",
+        "done": false
+      },
+      {
+        "text": "Display grams left and estimated metres",
+        "done": false
+      }
+    ],
+    "notes": "Topic: 3D printing",
+    "photo": ""
+  },
+  {
+    "name": "Printed mounts, ducts and housings",
+    "description": "A running list of printed parts for the other projects: fan ducts, camera mounts, sensor holders, feeder parts.",
+    "difficulty": "Beginner",
+    "requirements": [
+      {
+        "query": "fan 24v",
+        "qty": 1,
+        "optional": true
+      }
+    ],
+    "id": "proj-4f279806",
+    "status": "idea",
+    "steps": [
+      {
+        "text": "Collect part ideas from each project",
+        "done": false
+      },
+      {
+        "text": "Model and print them",
+        "done": false
+      },
+      {
+        "text": "Test fit and iterate",
+        "done": false
+      }
+    ],
+    "notes": "Topic: 3D printing",
+    "photo": ""
+  },
+  {
+    "name": "Aquarium auto top-off",
+    "description": "Tops up evaporated water from a reservoir with a pump, with a second sensor as overfill protection.",
+    "difficulty": "Intermediate",
+    "requirements": [
+      {
+        "query": "microcontroller wifi",
+        "qty": 1
+      },
+      {
+        "query": "water level sensor",
+        "qty": 1
+      },
+      {
+        "query": "water pump",
+        "qty": 1
+      },
+      {
+        "query": "float switch",
+        "qty": 1,
+        "note": "MISSING: safety float switch against overfill"
+      },
+      {
+        "query": "mosfet pwm | relay module",
+        "qty": 1
+      }
+    ],
+    "id": "proj-e688e8a0",
+    "status": "idea",
+    "steps": [
+      {
+        "text": "Place sensors at the target level",
+        "done": false
+      },
+      {
+        "text": "Add a maximum run time per fill",
+        "done": false
+      },
+      {
+        "text": "Fit a float switch as a hard cutoff",
+        "done": false
+      },
+      {
+        "text": "Alert when the reservoir is empty",
+        "done": false
+      }
+    ],
+    "notes": "Topic: Aquarium",
+    "photo": ""
+  },
+  {
+    "name": "Aquarium monitor",
+    "description": "Logs water temperature with the waterproof probe and shows it on a web page; alerts when out of range.",
+    "difficulty": "Beginner",
+    "requirements": [
+      {
+        "query": "microcontroller wifi",
+        "qty": 1
+      },
+      {
+        "query": "ds18b20",
+        "qty": 1
+      },
+      {
+        "query": "oled",
+        "qty": 1,
+        "optional": true
+      },
+      {
+        "query": "water level sensor",
+        "qty": 1,
+        "optional": true
+      }
+    ],
+    "id": "proj-3f930a86",
+    "status": "idea",
+    "steps": [
+      {
+        "text": "Wire the probe with a 4.7k pull-up",
+        "done": false
+      },
+      {
+        "text": "Publish readings over WiFi",
+        "done": false
+      },
+      {
+        "text": "Add an alert threshold",
+        "done": false
+      }
+    ],
+    "notes": "Topic: Aquarium",
+    "photo": ""
+  },
+  {
+    "name": "Aquarium dosing pump",
+    "description": "Doses fertiliser or liquid carbon on a schedule with the peristaltic pumps.",
+    "difficulty": "Intermediate",
+    "requirements": [
+      {
+        "query": "microcontroller wifi",
+        "qty": 1
+      },
+      {
+        "query": "peristaltic pump",
+        "qty": 2
+      },
+      {
+        "query": "mosfet pwm",
+        "qty": 2,
+        "note": "one per pump; you have 2"
+      },
+      {
+        "query": "ds3231 rtc",
+        "qty": 1,
+        "optional": true,
+        "note": "optional: schedule survives power cuts"
+      }
+    ],
+    "id": "proj-41b31675",
+    "status": "idea",
+    "steps": [
+      {
+        "text": "Calibrate ml per second for each pump",
+        "done": false
+      },
+      {
+        "text": "Schedule doses",
+        "done": false
+      },
+      {
+        "text": "Add a manual dose button and a daily maximum",
+        "done": false
+      }
+    ],
+    "notes": "Topic: Aquarium",
+    "photo": ""
+  },
+  {
+    "name": "Aquarium LED lighting with sunrise/sunset",
+    "description": "Dimmable light that fades in and out on a schedule, using the high-power LEDs.",
+    "difficulty": "Intermediate",
+    "requirements": [
+      {
+        "query": "microcontroller wifi",
+        "qty": 1
+      },
+      {
+        "query": "high-power led",
+        "qty": 2
+      },
+      {
+        "query": "mosfet pwm",
+        "qty": 1
+      },
+      {
+        "query": "power supply 12",
+        "qty": 1
+      },
+      {
+        "query": "led heatsink | 40mm heatsink | 20mm heatsink",
+        "qty": 1,
+        "note": "MISSING: heatsink for the LEDs"
+      },
+      {
+        "query": "ds3231 rtc",
+        "qty": 1,
+        "optional": true
+      }
+    ],
+    "id": "proj-fc5c1b95",
+    "status": "idea",
+    "steps": [
+      {
+        "text": "Mount LEDs on a heatsink",
+        "done": false
+      },
+      {
+        "text": "Drive them with PWM through the MOSFET",
+        "done": false
+      },
+      {
+        "text": "Program a fade curve",
+        "done": false
+      },
+      {
+        "text": "Add a manual override",
+        "done": false
+      }
+    ],
+    "notes": "Topic: Aquarium",
+    "photo": ""
+  },
+  {
+    "name": "Pet and fish feeder",
+    "description": "Drops food on a timer using a servo or stepper and a printed auger or wheel.",
+    "difficulty": "Intermediate",
+    "requirements": [
+      {
+        "query": "microcontroller wifi",
+        "qty": 1
+      },
+      {
+        "query": "metal gear servo | nema 17",
+        "qty": 1
+      },
+      {
+        "query": "a4988 driver",
+        "qty": 1,
+        "optional": true,
+        "note": "if you use the stepper",
+        "items": [
+          "item-e6226501"
+        ]
+      }
+    ],
+    "id": "proj-b8e49844",
+    "status": "idea",
+    "steps": [
+      {
+        "text": "Design and print the hopper and wheel",
+        "done": false
+      },
+      {
+        "text": "Test portion size",
+        "done": false
+      },
+      {
+        "text": "Schedule feeding with a manual button",
+        "done": false
+      }
+    ],
+    "notes": "Topic: Aquarium / cats",
+    "photo": ""
+  },
+  {
+    "name": "Terrarium climate extension",
+    "description": "Extends the terrarium controller: ventilation fans, misting and soil-based watering.",
+    "difficulty": "Intermediate",
+    "requirements": [
+      {
+        "query": "microcontroller wifi",
+        "qty": 1
+      },
+      {
+        "query": "dht22 | bme280",
+        "qty": 1
+      },
+      {
+        "query": "ultrasonic mist",
+        "qty": 1
+      },
+      {
+        "query": "fan 24v",
+        "qty": 1
+      },
+      {
+        "query": "soil moisture",
+        "qty": 1
+      },
+      {
+        "query": "relay module | mosfet pwm",
+        "qty": 1
+      }
+    ],
+    "id": "proj-77911b40",
+    "status": "idea",
+    "steps": [
+      {
+        "text": "Add fan control based on humidity",
+        "done": false
+      },
+      {
+        "text": "Run the mist maker in short bursts",
+        "done": false
+      },
+      {
+        "text": "Use soil moisture for watering decisions",
+        "done": false
+      }
+    ],
+    "notes": "Topic: Terrarium",
+    "photo": ""
+  },
+  {
+    "name": "Terrarium day/night light and heat cycle",
+    "description": "Light and heat on a day/night schedule with temperature safety limits.",
+    "difficulty": "Intermediate",
+    "requirements": [
+      {
+        "query": "microcontroller wifi",
+        "qty": 1
+      },
+      {
+        "query": "high-power led",
+        "qty": 1
+      },
+      {
+        "query": "mosfet pwm",
+        "qty": 1
+      },
+      {
+        "query": "ds18b20",
+        "qty": 1
+      },
+      {
+        "query": "heat mat | ptc heater",
+        "qty": 1,
+        "note": "MISSING: heat mat with thermostat protection"
+      },
+      {
+        "query": "ds3231 rtc",
+        "qty": 1,
+        "optional": true
+      }
+    ],
+    "id": "proj-a914737d",
+    "status": "idea",
+    "steps": [
+      {
+        "text": "Set day and night schedules",
+        "done": false
+      },
+      {
+        "text": "Add thermal limits that cut the heater",
+        "done": false
+      },
+      {
+        "text": "Fade the light at dawn and dusk",
+        "done": false
+      }
+    ],
+    "notes": "Topic: Terrarium",
+    "photo": ""
+  },
+  {
+    "name": "Misting and drip irrigation",
+    "description": "Pump and relay on a schedule, adjusted by soil moisture. Also works for houseplants.",
+    "difficulty": "Beginner",
+    "requirements": [
+      {
+        "query": "microcontroller wifi",
+        "qty": 1
+      },
+      {
+        "query": "water pump",
+        "qty": 1
+      },
+      {
+        "query": "relay module",
+        "qty": 1
+      },
+      {
+        "query": "soil moisture",
+        "qty": 1
+      }
+    ],
+    "id": "proj-bb3104fc",
+    "status": "idea",
+    "steps": [
+      {
+        "text": "Test the pump flow",
+        "done": false
+      },
+      {
+        "text": "Mount tubing and drip points",
+        "done": false
+      },
+      {
+        "text": "Water only when the soil is dry",
+        "done": false
+      }
+    ],
+    "notes": "Topic: Terrarium",
+    "photo": ""
+  },
+  {
+    "name": "Cat feeder with portion control",
+    "description": "Stepper or servo feeder with a scale to confirm each portion, and an optional camera.",
+    "difficulty": "Advanced",
+    "requirements": [
+      {
+        "query": "microcontroller wifi",
+        "qty": 1
+      },
+      {
+        "query": "stepper motor nema",
+        "qty": 1
+      },
+      {
+        "query": "a4988 driver",
+        "qty": 1,
+        "items": [
+          "item-e6226501"
+        ]
+      },
+      {
+        "query": "hx711",
+        "qty": 1
+      },
+      {
+        "query": "load cell bar | load cell 5kg",
+        "qty": 1,
+        "note": "MISSING: load cell"
+      },
+      {
+        "query": "camera module",
+        "qty": 1,
+        "optional": true
+      }
+    ],
+    "id": "proj-dc907749",
+    "status": "idea",
+    "steps": [
+      {
+        "text": "Print the hopper and auger",
+        "done": false
+      },
+      {
+        "text": "Calibrate the scale",
+        "done": false
+      },
+      {
+        "text": "Dispense until the target weight is reached",
+        "done": false
+      },
+      {
+        "text": "Add schedule and notifications",
+        "done": false
+      }
+    ],
+    "notes": "Topic: Cats",
+    "photo": ""
+  },
+  {
+    "name": "Cat water fountain",
+    "description": "Circulating fountain using the USB pump, with dry-run protection.",
+    "difficulty": "Beginner",
+    "requirements": [
+      {
+        "query": "submersible pump",
+        "qty": 1
+      },
+      {
+        "query": "water level sensor",
+        "qty": 1
+      },
+      {
+        "query": "microcontroller wifi",
+        "qty": 1,
+        "optional": true
+      }
+    ],
+    "id": "proj-d15b876c",
+    "status": "idea",
+    "steps": [
+      {
+        "text": "Print a basin and spout",
+        "done": false
+      },
+      {
+        "text": "Cut the pump if the water gets too low",
+        "done": false
+      },
+      {
+        "text": "Add a filter",
+        "done": false
+      }
+    ],
+    "notes": "Topic: Cats",
+    "photo": ""
+  },
+  {
+    "name": "Cat laser toy",
+    "description": "Pan/tilt laser with random patterns. Use a low-power module and never aim at eyes.",
+    "difficulty": "Intermediate",
+    "requirements": [
+      {
+        "query": "microcontroller wifi",
+        "qty": 1
+      },
+      {
+        "query": "laser diode",
+        "qty": 1
+      },
+      {
+        "query": "metal gear servo",
+        "qty": 2,
+        "note": "you have one MG996R"
+      },
+      {
+        "query": "push button",
+        "qty": 1,
+        "optional": true
+      }
+    ],
+    "id": "proj-96729b92",
+    "status": "idea",
+    "steps": [
+      {
+        "text": "Print a pan/tilt bracket",
+        "done": false
+      },
+      {
+        "text": "Program random movement within limits",
+        "done": false
+      },
+      {
+        "text": "Add an auto-off timer",
+        "done": false
+      }
+    ],
+    "notes": "Topic: Cats",
+    "photo": ""
+  },
+  {
+    "name": "Litter box visit logger",
+    "description": "Logs visits with a distance or motion sensor and tracks weight changes over time.",
+    "difficulty": "Intermediate",
+    "requirements": [
+      {
+        "query": "microcontroller wifi",
+        "qty": 1
+      },
+      {
+        "query": "hc-sr04 ultrasonic distance | accelerometer",
+        "qty": 1
+      },
+      {
+        "query": "hx711",
+        "qty": 1,
+        "optional": true
+      },
+      {
+        "query": "load cell bar | load cell 5kg",
+        "qty": 1,
+        "optional": true,
+        "note": "MISSING: load cell, only if you want weight"
+      }
+    ],
+    "id": "proj-ee46178b",
+    "status": "idea",
+    "steps": [
+      {
+        "text": "Mount the sensor on the box",
+        "done": false
+      },
+      {
+        "text": "Detect visits and durations",
+        "done": false
+      },
+      {
+        "text": "Log to a web page and flag unusual changes",
+        "done": false
+      }
+    ],
+    "notes": "Topic: Cats",
+    "photo": ""
+  },
+  {
+    "name": "Pet camera with motion alert",
+    "description": "ESP32 or CB1 camera that sends an alert when something moves.",
+    "difficulty": "Beginner",
+    "requirements": [
+      {
+        "query": "camera module",
+        "qty": 1
+      },
+      {
+        "query": "cb1 compute | esp32",
+        "qty": 1
+      }
+    ],
+    "id": "proj-617b4299",
+    "status": "idea",
+    "steps": [
+      {
+        "text": "Set up streaming",
+        "done": false
+      },
+      {
+        "text": "Add motion detection",
+        "done": false
+      },
+      {
+        "text": "Send a phone notification",
+        "done": false
+      }
+    ],
+    "notes": "Topic: Cats",
+    "photo": ""
   }
 ]
