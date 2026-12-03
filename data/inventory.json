@@ -248,5 +248,216 @@
     "name": "MOSFET PWM switch module (AOD4184, 40V 50A)",
     "category": "Module",
     "confidence": "high"
+  },
+  {
+    "id": "item-405f6024",
+    "quantity": 8,
+    "description": "Ceramic disc capacitors, 2.54 mm lead spacing, bag from hobbymarket.ro",
+    "location": "",
+    "notes": "Bought at hobbymarket.ro (label price 0.15 incl. VAT). Quantity (8) counted from the photo - please confirm.",
+    "source": "hobbymarket.ro",
+    "tags": [
+      "capacitor",
+      "ceramic",
+      "through-hole"
+    ],
+    "specs": {
+      "capacitance": "47 pF",
+      "type": "ceramic disc",
+      "pitch": "2.54 mm"
+    },
+    "photo": "capacitor-47pf-ceramic.jpg",
+    "confidence": "high",
+    "added": "2026-12-03",
+    "name": "47 pF ceramic capacitor",
+    "category": "Capacitor"
+  },
+  {
+    "id": "item-e5091271",
+    "quantity": 9,
+    "description": "Ceramic disc capacitors in a bag with a handwritten label",
+    "location": "",
+    "notes": "Handwritten label '4.7pF' and the same value is printed on the parts. Quantity (9) counted from the photo - please confirm.",
+    "source": "",
+    "tags": [
+      "capacitor",
+      "ceramic",
+      "through-hole"
+    ],
+    "specs": {
+      "capacitance": "4.7 pF",
+      "type": "ceramic disc"
+    },
+    "photo": "capacitor-4-7pf-ceramic.jpg",
+    "confidence": "high",
+    "added": "2026-12-03",
+    "name": "4.7 pF ceramic capacitor",
+    "category": "Capacitor"
+  },
+  {
+    "id": "item-1e2c2289",
+    "quantity": 6,
+    "description": "Ceramic disc capacitors, 2.54 mm lead spacing",
+    "location": "",
+    "notes": "Bought at hobbymarket.ro (label price 0.15 incl. VAT). Quantity (6) counted from the photo - please confirm.",
+    "source": "hobbymarket.ro",
+    "tags": [
+      "capacitor",
+      "ceramic",
+      "through-hole"
+    ],
+    "specs": {
+      "capacitance": "47 nF",
+      "type": "ceramic disc",
+      "pitch": "2.54 mm"
+    },
+    "photo": "capacitor-47nf-ceramic.jpg",
+    "confidence": "high",
+    "added": "2026-12-03",
+    "name": "47 nF ceramic capacitor",
+    "category": "Capacitor"
+  },
+  {
+    "id": "item-b62770c6",
+    "quantity": 9,
+    "description": "Ceramic disc capacitors, 2.54 mm lead spacing, marked 471",
+    "location": "",
+    "notes": "Bought at hobbymarket.ro (label price 0.15 incl. VAT). Quantity (9) counted from the photo - please confirm.",
+    "source": "hobbymarket.ro",
+    "tags": [
+      "capacitor",
+      "ceramic",
+      "through-hole"
+    ],
+    "specs": {
+      "capacitance": "470 pF",
+      "type": "ceramic disc",
+      "pitch": "2.54 mm",
+      "marking": "471"
+    },
+    "photo": "capacitor-470pf-ceramic.jpg",
+    "confidence": "high",
+    "added": "2026-12-03",
+    "name": "470 pF ceramic capacitor",
+    "category": "Capacitor"
+  },
+  {
+    "id": "item-e6226501",
+    "quantity": 1,
+    "description": "Red A4988 stepper driver board with a small heatsink, still sealed in its anti-static bag",
+    "location": "",
+    "notes": "Bought at hobbymarket.ro, 11.00 incl. VAT. Pairs with the NEMA 17 stepper.",
+    "source": "hobbymarket.ro",
+    "tags": [
+      "stepper",
+      "driver",
+      "a4988",
+      "3d printer",
+      "motor driver"
+    ],
+    "specs": {
+      "chip": "A4988",
+      "type": "stepper driver",
+      "use": "3D printer / CNC"
+    },
+    "photo": "driver-a4988-stepper.jpg",
+    "confidence": "high",
+    "added": "2026-12-03",
+    "name": "A4988 stepper motor driver module",
+    "category": "Module"
+  },
+  {
+    "id": "item-3f2f2c85",
+    "quantity": 1,
+    "description": "Rigid aluminium shaft coupling, red, with hex key",
+    "location": "",
+    "notes": "Bought at hobbymarket.ro, 10.00 incl. VAT. Includes the hex key.",
+    "source": "hobbymarket.ro",
+    "tags": [
+      "coupler",
+      "shaft",
+      "stepper",
+      "mechanical"
+    ],
+    "specs": {
+      "type": "rigid coupler",
+      "bore": "5 mm to 10 mm",
+      "color": "red"
+    },
+    "photo": "coupler-fixed-red-5-10mm.jpg",
+    "confidence": "high",
+    "added": "2026-12-03",
+    "name": "Fixed shaft coupler 5-10 mm (red)",
+    "category": "Mechanical"
+  },
+  {
+    "id": "item-2fb7092c",
+    "quantity": 1,
+    "description": "Aluminium helical (spiral cut) flexible coupling",
+    "location": "",
+    "notes": "Bought at hobbymarket.ro, 10.00 incl. VAT.",
+    "source": "hobbymarket.ro",
+    "tags": [
+      "coupler",
+      "shaft",
+      "stepper",
+      "mechanical",
+      "flexible"
+    ],
+    "specs": {
+      "type": "flexible helical coupler",
+      "bore": "5 mm to 5 mm"
+    },
+    "photo": "coupler-flexible-5-5mm.jpg",
+    "confidence": "high",
+    "added": "2026-12-03",
+    "name": "Flexible shaft coupler 5-5 mm",
+    "category": "Mechanical"
+  },
+  {
+    "id": "item-d93284ad",
+    "quantity": 1,
+    "description": "Small camera board with a wide-angle/fisheye lens and a flat ribbon cable, looks like a Raspberry Pi style CSI camera",
+    "location": "",
+    "notes": "No markings visible. Probably a Raspberry Pi compatible camera (e.g. OV5647) - verify the sensor type before using.",
+    "source": "",
+    "tags": [
+      "camera",
+      "raspberry pi",
+      "csi",
+      "vision"
+    ],
+    "specs": {
+      "interface": "CSI (15-pin FFC ribbon)",
+      "lens": "wide angle / fisheye"
+    },
+    "photo": "camera-csi-wide-angle.jpg",
+    "confidence": "medium",
+    "added": "2026-12-03",
+    "name": "Camera module with wide-angle lens (CSI ribbon)",
+    "category": "Camera"
+  },
+  {
+    "id": "item-bfc88c2b",
+    "quantity": 1,
+    "description": "Same type of 10W COB LED chip as the warm white one, with red and blue wires attached",
+    "location": "",
+    "notes": "Colour unknown (photo is overexposed) and there is a dark mark in the die area, so it may be damaged. Test before use.",
+    "source": "",
+    "tags": [
+      "high power",
+      "cob",
+      "lighting"
+    ],
+    "specs": {
+      "power": "10W",
+      "type": "COB high-power",
+      "die": "3x3 matrix"
+    },
+    "photo": "led-10w-soldered-wires.jpg",
+    "confidence": "low",
+    "added": "2026-12-03",
+    "name": "10W high-power LED with wires soldered on",
+    "category": "LED"
   }
 ]
