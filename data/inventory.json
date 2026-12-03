@@ -21,7 +21,15 @@
     "added": "2026-12-03",
     "name": "10 ohm 10W cement resistor",
     "category": "Resistor",
-    "confidence": "low"
+    "confidence": "low",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "cement-resistor-10w-10r.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-b352262e",
@@ -47,7 +55,15 @@
     "added": "2026-12-03",
     "name": "433 MHz RF receiver module",
     "category": "Module",
-    "confidence": "high"
+    "confidence": "high",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "rf-receiver-433mhz.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-1546aca2",
@@ -73,7 +89,15 @@
     "added": "2026-12-03",
     "name": "433 MHz RF transmitter FS1000A",
     "category": "Module",
-    "confidence": "high"
+    "confidence": "high",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "rf-transmitter-fs1000a-433mhz.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-3995daaf",
@@ -96,7 +120,15 @@
     "added": "2026-12-03",
     "name": "10W warm white high-power LED",
     "category": "LED",
-    "confidence": "medium"
+    "confidence": "medium",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "led-10w-warm-white.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-f5d6b124",
@@ -119,7 +151,15 @@
     "added": "2026-12-03",
     "name": "120 ohm metal film resistor 1%",
     "category": "Resistor",
-    "confidence": "medium"
+    "confidence": "medium",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "resistor-120r-1pct.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-7b74fdc3",
@@ -145,7 +185,15 @@
     "added": "2026-12-03",
     "name": "TIP31C NPN power transistor",
     "category": "Transistor",
-    "confidence": "high"
+    "confidence": "high",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "transistor-tip31c.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-3d945af5",
@@ -173,7 +221,15 @@
     "added": "2026-12-03",
     "name": "Motor shield for Arduino (L293D, v1.0)",
     "category": "Module",
-    "confidence": "high"
+    "confidence": "high",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "motor-shield-l293d-arduino.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-363e24ce",
@@ -198,7 +254,15 @@
     "added": "2026-12-03",
     "name": "Ultrasonic mist maker disc",
     "category": "Transducer",
-    "confidence": "high"
+    "confidence": "high",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "ultrasonic-mist-maker-disc.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-eb810183",
@@ -222,7 +286,15 @@
     "added": "2026-12-03",
     "name": "NEMA 17 stepper motor with shaft coupler",
     "category": "Motor",
-    "confidence": "high"
+    "confidence": "high",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "stepper-nema17-with-coupler.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-1ee5adda",
@@ -247,7 +319,17 @@
     "added": "2026-12-03",
     "name": "MOSFET PWM switch module (AOD4184, 40V 50A)",
     "category": "Module",
-    "confidence": "high"
+    "confidence": "high",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "price": 17.5,
+    "currency": "RON",
+    "photos": [
+      "mosfet-pwm-module-aod4184.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-405f6024",
@@ -270,7 +352,15 @@
     "confidence": "high",
     "added": "2026-12-03",
     "name": "47 pF ceramic capacitor",
-    "category": "Capacitor"
+    "category": "Capacitor",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "capacitor-47pf-ceramic.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-e5091271",
@@ -292,7 +382,15 @@
     "confidence": "high",
     "added": "2026-12-03",
     "name": "4.7 pF ceramic capacitor",
-    "category": "Capacitor"
+    "category": "Capacitor",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "capacitor-4-7pf-ceramic.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-1e2c2289",
@@ -315,7 +413,15 @@
     "confidence": "high",
     "added": "2026-12-03",
     "name": "47 nF ceramic capacitor",
-    "category": "Capacitor"
+    "category": "Capacitor",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "capacitor-47nf-ceramic.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-b62770c6",
@@ -339,7 +445,15 @@
     "confidence": "high",
     "added": "2026-12-03",
     "name": "470 pF ceramic capacitor",
-    "category": "Capacitor"
+    "category": "Capacitor",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "capacitor-470pf-ceramic.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-e6226501",
@@ -364,7 +478,17 @@
     "confidence": "high",
     "added": "2026-12-03",
     "name": "A4988 stepper motor driver module",
-    "category": "Module"
+    "category": "Module",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "price": 11.0,
+    "currency": "RON",
+    "photos": [
+      "driver-a4988-stepper.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-3f2f2c85",
@@ -388,7 +512,17 @@
     "confidence": "high",
     "added": "2026-12-03",
     "name": "Fixed shaft coupler 5-10 mm (red)",
-    "category": "Mechanical"
+    "category": "Mechanical",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "price": 10.0,
+    "currency": "RON",
+    "photos": [
+      "coupler-fixed-red-5-10mm.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-2fb7092c",
@@ -412,7 +546,17 @@
     "confidence": "high",
     "added": "2026-12-03",
     "name": "Flexible shaft coupler 5-5 mm",
-    "category": "Mechanical"
+    "category": "Mechanical",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "price": 10.0,
+    "currency": "RON",
+    "photos": [
+      "coupler-flexible-5-5mm.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-d93284ad",
@@ -435,7 +579,15 @@
     "confidence": "medium",
     "added": "2026-12-03",
     "name": "Camera module with wide-angle lens (CSI ribbon)",
-    "category": "Camera"
+    "category": "Camera",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "camera-csi-wide-angle.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-bfc88c2b",
@@ -458,7 +610,15 @@
     "confidence": "low",
     "added": "2026-12-03",
     "name": "10W high-power LED with wires soldered on",
-    "category": "LED"
+    "category": "LED",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "led-10w-soldered-wires.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-df9f3d85",
@@ -484,7 +644,15 @@
     },
     "photo": "transistor-tip41c-x4.jpg",
     "confidence": "high",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "transistor-tip41c-x4.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-7e32f4c9",
@@ -507,7 +675,15 @@
     },
     "photo": "nema17-motor-bracket.jpg",
     "confidence": "high",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "nema17-motor-bracket.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-4be95208",
@@ -531,7 +707,15 @@
     },
     "photo": "boost-converters.jpg",
     "confidence": "high",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "boost-converters.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-0f00d06a",
@@ -558,7 +742,15 @@
     },
     "photo": "buck-mp1584.jpg",
     "confidence": "high",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "buck-mp1584.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-66c0dfd6",
@@ -586,7 +778,15 @@
     },
     "photo": "tp4056.jpg",
     "confidence": "high",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "tp4056.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-66ec23fd",
@@ -613,7 +813,15 @@
     },
     "photo": "esp32.jpg",
     "confidence": "high",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "esp32.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-920a8740",
@@ -635,7 +843,15 @@
     },
     "photo": "toggle-large.jpg",
     "confidence": "high",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "toggle-large.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-d44d739c",
@@ -657,7 +873,15 @@
     },
     "photo": "toggle-mini.jpg",
     "confidence": "high",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "toggle-mini.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-f1b68ffc",
@@ -679,7 +903,15 @@
     },
     "photo": "button-board.jpg",
     "confidence": "medium",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "button-board.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-c000d43d",
@@ -704,7 +936,15 @@
     },
     "photo": "relay-2ch.jpg",
     "confidence": "high",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "relay-2ch.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-8acfe80a",
@@ -729,7 +969,15 @@
     },
     "photo": "relay-1ch.jpg",
     "confidence": "high",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "relay-1ch.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-6763b150",
@@ -755,7 +1003,15 @@
     },
     "photo": "oled.jpg",
     "confidence": "high",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "oled.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-238b3a3d",
@@ -780,7 +1036,15 @@
     },
     "photo": "hcsr04.jpg",
     "confidence": "high",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "hcsr04.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-f1ae5a3d",
@@ -805,7 +1069,15 @@
     },
     "photo": "dht11.jpg",
     "confidence": "high",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "dht11.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-5e5d4d26",
@@ -830,7 +1102,15 @@
     },
     "photo": "dht22.jpg",
     "confidence": "medium",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "dht22.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-f8ad9d1b",
@@ -857,7 +1137,15 @@
     },
     "photo": "bmp280.jpg",
     "confidence": "medium",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "bmp280.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-1b4b61df",
@@ -883,7 +1171,15 @@
     },
     "photo": "water-level.jpg",
     "confidence": "high",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "water-level.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-d661a45e",
@@ -909,7 +1205,15 @@
     },
     "photo": "hlk-pm01.jpg",
     "confidence": "high",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "hlk-pm01.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-b4df48cd",
@@ -935,7 +1239,15 @@
     },
     "photo": "gear-motor.jpg",
     "confidence": "high",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "gear-motor.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-64431e02",
@@ -960,7 +1272,15 @@
     },
     "photo": "servo-mg996r.jpg",
     "confidence": "high",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "servo-mg996r.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-28cf66f3",
@@ -986,7 +1306,15 @@
     },
     "photo": "ds18b20.jpg",
     "confidence": "medium",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "ds18b20.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-b51fefdf",
@@ -1010,7 +1338,15 @@
     },
     "photo": "light-sensor.jpg",
     "confidence": "high",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "light-sensor.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-13bfb514",
@@ -1033,7 +1369,15 @@
     },
     "photo": "button-module.jpg",
     "confidence": "high",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "button-module.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-377b8d98",
@@ -1056,7 +1400,15 @@
     },
     "photo": "buzzer.jpg",
     "confidence": "medium",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "buzzer.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-86a04913",
@@ -1079,7 +1431,15 @@
     },
     "photo": "laser.jpg",
     "confidence": "high",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "laser.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-cd185998",
@@ -1103,7 +1463,15 @@
     },
     "photo": "soil-moisture.jpg",
     "confidence": "high",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "soil-moisture.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-5302d72b",
@@ -1128,7 +1496,15 @@
     },
     "photo": "esp01.jpg",
     "confidence": "medium",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "esp01.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-e6bd71b0",
@@ -1149,7 +1525,15 @@
     },
     "photo": "keyes-to92.jpg",
     "confidence": "low",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "keyes-to92.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-5aeb233a",
@@ -1172,7 +1556,15 @@
     },
     "photo": "trrs-jack.jpg",
     "confidence": "medium",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "trrs-jack.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-97d25b63",
@@ -1198,7 +1590,15 @@
     },
     "photo": "pump.jpg",
     "confidence": "high",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "pump.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-1633ba17",
@@ -1223,7 +1623,15 @@
     },
     "photo": "diode-assortment-box.jpg",
     "confidence": "high",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "diode-assortment-box.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-a742cb00",
@@ -1248,7 +1656,15 @@
     },
     "photo": "diode-assortment-box.jpg",
     "confidence": "high",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "diode-assortment-box.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-66bdb9ef",
@@ -1273,7 +1689,15 @@
     },
     "photo": "diode-assortment-box.jpg",
     "confidence": "high",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "diode-assortment-box.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-343c6b01",
@@ -1298,7 +1722,15 @@
     },
     "photo": "diode-assortment-box.jpg",
     "confidence": "high",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "diode-assortment-box.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-932f9fa3",
@@ -1323,7 +1755,15 @@
     },
     "photo": "diode-assortment-box.jpg",
     "confidence": "high",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "diode-assortment-box.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-9217a535",
@@ -1348,7 +1788,15 @@
     },
     "photo": "diode-assortment-box.jpg",
     "confidence": "high",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "diode-assortment-box.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-1474a44f",
@@ -1373,7 +1821,15 @@
     },
     "photo": "diode-assortment-box.jpg",
     "confidence": "high",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "diode-assortment-box.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-3e2affb9",
@@ -1398,7 +1854,15 @@
     },
     "photo": "diode-assortment-box.jpg",
     "confidence": "high",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "diode-assortment-box.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-cea1091d",
@@ -1423,7 +1887,15 @@
     },
     "photo": "diode-assortment-box.jpg",
     "confidence": "high",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "diode-assortment-box.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-08b5151f",
@@ -1448,7 +1920,15 @@
     },
     "photo": "diode-assortment-box.jpg",
     "confidence": "high",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "diode-assortment-box.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-0f9960b1",
@@ -1474,7 +1954,15 @@
     },
     "photo": "potentiometers-b10k.jpg",
     "confidence": "high",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "potentiometers-b10k.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-708a3b55",
@@ -1501,7 +1989,15 @@
     },
     "photo": "hx711-modules.jpg",
     "confidence": "high",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "hx711-modules.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-45cc80ae",
@@ -1525,7 +2021,15 @@
     },
     "photo": "bearings-608zz-tubes.jpg",
     "confidence": "medium",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": true,
+    "min": 0,
+    "photos": [
+      "bearings-608zz-tubes.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-43ab2030",
@@ -1549,7 +2053,15 @@
     },
     "photo": "bearings-sealed-assorted.jpg",
     "confidence": "low",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": true,
+    "min": 0,
+    "photos": [
+      "bearings-sealed-assorted.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-7fded1d4",
@@ -1572,7 +2084,15 @@
     },
     "photo": "magnets-neodymium-thick.jpg",
     "confidence": "medium",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": true,
+    "min": 0,
+    "photos": [
+      "magnets-neodymium-thick.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-f6fef2db",
@@ -1596,7 +2116,15 @@
     },
     "photo": "magnets-neodymium-thin.jpg",
     "confidence": "low",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": true,
+    "min": 0,
+    "photos": [
+      "magnets-neodymium-thin.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-691f6078",
@@ -1623,7 +2151,15 @@
     },
     "photo": "led-1w-highpower-pile.jpg",
     "confidence": "medium",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": true,
+    "min": 0,
+    "photos": [
+      "led-1w-highpower-pile.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-7dc74e19",
@@ -1648,7 +2184,15 @@
     },
     "photo": "led-10w-cool-white-wired.jpg",
     "confidence": "medium",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "led-10w-cool-white-wired.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-006a3158",
@@ -1673,7 +2217,15 @@
     },
     "photo": "led-10w-warm-white-wired.jpg",
     "confidence": "medium",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "led-10w-warm-white-wired.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-8384d7b2",
@@ -1699,7 +2251,15 @@
     },
     "photo": "led-10w-rgb-wired.jpg",
     "confidence": "low",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "led-10w-rgb-wired.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-2a2a66da",
@@ -1727,7 +2287,15 @@
     },
     "photo": "pumps-peristaltic.jpg",
     "confidence": "medium",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "pumps-peristaltic.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-fc3b0dca",
@@ -1752,7 +2320,15 @@
     },
     "photo": "solar-panel-136x110.jpg",
     "confidence": "high",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "solar-panel-136x110.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-f82c63f8",
@@ -1777,7 +2353,15 @@
     },
     "photo": "battery-holder-4x18650.jpg",
     "confidence": "medium",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "battery-holder-4x18650.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-625373cf",
@@ -1803,7 +2387,15 @@
     },
     "photo": "arduino-mega-2560.jpg",
     "confidence": "high",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "arduino-mega-2560.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-55947e37",
@@ -1828,7 +2420,15 @@
     },
     "photo": "arduino-uno.jpg",
     "confidence": "high",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "arduino-uno.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-3d7a852f",
@@ -1857,7 +2457,15 @@
     },
     "photo": "esp32-usbc.jpg",
     "confidence": "high",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "esp32-usbc.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-32929e71",
@@ -1884,7 +2492,15 @@
     },
     "photo": "relay-8ch.jpg",
     "confidence": "high",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "relay-8ch.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-1998d2f7",
@@ -1911,7 +2527,15 @@
     },
     "photo": "lcd-keypad-shield.jpg",
     "confidence": "high",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "lcd-keypad-shield.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-5ab2f4b6",
@@ -1936,7 +2560,15 @@
     },
     "photo": "led-5mm-red.jpg",
     "confidence": "medium",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": true,
+    "min": 0,
+    "photos": [
+      "led-5mm-red.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-fddcfd78",
@@ -1961,7 +2593,15 @@
     },
     "photo": "led-5mm-yellow.jpg",
     "confidence": "medium",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": true,
+    "min": 0,
+    "photos": [
+      "led-5mm-yellow.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-73d9fc98",
@@ -1986,7 +2626,15 @@
     },
     "photo": "led-5mm-green.jpg",
     "confidence": "medium",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": true,
+    "min": 0,
+    "photos": [
+      "led-5mm-green.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-c705bc34",
@@ -2011,7 +2659,15 @@
     },
     "photo": "led-5mm-blue.jpg",
     "confidence": "medium",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": true,
+    "min": 0,
+    "photos": [
+      "led-5mm-blue.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-d836c18f",
@@ -2036,7 +2692,15 @@
     },
     "photo": "led-5mm-orange.jpg",
     "confidence": "medium",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": true,
+    "min": 0,
+    "photos": [
+      "led-5mm-orange.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-adadaabb",
@@ -2060,7 +2724,15 @@
     },
     "photo": "led-box-clear.jpg",
     "confidence": "low",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": true,
+    "min": 0,
+    "photos": [
+      "led-box-clear.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-0b024776",
@@ -2088,7 +2760,15 @@
     },
     "photo": "btt-cb1-module.jpg",
     "confidence": "high",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "btt-cb1-module.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-373b4192",
@@ -2116,7 +2796,15 @@
     },
     "photo": "creality-board-v114.jpg",
     "confidence": "high",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "creality-board-v114.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-07c663d0",
@@ -2142,7 +2830,15 @@
     },
     "photo": "ender-display.jpg",
     "confidence": "medium",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "ender-display.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-887c51d2",
@@ -2169,7 +2865,15 @@
     },
     "photo": "lcd-12864-board.jpg",
     "confidence": "high",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "lcd-12864-board.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-81a1378f",
@@ -2194,7 +2898,15 @@
     },
     "photo": "endstop-x-axis.jpg",
     "confidence": "medium",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "endstop-x-axis.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-705a17da",
@@ -2221,7 +2933,15 @@
     },
     "photo": "accelerometer-triangle-board.jpg",
     "confidence": "medium",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "accelerometer-triangle-board.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-5f229dc2",
@@ -2246,7 +2966,15 @@
     },
     "photo": "hotend-v6-style.jpg",
     "confidence": "medium",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "hotend-v6-style.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-cd0f898a",
@@ -2271,7 +2999,15 @@
     },
     "photo": "red-printed-housing.jpg",
     "confidence": "low",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "red-printed-housing.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-9949cb4a",
@@ -2297,7 +3033,15 @@
     },
     "photo": "fan-30mm-24v.jpg",
     "confidence": "medium",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "fan-30mm-24v.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-33cd3124",
@@ -2323,7 +3067,15 @@
     },
     "photo": "fan-40mm-creality.jpg",
     "confidence": "high",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "fan-40mm-creality.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-d6425c39",
@@ -2350,7 +3102,15 @@
     },
     "photo": "fan-40mm-gdstime.jpg",
     "confidence": "high",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "fan-40mm-gdstime.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-dccd3d61",
@@ -2376,7 +3136,15 @@
     },
     "photo": "blower-5015-doceng.jpg",
     "confidence": "high",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "blower-5015-doceng.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-a6bdf4e5",
@@ -2401,7 +3169,15 @@
     },
     "photo": "brass-couplers-rods.jpg",
     "confidence": "medium",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "brass-couplers-rods.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-fc3798d9",
@@ -2426,7 +3202,15 @@
     },
     "photo": "coupler-blue-5-5mm.jpg",
     "confidence": "high",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "coupler-blue-5-5mm.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-bac66178",
@@ -2453,7 +3237,15 @@
     },
     "photo": "psu-12v-30a-s360.jpg",
     "confidence": "high",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "psu-12v-30a-s360.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-1c2787e7",
@@ -2480,7 +3272,15 @@
     },
     "photo": "cable-chain.jpg",
     "confidence": "medium",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "cable-chain.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-4cc97e98",
@@ -2506,7 +3306,15 @@
     },
     "photo": "resistor-kit-600.jpg",
     "confidence": "high",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "resistor-kit-600.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-47904f19",
@@ -2530,7 +3338,15 @@
     },
     "photo": "resistors-taped-bundle.jpg",
     "confidence": "low",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": true,
+    "min": 0,
+    "photos": [
+      "resistors-taped-bundle.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-2b0329cd",
@@ -2552,7 +3368,15 @@
     },
     "photo": "servo-horns-bag.jpg",
     "confidence": "medium",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "servo-horns-bag.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-63e6fc29",
@@ -2574,7 +3398,15 @@
     },
     "photo": "breadboards-400.jpg",
     "confidence": "medium",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "breadboards-400.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-8055afaf",
@@ -2601,7 +3433,15 @@
     },
     "photo": "pulley-gt2-20t.jpg",
     "confidence": "high",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "pulley-gt2-20t.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-9388f3e6",
@@ -2642,7 +3482,15 @@
     },
     "photo": "hw-m3-bags.jpg",
     "confidence": "high",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "set",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "hw-m3-bags.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-4448b104",
@@ -2672,7 +3520,15 @@
     },
     "photo": "hw-inserts-brass.jpg",
     "confidence": "high",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "set",
+    "approx": true,
+    "min": 0,
+    "photos": [
+      "hw-inserts-brass.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-6ccd9f8e",
@@ -2699,7 +3555,15 @@
     },
     "photo": "hw-m3-socket-screws.jpg",
     "confidence": "high",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "set",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "hw-m3-socket-screws.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-74fd404c",
@@ -2724,7 +3588,15 @@
     },
     "photo": "hw-tnut-bag.jpg",
     "confidence": "medium",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "set",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "hw-tnut-bag.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-e834be71",
@@ -2755,7 +3627,15 @@
     },
     "photo": "hw-long-screws.jpg",
     "confidence": "high",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "set",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "hw-long-screws.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-095c8978",
@@ -2778,7 +3658,15 @@
     },
     "photo": "hw-misc-organizer.jpg",
     "confidence": "low",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "set",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "hw-misc-organizer.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-b61cde43",
@@ -2805,7 +3693,15 @@
     },
     "photo": "hw-zinc-organizer.jpg",
     "confidence": "medium",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "set",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "hw-zinc-organizer.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-4b427e0c",
@@ -2831,7 +3727,15 @@
     },
     "photo": "hw-profile-2020.jpg",
     "confidence": "medium",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "set",
+    "approx": false,
+    "min": 0,
+    "photos": [
+      "hw-profile-2020.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-5bbf70a6",
@@ -2856,7 +3760,15 @@
     },
     "photo": "bearings-small-shielded.jpg",
     "confidence": "low",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": true,
+    "min": 0,
+    "photos": [
+      "bearings-small-shielded.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-2ad99bde",
@@ -2881,7 +3793,15 @@
     },
     "photo": "jst-housings.jpg",
     "confidence": "medium",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": true,
+    "min": 0,
+    "photos": [
+      "jst-housings.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-47add639",
@@ -2904,7 +3824,15 @@
     },
     "photo": "jst-crimps.jpg",
     "confidence": "medium",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": true,
+    "min": 0,
+    "photos": [
+      "jst-crimps.jpg"
+    ],
+    "links": [],
+    "verified": ""
   },
   {
     "id": "item-6c237771",
@@ -2926,6 +3854,14 @@
     },
     "photo": "black-nuts.jpg",
     "confidence": "low",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "unit": "pcs",
+    "approx": true,
+    "min": 0,
+    "photos": [
+      "black-nuts.jpg"
+    ],
+    "links": [],
+    "verified": ""
   }
 ]

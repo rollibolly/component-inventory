@@ -9,51 +9,90 @@
 <body>
 <header>
   <div class="brand"><span class="logo">⚡</span> Component Inventory</div>
-  <nav>
-    <button data-tab="inventory" class="active">📦 Inventory</button>
+  <nav id="nav">
+    <button data-tab="home" class="active">🏠 Home</button>
+    <button data-tab="inventory">📦 Inventory</button>
     <button data-tab="build">🛠️ What can I build?</button>
     <button data-tab="projects">📋 Projects</button>
+    <button data-tab="shopping">🛒 Shopping</button>
+    <button data-tab="locations">📍 Locations</button>
+    <button data-tab="history">🕘 History</button>
+    <button data-tab="tools">🧰 Tools</button>
   </nav>
   <div class="stats" id="stats"></div>
 </header>
 
 <main>
+  <!-- HOME -->
+  <section id="tab-home"></section>
+
   <!-- INVENTORY -->
-  <section id="tab-inventory">
+  <section id="tab-inventory" hidden>
     <div class="toolbar">
       <input id="search" type="search" placeholder="Search parts… e.g. “red led”, “esp32”, “5v motor”" autofocus>
-      <select id="catFilter"></select>
-      <button id="reviewBtn" title="Show parts whose identification is uncertain">⚠ Needs review</button>
+      <select id="catFilter" title="Category"></select>
+      <select id="sortSel" title="Sort">
+        <option value="name">Sort: name</option><option value="category">Sort: category</option>
+        <option value="quantity">Sort: quantity</option><option value="added">Sort: recently added</option>
+        <option value="location">Sort: location</option><option value="confidence">Sort: least sure first</option>
+        <option value="price">Sort: price</option>
+      </select>
       <button class="primary" id="addItem">＋ Add part</button>
     </div>
+    <div class="toolbar">
+      <button id="reviewBtn" title="Show parts whose identification is uncertain">⚠ Needs review</button>
+      <button id="lowBtn" title="Parts below their minimum stock">📉 Low stock</button>
+      <button id="verifyBtn" title="Go through uncertain parts one by one">✅ Verify queue</button>
+      <button id="selectBtn" title="Select several parts to edit them together">☑ Select</button>
+      <button id="viewBtn" title="Switch between cards and table">▦ Table</button>
+      <select id="savedSel" title="Saved searches"></select>
+      <button id="saveSearch" title="Save the current search and filters">★ Save</button>
+      <span class="spacer"></span>
+      <span id="locChip"></span>
+    </div>
+    <div id="bulkBar" class="bulkbar" hidden></div>
     <div class="chips" id="chips"></div>
+    <div id="fuzzyHint" class="hint" hidden></div>
     <div id="items" class="grid"></div>
   </section>
 
   <!-- BUILD -->
   <section id="tab-build" hidden>
-    <p class="hint">Projects ranked by how well your current stock covers them. Parts are matched by keywords in name, category, tags and specs.</p>
+    <div class="toolbar">
+      <span class="hint" style="flex:1;margin:0">Projects ranked by how well your stock covers them. Parts needed by projects you are building are reserved.</span>
+      <label class="inline"><input type="checkbox" id="hideDone" checked> hide finished</label>
+    </div>
     <div id="analysis" class="grid projects"></div>
   </section>
 
   <!-- PROJECTS -->
   <section id="tab-projects" hidden>
     <div class="toolbar">
-      <span class="hint" style="flex:1">Define what a project needs. Each requirement is a keyword search + quantity.</span>
+      <span class="hint" style="flex:1;margin:0">Plan projects: steps, notes, photos and what each one needs.</span>
       <button class="primary" id="addProject">＋ New project</button>
     </div>
     <div id="projectList" class="grid projects"></div>
   </section>
+
+  <!-- SHOPPING -->
+  <section id="tab-shopping" hidden></section>
+  <!-- LOCATIONS -->
+  <section id="tab-locations" hidden></section>
+  <!-- HISTORY -->
+  <section id="tab-history" hidden></section>
+  <!-- TOOLS -->
+  <section id="tab-tools" hidden></section>
 </main>
 
 <dialog id="itemDlg">
   <form method="dialog" id="itemForm">
     <h2 id="itemTitle">Add part</h2>
+    <div id="dupBox" class="dup" hidden></div>
     <div class="photoRow">
-      <img id="itemPhotoPrev" alt="" hidden title="Click to enlarge">
-      <label class="photoBtn">📷 Photo<input type="file" id="itemPhoto" accept="image/*" hidden></label>
+      <div id="gallery" class="gallery"></div>
+      <label class="photoBtn">📷 Add photo<input type="file" id="itemPhoto" accept="image/*" multiple hidden></label>
     </div>
-    <label>Name<input name="name" required pattern=".*\S.*" title="Please enter a name" placeholder="e.g. 5mm red LED"></label>
+    <label>Name<input name="name" required pattern=".*\S.*" title="Please enter a name" placeholder="e.g. 5mm red LED" autocomplete="off"></label>
     <label>Identification confidence
       <select name="confidence">
         <option value="">Verified / not applicable</option>
@@ -64,18 +103,43 @@
     <div class="row">
       <label>Category<input name="category" list="catList" placeholder="LED, Microcontroller, Motor…"></label>
       <label>Quantity<input name="quantity" type="number" min="0" value="1"></label>
+      <label>Unit
+        <select name="unit"><option value="pcs">pieces</option><option value="set">set (pieces not counted)</option><option value="m">metres</option><option value="g">grams</option><option value="pack">packs</option></select></label>
     </div>
-    <datalist id="catList"></datalist>
+    <div class="row">
+      <label class="inline"><input type="checkbox" name="approx"> Quantity is approximate</label>
+      <label>Low-stock alert below <input name="min" type="number" min="0" value="0"></label>
+    </div>
+    <datalist id="catList"></datalist><datalist id="locList"></datalist>
     <label>Description<input name="description" placeholder="Short description"></label>
     <label>Specs <small>(one per line: key: value)</small>
       <textarea name="specs" rows="3" placeholder="voltage: 3.3V&#10;color: red"></textarea></label>
     <div class="row">
-      <label>Location<input name="location" placeholder="Box A / drawer 3"></label>
+      <label>Location <small>(use “Shelf / Box” for nesting)</small><input name="location" list="locList" placeholder="Shelf A / Drawer 3"></label>
       <label>Tags <small>(comma separated)</small><input name="tags" placeholder="arduino, 5v"></label>
     </div>
+    <div class="row">
+      <label>Price paid (total)<input name="price" type="number" step="0.01" min="0" placeholder="e.g. 11.00"></label>
+      <label>Currency<input name="currency" placeholder="RON" maxlength="4"></label>
+    </div>
     <label>Notes / source<input name="notes" placeholder="Ordered from AliExpress 2022…"></label>
+    <label>Links <small>(datasheets, shop pages – one per line)</small><textarea name="links" rows="2" placeholder="https://…"></textarea></label>
+    <div id="itemExtra" hidden>
+      <div id="itemLinks" class="muted linkrow"></div>
+      <div id="reservedInfo" class="muted"></div>
+      <h3>Take it for a project</h3>
+      <div class="row">
+        <label>Project<input id="coProject" list="projList" placeholder="project name (optional)"></label>
+        <label>How many<input id="coQty" type="number" min="1" value="1"></label>
+        <button type="button" id="coBtn" style="align-self:end;margin-bottom:10px">Take</button>
+      </div>
+      <datalist id="projList"></datalist>
+      <div id="coList"></div>
+      <div class="muted" id="verifiedInfo"></div>
+    </div>
     <menu>
       <button type="button" class="danger" id="itemDelete" hidden>Delete</button>
+      <button type="button" class="ghost" id="itemLabel" hidden title="Print a QR label for this part">🏷 Label</button>
       <span class="spacer"></span>
       <button value="cancel" class="ghost">Cancel</button>
       <button value="ok" class="primary" id="itemSave">Save</button>
@@ -83,19 +147,57 @@
   </form>
 </dialog>
 
-<dialog id="projDlg">
+<dialog id="bulkDlg">
+  <form method="dialog" id="bulkForm">
+    <h2 id="bulkTitle">Edit selected parts</h2>
+    <p class="hint">Only the fields you fill in are changed.</p>
+    <div class="row"><label>Category<input name="category" list="catList"></label><label>Location<input name="location" list="locList"></label></div>
+    <div class="row">
+      <label>Confidence<select name="confidence"><option value="">(leave)</option><option value="high">High</option><option value="medium">Medium</option><option value="low">Low</option><option value="none">Verified (clear)</option></select></label>
+      <label>Unit<select name="unit"><option value="">(leave)</option><option value="pcs">pieces</option><option value="set">set</option><option value="m">metres</option><option value="g">grams</option><option value="pack">packs</option></select></label>
+      <label>Low-stock below<input name="min" type="number" min="0" placeholder="(leave)"></label>
+    </div>
+    <div class="row"><label>Add tags<input name="tags_add" placeholder="a, b"></label><label>Remove tags<input name="tags_remove" placeholder="a, b"></label></div>
+    <menu><span class="spacer"></span><button value="cancel" class="ghost">Cancel</button><button value="ok" class="primary">Apply</button></menu>
+  </form>
+</dialog>
+
+<dialog id="verifyDlg" class="wide">
+  <div id="verifyBody"></div>
+</dialog>
+
+<dialog id="pickDlg">
+  <form method="dialog">
+    <h2 id="pickTitle">Pick parts</h2>
+    <input id="pickSearch" type="search" placeholder="Search…" autocomplete="off">
+    <div id="pickList" class="picklist"></div>
+    <menu><span class="spacer"></span><button value="cancel" class="ghost">Cancel</button><button value="ok" class="primary" id="pickOk">Done</button></menu>
+  </form>
+</dialog>
+
+<dialog id="projDlg" class="wide">
   <form method="dialog" id="projForm">
     <h2 id="projTitle">New project</h2>
-    <label>Name<input name="name" required></label>
+    <div class="photoRow">
+      <img id="projPhotoPrev" alt="" hidden class="zoomable">
+      <label class="photoBtn">📷 Project photo<input type="file" id="projPhoto" accept="image/*" hidden></label>
+    </div>
+    <label>Name<input name="name" required pattern=".*\S.*"></label>
     <label>Description<input name="description"></label>
     <div class="row">
+      <label>Status
+        <select name="status"><option value="idea">💡 Idea</option><option value="planned">📝 Planned</option><option value="in_progress">🔧 In progress (reserves parts)</option><option value="done">✅ Done</option></select></label>
       <label>Difficulty
         <select name="difficulty"><option>Beginner</option><option>Intermediate</option><option>Advanced</option></select></label>
       <label>Link<input name="url" placeholder="https://…"></label>
     </div>
-    <h3>Requirements</h3>
+    <h3>Requirements <small class="muted">– keywords; use “a | b” for alternatives; 🎯 pins exact parts</small></h3>
     <div id="reqs"></div>
     <button type="button" class="ghost" id="addReq">＋ Add requirement</button>
+    <h3>Steps</h3>
+    <div id="steps"></div>
+    <button type="button" class="ghost" id="addStep">＋ Add step</button>
+    <label style="margin-top:12px">Notes<textarea name="notes" rows="3" placeholder="Wiring, ideas, links…"></textarea></label>
     <menu>
       <button type="button" class="danger" id="projDelete" hidden>Delete</button>
       <span class="spacer"></span>
@@ -110,7 +212,12 @@
   <img id="lbImg" alt="">
   <div id="lbCap"></div>
 </dialog>
+<div id="printArea"></div>
 <div id="toast"></div>
+<script src="common.js"></script>
+<script src="inventory.js"></script>
+<script src="projects.js"></script>
+<script src="more.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

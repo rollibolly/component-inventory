@@ -19,7 +19,11 @@
         "qty": 1,
         "note": "220-330 ohm"
       }
-    ]
+    ],
+    "status": "planned",
+    "steps": [],
+    "notes": "",
+    "photo": ""
   },
   {
     "id": "proj-servo01",
@@ -45,7 +49,11 @@
         "qty": 5,
         "optional": true
       }
-    ]
+    ],
+    "status": "planned",
+    "steps": [],
+    "notes": "",
+    "photo": ""
   },
   {
     "id": "proj-weather01",
@@ -69,7 +77,11 @@
         "qty": 1,
         "note": "OLED or LCD"
       }
-    ]
+    ],
+    "status": "planned",
+    "steps": [],
+    "notes": "",
+    "photo": ""
   },
   {
     "id": "proj-eeace48d",
@@ -128,7 +140,11 @@
         "optional": true,
         "note": "mains to 5V (or use solar)"
       }
-    ]
+    ],
+    "status": "planned",
+    "steps": [],
+    "notes": "",
+    "photo": ""
   },
   {
     "id": "proj-07b5a1fb",
@@ -161,7 +177,11 @@
         "optional": true,
         "note": "MP1584 for battery power"
       }
-    ]
+    ],
+    "status": "planned",
+    "steps": [],
+    "notes": "",
+    "photo": ""
   },
   {
     "id": "proj-318dfb26",
@@ -217,7 +237,11 @@
         "optional": true,
         "note": "NOT in stock - for a linear axis"
       }
-    ]
+    ],
+    "status": "planned",
+    "steps": [],
+    "notes": "",
+    "photo": ""
   },
   {
     "id": "proj-0de90c22",
@@ -245,7 +269,11 @@
         "qty": 1,
         "optional": true
       }
-    ]
+    ],
+    "status": "planned",
+    "steps": [],
+    "notes": "",
+    "photo": ""
   },
   {
     "id": "proj-e66cfbae",
@@ -273,7 +301,11 @@
         "optional": true,
         "note": "load switching"
       }
-    ]
+    ],
+    "status": "planned",
+    "steps": [],
+    "notes": "",
+    "photo": ""
   },
   {
     "id": "proj-7d5f69c1",
@@ -296,7 +328,11 @@
         "optional": true,
         "note": "5V from mains - careful"
       }
-    ]
+    ],
+    "status": "planned",
+    "steps": [],
+    "notes": "",
+    "photo": ""
   },
   {
     "id": "proj-55a671b1",
@@ -330,7 +366,11 @@
         "optional": true,
         "note": "NOT in stock - 18650 cells needed (use protected cells)"
       }
-    ]
+    ],
+    "status": "planned",
+    "steps": [],
+    "notes": "",
+    "photo": ""
   },
   {
     "id": "proj-41b08346",
@@ -359,7 +399,11 @@
         "optional": true,
         "note": "S-360-12 in stock, depends on the load"
       }
-    ]
+    ],
+    "status": "planned",
+    "steps": [],
+    "notes": "",
+    "photo": ""
   },
   {
     "id": "proj-96b15def",
@@ -386,7 +430,11 @@
         "qty": 1,
         "optional": true
       }
-    ]
+    ],
+    "status": "planned",
+    "steps": [],
+    "notes": "",
+    "photo": ""
   },
   {
     "id": "proj-e3a135d1",
@@ -411,7 +459,11 @@
         "optional": true,
         "note": "dimming"
       }
-    ]
+    ],
+    "status": "planned",
+    "steps": [],
+    "notes": "",
+    "photo": ""
   },
   {
     "id": "proj-dc385905",
@@ -434,7 +486,11 @@
         "qty": 1,
         "note": "BTT CB1 module in stock, but it needs a carrier board with a CSI port"
       }
-    ]
+    ],
+    "status": "planned",
+    "steps": [],
+    "notes": "",
+    "photo": ""
   },
   {
     "id": "proj-c6695a4f",
@@ -458,7 +514,11 @@
         "optional": true,
         "note": "water feed"
       }
-    ]
+    ],
+    "status": "planned",
+    "steps": [],
+    "notes": "",
+    "photo": ""
   },
   {
     "id": "proj-d448b4e3",
@@ -490,6 +550,10 @@
         "optional": true,
         "note": "obstacle sensing"
       }
-    ]
+    ],
+    "status": "planned",
+    "steps": [],
+    "notes": "",
+    "photo": ""
   }
 ]

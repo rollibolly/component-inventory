@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Send photos – Component Inventory</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  body{padding:16px;max-width:480px;margin:0 auto}
+  .big{display:block;width:100%;padding:18px;font-size:18px;margin-top:12px;text-align:center;border-radius:12px}
+  .item{display:flex;gap:10px;align-items:center;background:var(--card);border-radius:10px;padding:8px;margin-top:8px}
+  .item img{width:56px;height:56px;object-fit:cover;border-radius:8px}
+  .item span{flex:1;font-size:14px}
+</style>
+</head>
+<body>
+<h2>📷 Send photos to the inventory</h2>
+<p class="hint">Take a picture of a part (or a few). They land in the inbox; ask Claude to “process the inbox” and it will identify and add them.</p>
+<label>Note for Claude (optional)<input id="note" placeholder="e.g. found in the old drone, 5 pieces"></label>
+<label class="big primary" style="background:var(--accent);color:#fff;cursor:pointer">📸 Take / choose photos<input type="file" id="file" accept="image/*" multiple hidden></label>
+<div id="list"></div>
+<script>
+const $ = s => document.querySelector(s);
+async function shrink(file, max = 1200) {
+  const bmp = await createImageBitmap(file, { imageOrientation: 'from-image' });
+  const k = Math.min(1, max / Math.max(bmp.width, bmp.height));
+  const c = document.createElement('canvas'); c.width = Math.round(bmp.width * k); c.height = Math.round(bmp.height * k);
+  c.getContext('2d').drawImage(bmp, 0, 0, c.width, c.height);
+  return c.toDataURL('image/jpeg', 0.85);
+}
+$('#file').onchange = async e => {
+  for (const file of e.target.files) {
+    const row = document.createElement('div'); row.className = 'item';
+    row.innerHTML = '<span>Uploading…</span>'; $('#list').prepend(row);
+    try {
+      const url = await shrink(file);
+      const r = await fetch('/api/inbox', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ filename: 'photo.jpg', data: url.split(',')[1], note: $('#note').value }) });
+      if (!r.ok) throw new Error((await r.json()).error);
+      row.innerHTML = `<img src="${url}"><span>✅ Sent${$('#note').value ? ' – ' + $('#note').value.replace(/</g, '&lt;') : ''}</span>`;
+    } catch (err) { row.innerHTML = '<span>❌ ' + err.message + '</span>'; }
+  }
+  e.target.value = '';
+};
+</script>
+</body>
+</html>
