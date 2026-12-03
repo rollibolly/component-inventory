@@ -25,7 +25,7 @@
   },
   {
     "id": "item-b352262e",
-    "quantity": 1,
+    "quantity": 3,
     "description": "Superheterodyne-style ASK/OOK receiver board, 4 pins",
     "location": "",
     "notes": "Pairs with the 433 MHz transmitter.",
@@ -47,11 +47,11 @@
     "added": "2026-12-03",
     "name": "433 MHz RF receiver module",
     "category": "Module",
-    "confidence": "medium"
+    "confidence": "high"
   },
   {
     "id": "item-1546aca2",
-    "quantity": 1,
+    "quantity": 3,
     "description": "Small ASK transmitter board with DATA / VCC / GND pins",
     "location": "",
     "notes": "",
@@ -123,7 +123,7 @@
   },
   {
     "id": "item-7b74fdc3",
-    "quantity": 1,
+    "quantity": 6,
     "description": "TO-220 NPN power transistor (Fairchild)",
     "location": "",
     "notes": "",
@@ -198,7 +198,7 @@
     "added": "2026-12-03",
     "name": "Ultrasonic mist maker disc",
     "category": "Transducer",
-    "confidence": "medium"
+    "confidence": "high"
   },
   {
     "id": "item-eb810183",
@@ -226,7 +226,7 @@
   },
   {
     "id": "item-1ee5adda",
-    "quantity": 1,
+    "quantity": 2,
     "description": "MOSFET trigger/driver board, sold with a 2-pin and a 3-pin screw terminal",
     "location": "",
     "notes": "Bought at hobbymarket.ro, 17.50 incl. VAT. Still in bag.",
@@ -343,7 +343,7 @@
   },
   {
     "id": "item-e6226501",
-    "quantity": 1,
+    "quantity": 2,
     "description": "Red A4988 stepper driver board with a small heatsink, still sealed in its anti-static bag",
     "location": "",
     "notes": "Bought at hobbymarket.ro, 11.00 incl. VAT. Pairs with the NEMA 17 stepper.",
@@ -459,5 +459,745 @@
     "added": "2026-12-03",
     "name": "10W high-power LED with wires soldered on",
     "category": "LED"
+  },
+  {
+    "id": "item-df9f3d85",
+    "name": "TIP41C NPN power transistor",
+    "category": "Transistor",
+    "quantity": 4,
+    "description": "TO-220 NPN power transistor (Fairchild)",
+    "location": "",
+    "notes": "Companion to the TIP31C.",
+    "source": "",
+    "tags": [
+      "power transistor",
+      "to-220",
+      "npn",
+      "tip41"
+    ],
+    "specs": {
+      "type": "NPN",
+      "package": "TO-220",
+      "Vce": "100V",
+      "Ic": "6A",
+      "power": "65W"
+    },
+    "photo": "transistor-tip41c-x4.jpg",
+    "confidence": "high",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-7e32f4c9",
+    "name": "NEMA 17 stepper motor mounting bracket",
+    "category": "Mechanical",
+    "quantity": 1,
+    "description": "Black L-shaped metal bracket with a centre hole and four screw holes",
+    "location": "",
+    "notes": "Size judged from the hole pattern; check against your NEMA 17 motor.",
+    "source": "",
+    "tags": [
+      "bracket",
+      "nema17",
+      "stepper",
+      "mount"
+    ],
+    "specs": {
+      "fits": "NEMA 17 (assumed)",
+      "material": "black coated steel"
+    },
+    "photo": "nema17-motor-bracket.jpg",
+    "confidence": "medium",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-4be95208",
+    "name": "Adjustable DC-DC step-up (boost) module",
+    "category": "Power",
+    "quantity": 3,
+    "description": "Blue boost converter boards with a multi-turn trimmer, VIN and VOUT screw pads",
+    "location": "",
+    "notes": "Chip not readable; looks like the common MT3608 style (2A) boards. Check the chip marking before relying on current ratings.",
+    "source": "",
+    "tags": [
+      "boost",
+      "step-up",
+      "dc-dc",
+      "power",
+      "voltage converter"
+    ],
+    "specs": {
+      "type": "step-up / boost converter",
+      "adjustable": "yes (trimmer)"
+    },
+    "photo": "boost-converters.jpg",
+    "confidence": "medium",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-0f00d06a",
+    "name": "MP1584 mini buck converter module",
+    "category": "Power",
+    "quantity": 4,
+    "description": "Small green adjustable step-down module, MP1584 chip with 4R7 inductor",
+    "location": "",
+    "notes": "",
+    "source": "",
+    "tags": [
+      "buck",
+      "step-down",
+      "dc-dc",
+      "power",
+      "mp1584",
+      "voltage converter"
+    ],
+    "specs": {
+      "chip": "MP1584",
+      "type": "step-down / buck converter",
+      "max current": "3A (typical)",
+      "input": "4.5-28V (typical)"
+    },
+    "photo": "buck-mp1584.jpg",
+    "confidence": "high",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-66c0dfd6",
+    "name": "TP4056 USB-C lithium charger module",
+    "category": "Power",
+    "quantity": 9,
+    "description": "1A Li-ion/LiPo charging boards with USB-C connector (marked 4056)",
+    "location": "",
+    "notes": "Quantity counted from the photo - please confirm. Some may have protection circuit variants, check before use.",
+    "source": "",
+    "tags": [
+      "tp4056",
+      "charger",
+      "lithium",
+      "li-ion",
+      "battery",
+      "usb-c",
+      "power"
+    ],
+    "specs": {
+      "chip": "TP4056",
+      "type": "Li-ion charger",
+      "connector": "USB-C",
+      "charge current": "1A (typical)"
+    },
+    "photo": "tp4056.jpg",
+    "confidence": "high",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-66ec23fd",
+    "name": "ESP32 DevKit board (ESP-WROOM-32)",
+    "category": "Microcontroller",
+    "quantity": 2,
+    "description": "ESP32 development boards with micro-USB, one marked Plusivo ESP-WROOM-32",
+    "location": "",
+    "notes": "",
+    "source": "",
+    "tags": [
+      "esp32",
+      "wifi",
+      "bluetooth",
+      "microcontroller",
+      "devkit"
+    ],
+    "specs": {
+      "chip": "ESP32 (ESP-WROOM-32)",
+      "wifi": "2.4 GHz",
+      "bluetooth": "yes",
+      "usb": "micro-USB",
+      "voltage": "3.3V logic"
+    },
+    "photo": "esp32.jpg",
+    "confidence": "high",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-920a8740",
+    "name": "Heavy-duty toggle switch",
+    "category": "Switch",
+    "quantity": 1,
+    "description": "Large metal toggle switch with screw terminals",
+    "location": "",
+    "notes": "Contact configuration and ratings unknown.",
+    "source": "",
+    "tags": [
+      "switch",
+      "toggle",
+      "power switch"
+    ],
+    "specs": {
+      "type": "toggle",
+      "terminals": "screw"
+    },
+    "photo": "toggle-large.jpg",
+    "confidence": "medium",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-d44d739c",
+    "name": "Mini toggle switch (blue)",
+    "category": "Switch",
+    "quantity": 1,
+    "description": "Small panel-mount toggle switch with solder pins",
+    "location": "",
+    "notes": "",
+    "source": "",
+    "tags": [
+      "switch",
+      "toggle",
+      "panel mount"
+    ],
+    "specs": {
+      "type": "mini toggle",
+      "pins": "3"
+    },
+    "photo": "toggle-mini.jpg",
+    "confidence": "medium",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-f1b68ffc",
+    "name": "Tactile push button breakout board",
+    "category": "Switch",
+    "quantity": 1,
+    "description": "Small blue board with a push button and two header pins",
+    "location": "",
+    "notes": "",
+    "source": "",
+    "tags": [
+      "button",
+      "push button",
+      "switch",
+      "breakout"
+    ],
+    "specs": {
+      "type": "tactile button on board"
+    },
+    "photo": "button-board.jpg",
+    "confidence": "medium",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-c000d43d",
+    "name": "2-channel relay module 5V",
+    "category": "Module",
+    "quantity": 1,
+    "description": "Two SRD-05VDC-SL-C relays on a board with screw terminals (marked 2 Relay Module)",
+    "location": "",
+    "notes": "",
+    "source": "",
+    "tags": [
+      "relay",
+      "switch",
+      "mains",
+      "module",
+      "5v"
+    ],
+    "specs": {
+      "channels": "2",
+      "coil voltage": "5V",
+      "contacts": "10A 250VAC / 30VDC"
+    },
+    "photo": "relay-2ch.jpg",
+    "confidence": "high",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-8acfe80a",
+    "name": "1-channel relay module 5V (Keyes)",
+    "category": "Module",
+    "quantity": 1,
+    "description": "Single SRD-05VDC-SL-C relay board marked Keyes_SR1y",
+    "location": "",
+    "notes": "",
+    "source": "",
+    "tags": [
+      "relay",
+      "switch",
+      "keyes",
+      "module",
+      "5v"
+    ],
+    "specs": {
+      "channels": "1",
+      "coil voltage": "5V",
+      "contacts": "10A 250VAC / 30VDC"
+    },
+    "photo": "relay-1ch.jpg",
+    "confidence": "high",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-6763b150",
+    "name": "0.91 inch OLED display (I2C)",
+    "category": "Display",
+    "quantity": 1,
+    "description": "Small blue OLED board with pins GND VCC SCL SDA",
+    "location": "",
+    "notes": "Size and controller judged from the shape; the usual 0.91 inch module uses an SSD1306.",
+    "source": "",
+    "tags": [
+      "oled",
+      "display",
+      "i2c",
+      "ssd1306",
+      "screen"
+    ],
+    "specs": {
+      "size": "0.91 inch (assumed)",
+      "interface": "I2C",
+      "resolution": "128x32 (typical)",
+      "pins": "GND, VCC, SCL, SDA"
+    },
+    "photo": "oled.jpg",
+    "confidence": "medium",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-238b3a3d",
+    "name": "HC-SR04 ultrasonic distance sensor",
+    "category": "Sensor",
+    "quantity": 2,
+    "description": "Two HC-SR04 ultrasonic ranging modules (Vcc, Trig, Echo, Gnd)",
+    "location": "",
+    "notes": "",
+    "source": "",
+    "tags": [
+      "ultrasonic",
+      "distance",
+      "range",
+      "hc-sr04",
+      "sensor"
+    ],
+    "specs": {
+      "type": "ultrasonic distance",
+      "voltage": "5V",
+      "range": "2-400 cm (typical)"
+    },
+    "photo": "hcsr04.jpg",
+    "confidence": "high",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-f1ae5a3d",
+    "name": "DHT11 temperature and humidity sensor module",
+    "category": "Sensor",
+    "quantity": 1,
+    "description": "Blue DHT11 on a black Keyes board with 3 pins",
+    "location": "",
+    "notes": "",
+    "source": "",
+    "tags": [
+      "dht11",
+      "temperature",
+      "humidity",
+      "keyes",
+      "sensor"
+    ],
+    "specs": {
+      "measures": "temperature, humidity",
+      "type": "DHT11",
+      "interface": "1-wire digital"
+    },
+    "photo": "dht11.jpg",
+    "confidence": "high",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-5e5d4d26",
+    "name": "DHT22 / AM2302 temperature and humidity sensor module",
+    "category": "Sensor",
+    "quantity": 1,
+    "description": "White DHT22-style sensor on a black board with 3 pins",
+    "location": "",
+    "notes": "Body has no readable marking; the white case suggests DHT22.",
+    "source": "",
+    "tags": [
+      "dht22",
+      "am2302",
+      "temperature",
+      "humidity",
+      "sensor"
+    ],
+    "specs": {
+      "measures": "temperature, humidity",
+      "type": "DHT22 (AM2302) assumed",
+      "interface": "1-wire digital"
+    },
+    "photo": "dht22.jpg",
+    "confidence": "medium",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-f8ad9d1b",
+    "name": "CJMCU-280 pressure sensor (BMP280/BME280)",
+    "category": "Sensor",
+    "quantity": 1,
+    "description": "Purple breakout board marked CJMCU-280 with pins VCC GND SDI SCK CSB SDO",
+    "location": "",
+    "notes": "Board says 280 only. Check whether the chip is BMP280 (no humidity) or BME280.",
+    "source": "",
+    "tags": [
+      "bmp280",
+      "bme280",
+      "pressure",
+      "barometer",
+      "sensor",
+      "i2c",
+      "spi"
+    ],
+    "specs": {
+      "measures": "pressure, temperature (humidity if BME280)",
+      "interface": "I2C / SPI",
+      "pins": "VCC, GND, SDI, SCK, CSB, SDO"
+    },
+    "photo": "bmp280.jpg",
+    "confidence": "medium",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-1b4b61df",
+    "name": "Water level sensor (Funduino)",
+    "category": "Sensor",
+    "quantity": 1,
+    "description": "Red PCB with exposed traces, 3 pins S + -",
+    "location": "",
+    "notes": "",
+    "source": "",
+    "tags": [
+      "water",
+      "level",
+      "rain",
+      "funduino",
+      "sensor",
+      "terrarium"
+    ],
+    "specs": {
+      "type": "water level / rain sensor",
+      "output": "analog",
+      "pins": "S, +, -"
+    },
+    "photo": "water-level.jpg",
+    "confidence": "high",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-d661a45e",
+    "name": "HLK-PM01 AC-DC power supply module 5V",
+    "category": "Power",
+    "quantity": 1,
+    "description": "Compact 220 V AC to 5 V DC module, still in its bag",
+    "location": "",
+    "notes": "Bag label: 'Sursa de Tensiune Ultra Compacta HLK-PM01 AC 220V - DC 5V'. Mains voltage, handle with care.",
+    "source": "",
+    "tags": [
+      "hlk-pm01",
+      "power supply",
+      "ac-dc",
+      "5v",
+      "mains"
+    ],
+    "specs": {
+      "model": "HLK-PM01",
+      "input": "100-240V AC",
+      "output": "5V DC",
+      "power": "3W"
+    },
+    "photo": "hlk-pm01.jpg",
+    "confidence": "high",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-b4df48cd",
+    "name": "JGA25-370 DC gear motor 6V 170 rpm",
+    "category": "Motor",
+    "quantity": 1,
+    "description": "Metal gearbox DC motor, label ASLONG JGA25-370-6V-170rpm",
+    "location": "",
+    "notes": "",
+    "source": "",
+    "tags": [
+      "gear motor",
+      "dc motor",
+      "jga25-370",
+      "aslong",
+      "motor"
+    ],
+    "specs": {
+      "model": "JGA25-370",
+      "voltage": "6V",
+      "speed": "170 rpm",
+      "shaft": "6 mm D-shaft (typical)"
+    },
+    "photo": "gear-motor.jpg",
+    "confidence": "high",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-64431e02",
+    "name": "MG996R servo with red 25T horn",
+    "category": "Servo",
+    "quantity": 1,
+    "description": "Metal gear servo marked MG996R, with an aluminium 25-tooth servo arm",
+    "location": "",
+    "notes": "",
+    "source": "",
+    "tags": [
+      "servo",
+      "mg996r",
+      "metal gear",
+      "motor"
+    ],
+    "specs": {
+      "model": "MG996R",
+      "type": "metal gear servo",
+      "voltage": "4.8-7.2V (typical)",
+      "horn": "25T aluminium"
+    },
+    "photo": "servo-mg996r.jpg",
+    "confidence": "high",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-28cf66f3",
+    "name": "Waterproof temperature probe (DS18B20 style)",
+    "category": "Sensor",
+    "quantity": 1,
+    "description": "Stainless steel probe on a long black cable, in a bag with a Romanian label (Senzor de Temperatura Rezistent la Apa)",
+    "location": "",
+    "notes": "Label says 'waterproof temperature sensor'; the DS18B20 type is the usual one but not stated visibly.",
+    "source": "",
+    "tags": [
+      "ds18b20",
+      "temperature",
+      "waterproof",
+      "probe",
+      "sensor",
+      "terrarium"
+    ],
+    "specs": {
+      "measures": "temperature",
+      "probe": "stainless steel waterproof",
+      "type": "DS18B20 (assumed)"
+    },
+    "photo": "ds18b20.jpg",
+    "confidence": "medium",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-b51fefdf",
+    "name": "Light sensor module (LDR)",
+    "category": "Sensor",
+    "quantity": 1,
+    "description": "Blue board with a photoresistor and comparator, 3 pins",
+    "location": "",
+    "notes": "",
+    "source": "",
+    "tags": [
+      "light",
+      "ldr",
+      "photoresistor",
+      "sensor"
+    ],
+    "specs": {
+      "measures": "light level",
+      "type": "LDR module",
+      "pins": "3"
+    },
+    "photo": "light-sensor.jpg",
+    "confidence": "high",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-13bfb514",
+    "name": "Big push button module",
+    "category": "Switch",
+    "quantity": 1,
+    "description": "Black board marked BUTTON with a large grey cap, 3 pins plus a JST connector",
+    "location": "",
+    "notes": "",
+    "source": "",
+    "tags": [
+      "button",
+      "push button",
+      "keyes",
+      "switch"
+    ],
+    "specs": {
+      "type": "push button module",
+      "pins": "S, +, -"
+    },
+    "photo": "button-module.jpg",
+    "confidence": "high",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-377b8d98",
+    "name": "Buzzer module (Keyes)",
+    "category": "Module",
+    "quantity": 1,
+    "description": "Black Keyes board with a round buzzer and 3 pins",
+    "location": "",
+    "notes": "Active or passive type not known - test with a plain 5V supply.",
+    "source": "",
+    "tags": [
+      "buzzer",
+      "sound",
+      "keyes",
+      "alarm"
+    ],
+    "specs": {
+      "type": "buzzer module",
+      "pins": "S, +, -"
+    },
+    "photo": "buzzer.jpg",
+    "confidence": "medium",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-86a04913",
+    "name": "Laser diode module (Keyes)",
+    "category": "Module",
+    "quantity": 1,
+    "description": "Red laser diode on a black Keyes board with 3 pins",
+    "location": "",
+    "notes": "Laser: avoid pointing at eyes.",
+    "source": "",
+    "tags": [
+      "laser",
+      "keyes",
+      "red laser"
+    ],
+    "specs": {
+      "type": "laser diode module",
+      "colour": "red",
+      "pins": "S, +, -"
+    },
+    "photo": "laser.jpg",
+    "confidence": "high",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-cd185998",
+    "name": "Soil moisture sensor (resistive)",
+    "category": "Sensor",
+    "quantity": 1,
+    "description": "Purple board with two long probes",
+    "location": "",
+    "notes": "",
+    "source": "",
+    "tags": [
+      "soil",
+      "moisture",
+      "plant",
+      "sensor",
+      "terrarium"
+    ],
+    "specs": {
+      "measures": "soil moisture",
+      "type": "resistive probe"
+    },
+    "photo": "soil-moisture.jpg",
+    "confidence": "high",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-5302d72b",
+    "name": "ESP-01 WiFi module (ESP8266)",
+    "category": "Microcontroller",
+    "quantity": 1,
+    "description": "Small black ESP8266 module with 8 pins and a PCB antenna",
+    "location": "",
+    "notes": "Looks like an ESP-01/01S; needs a 3.3V supply.",
+    "source": "",
+    "tags": [
+      "esp8266",
+      "esp-01",
+      "wifi",
+      "microcontroller"
+    ],
+    "specs": {
+      "chip": "ESP8266",
+      "wifi": "2.4 GHz",
+      "pins": "8 (2x4)",
+      "voltage": "3.3V"
+    },
+    "photo": "esp01.jpg",
+    "confidence": "medium",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-e6bd71b0",
+    "name": "Keyes sensor module with TO-92 part",
+    "category": "Sensor",
+    "quantity": 1,
+    "description": "Black Keyes 3-pin board carrying a small TO-92 component",
+    "location": "",
+    "notes": "Cannot tell the sensor type from the photo (possibly a DS18B20 temperature module or a Hall sensor). Read the part marking.",
+    "source": "",
+    "tags": [
+      "keyes",
+      "sensor",
+      "to-92"
+    ],
+    "specs": {
+      "pins": "S, +, -"
+    },
+    "photo": "keyes-to92.jpg",
+    "confidence": "low",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-5aeb233a",
+    "name": "3.5 mm TRRS audio jack breakout",
+    "category": "Module",
+    "quantity": 1,
+    "description": "Small red breakout board for a 3.5 mm jack, pins TIP RING1 RING2 SLEEVE",
+    "location": "",
+    "notes": "",
+    "source": "",
+    "tags": [
+      "audio",
+      "jack",
+      "trrs",
+      "breakout"
+    ],
+    "specs": {
+      "type": "3.5 mm TRRS jack breakout",
+      "pins": "TIP, RING1, RING2, SLEEVE"
+    },
+    "photo": "trrs-jack.jpg",
+    "confidence": "medium",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-97d25b63",
+    "name": "Mini submersible water pump (USB)",
+    "category": "Pump",
+    "quantity": 1,
+    "description": "Small black submersible pump with an attached USB-A cable",
+    "location": "",
+    "notes": "Check flow rate and head by testing.",
+    "source": "",
+    "tags": [
+      "pump",
+      "water",
+      "usb",
+      "5v",
+      "terrarium",
+      "aquarium"
+    ],
+    "specs": {
+      "type": "submersible pump",
+      "power": "USB 5V",
+      "outlet": "top spout"
+    },
+    "photo": "pump.jpg",
+    "confidence": "high",
+    "added": "2026-12-03"
   }
 ]
