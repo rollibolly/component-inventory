@@ -49,7 +49,8 @@ def haystack(item):
 
 def matches(item, query):
     h = haystack(item)
-    return all(t in h for t in tokens(query))
+    # each keyword must start a word, so "led" matches "LED" but not "controlled"
+    return all(re.search(r"(?<![a-z0-9])" + re.escape(t), h) for t in tokens(query))
 
 
 def analyse_project(project, items):
