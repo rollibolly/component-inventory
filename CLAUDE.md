@@ -1,0 +1,23 @@
+# Component Inventory
+
+Local app to track DIY electronics parts. Python stdlib server (`server.py`), static UI in `static/`,
+data in `data/inventory.json` and `data/projects.json` (committed, human readable). Photos in `data/photos/`.
+
+## Adding parts from a photo (the main workflow)
+When the user shows a picture of a component: identify it, then add it by either
+- POSTing to `http://localhost:8000/api/items` if the server is running, or
+- editing `data/inventory.json` directly (the server re-reads files on each request).
+
+Item fields: `id` (`item-xxxxxxxx`), `name`, `category`, `quantity`, `description`, `specs` (object),
+`location`, `tags` (list), `notes`, `photo` (filename in data/photos), `added` (ISO date).
+Before adding, search existing items (`GET /api/items?q=...`) and bump `quantity` instead of duplicating.
+Use consistent categories: LED, Microcontroller, Motor, Servo, Sensor, Resistor, Capacitor, Display, Wire, Switch, Battery, Transistor, IC, Module, Misc.
+Put searchable words in name/specs/tags, because project requirements match by keyword.
+If unsure of the exact part, say so and ask rather than guess.
+
+## Projects
+`data/projects.json`: `requirements` are `{query, qty, optional?, note?}`; `query` is space separated keywords that
+must ALL appear in an item's name/category/description/tags/specs. Suggest buildable projects via `GET /api/analysis`.
+
+## Run
+`python server.py [port]` -> http://localhost:8000. Commit data changes with the code.

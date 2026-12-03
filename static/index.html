@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Component Inventory</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand"><span class="logo">⚡</span> Component Inventory</div>
+  <nav>
+    <button data-tab="inventory" class="active">📦 Inventory</button>
+    <button data-tab="build">🛠️ What can I build?</button>
+    <button data-tab="projects">📋 Projects</button>
+  </nav>
+  <div class="stats" id="stats"></div>
+</header>
+
+<main>
+  <!-- INVENTORY -->
+  <section id="tab-inventory">
+    <div class="toolbar">
+      <input id="search" type="search" placeholder="Search parts… e.g. “red led”, “esp32”, “5v motor”" autofocus>
+      <select id="catFilter"></select>
+      <button class="primary" id="addItem">＋ Add part</button>
+    </div>
+    <div class="chips" id="chips"></div>
+    <div id="items" class="grid"></div>
+  </section>
+
+  <!-- BUILD -->
+  <section id="tab-build" hidden>
+    <p class="hint">Projects ranked by how well your current stock covers them. Parts are matched by keywords in name, category, tags and specs.</p>
+    <div id="analysis" class="grid projects"></div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="tab-projects" hidden>
+    <div class="toolbar">
+      <span class="hint" style="flex:1">Define what a project needs. Each requirement is a keyword search + quantity.</span>
+      <button class="primary" id="addProject">＋ New project</button>
+    </div>
+    <div id="projectList" class="grid projects"></div>
+  </section>
+</main>
+
+<dialog id="itemDlg">
+  <form method="dialog" id="itemForm">
+    <h2 id="itemTitle">Add part</h2>
+    <div class="photoRow">
+      <img id="itemPhotoPrev" alt="" hidden>
+      <label class="photoBtn">📷 Photo<input type="file" id="itemPhoto" accept="image/*" hidden></label>
+    </div>
+    <label>Name<input name="name" required placeholder="e.g. 5mm red LED"></label>
+    <div class="row">
+      <label>Category<input name="category" list="catList" placeholder="LED, Microcontroller, Motor…"></label>
+      <label>Quantity<input name="quantity" type="number" min="0" value="1"></label>
+    </div>
+    <datalist id="catList"></datalist>
+    <label>Description<input name="description" placeholder="Short description"></label>
+    <label>Specs <small>(one per line: key: value)</small>
+      <textarea name="specs" rows="3" placeholder="voltage: 3.3V&#10;color: red"></textarea></label>
+    <div class="row">
+      <label>Location<input name="location" placeholder="Box A / drawer 3"></label>
+      <label>Tags <small>(comma separated)</small><input name="tags" placeholder="arduino, 5v"></label>
+    </div>
+    <label>Notes / source<input name="notes" placeholder="Ordered from AliExpress 2022…"></label>
+    <menu>
+      <button type="button" class="danger" id="itemDelete" hidden>Delete</button>
+      <span class="spacer"></span>
+      <button value="cancel" class="ghost">Cancel</button>
+      <button value="ok" class="primary" id="itemSave">Save</button>
+    </menu>
+  </form>
+</dialog>
+
+<dialog id="projDlg">
+  <form method="dialog" id="projForm">
+    <h2 id="projTitle">New project</h2>
+    <label>Name<input name="name" required></label>
+    <label>Description<input name="description"></label>
+    <div class="row">
+      <label>Difficulty
+        <select name="difficulty"><option>Beginner</option><option>Intermediate</option><option>Advanced</option></select></label>
+      <label>Link<input name="url" placeholder="https://…"></label>
+    </div>
+    <h3>Requirements</h3>
+    <div id="reqs"></div>
+    <button type="button" class="ghost" id="addReq">＋ Add requirement</button>
+    <menu>
+      <button type="button" class="danger" id="projDelete" hidden>Delete</button>
+      <span class="spacer"></span>
+      <button value="cancel" class="ghost">Cancel</button>
+      <button value="ok" class="primary" id="projSave">Save</button>
+    </menu>
+  </form>
+</dialog>
+
+<div id="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>

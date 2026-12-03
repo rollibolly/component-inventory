@@ -1,0 +1,39 @@
+[
+  {
+    "id": "proj-blink01",
+    "name": "Blinking LED (hello world)",
+    "description": "The classic first project: an LED blinking from a microcontroller pin.",
+    "difficulty": "Beginner",
+    "url": "",
+    "requirements": [
+      {"query": "microcontroller", "qty": 1},
+      {"query": "led", "qty": 1},
+      {"query": "resistor", "qty": 1, "note": "220-330 ohm"}
+    ]
+  },
+  {
+    "id": "proj-servo01",
+    "name": "Servo sweeper",
+    "description": "Control a hobby servo with a potentiometer.",
+    "difficulty": "Beginner",
+    "url": "",
+    "requirements": [
+      {"query": "microcontroller", "qty": 1},
+      {"query": "servo", "qty": 1},
+      {"query": "potentiometer", "qty": 1},
+      {"query": "jumper wire", "qty": 5, "optional": true}
+    ]
+  },
+  {
+    "id": "proj-weather01",
+    "name": "Mini weather station",
+    "description": "Read temperature and humidity and show it on a small display.",
+    "difficulty": "Intermediate",
+    "url": "",
+    "requirements": [
+      {"query": "microcontroller wifi", "qty": 1, "note": "ESP32 / ESP8266"},
+      {"query": "temperature humidity sensor", "qty": 1, "note": "DHT22 / BME280"},
+      {"query": "display", "qty": 1, "note": "OLED or LCD"}
+    ]
+  }
+]
