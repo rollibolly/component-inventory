@@ -178,9 +178,9 @@
         "note": "MP1584 for battery power"
       }
     ],
-    "status": "planned",
+    "status": "done",
     "steps": [],
-    "notes": "",
+    "notes": "Built: weather-station ESP32 with BME280 (esphome/weather-station.yaml) reporting temperature, humidity and pressure to Home Assistant.",
     "photo": ""
   },
   {
@@ -608,7 +608,7 @@
         "done": false
       }
     ],
-    "notes": "Topic: 3D printing",
+    "notes": "Topic: 3D printing\nBuild as an ESPHome device so it shows up in Home Assistant, like the existing aquarium, CO2 and weather nodes.",
     "photo": ""
   },
   {
@@ -648,7 +648,7 @@
         "done": false
       }
     ],
-    "notes": "Topic: 3D printing",
+    "notes": "Topic: 3D printing\nSimplest route: wire the switch to a spare input on the printer mainboard and use a Klipper filament_switch_sensor; Home Assistant sees the state through Moonraker. The ESP32 is only needed for notifications.",
     "photo": ""
   },
   {
@@ -703,22 +703,14 @@
         "done": false
       }
     ],
-    "notes": "Topic: 3D printing",
+    "notes": "Topic: 3D printing\nBuild as an ESPHome device so it shows up in Home Assistant, like the existing aquarium, CO2 and weather nodes.",
     "photo": ""
   },
   {
-    "name": "Klipper camera with light",
-    "description": "Webcam for the printer on the BTT CB1, with a dimmable LED light and a pan/tilt option.",
+    "name": "Klipper-controlled printer light",
+    "description": "The Mainsail webcam already exists in Home Assistant. What is left is a bright dimmable light for it, driven by a Klipper output pin (the Set Pin macro is already available through Moonraker).",
     "difficulty": "Intermediate",
     "requirements": [
-      {
-        "query": "cb1 compute",
-        "qty": 1
-      },
-      {
-        "query": "camera module",
-        "qty": 1
-      },
       {
         "query": "high-power led",
         "qty": 1,
@@ -729,12 +721,6 @@
         "qty": 1
       },
       {
-        "query": "metal gear servo",
-        "qty": 2,
-        "optional": true,
-        "note": "optional pan/tilt, you have one MG996R"
-      },
-      {
         "query": "power supply 12",
         "qty": 1
       }
@@ -743,23 +729,23 @@
     "status": "idea",
     "steps": [
       {
-        "text": "Connect the camera to the CB1",
+        "text": "Print a light mount and heatsink holder",
         "done": false
       },
       {
-        "text": "Set up crowsnest/mjpg-streamer",
+        "text": "Wire the LED to the MOSFET module and a spare printer-board output pin",
         "done": false
       },
       {
-        "text": "Wire the LED to a MOSFET and dim it",
+        "text": "Add an output_pin in Klipper and a light toggle in Mainsail/HA",
         "done": false
       },
       {
-        "text": "Print a camera mount and light holder",
+        "text": "Optionally dim it automatically while printing",
         "done": false
       }
     ],
-    "notes": "Topic: 3D printing",
+    "notes": "Topic: 3D printing\nCamera part dropped: Mainsail webcam and Crowsnest are already running.",
     "photo": ""
   },
   {
@@ -801,7 +787,7 @@
         "done": false
       }
     ],
-    "notes": "Topic: 3D printing",
+    "notes": "Topic: 3D printing\nCheck first: Tapo Controller is installed in Home Assistant, so a smart plug may already switch the printer. Moonraker also exposes an emergency-stop button.",
     "photo": ""
   },
   {
@@ -844,7 +830,7 @@
         "done": false
       }
     ],
-    "notes": "Topic: 3D printing",
+    "notes": "Topic: 3D printing\nTemplate: esphome/co2-monitor.yaml in the home-assistant repo (HX711 + calibration buttons + template sensors).",
     "photo": ""
   },
   {
@@ -879,16 +865,14 @@
   },
   {
     "name": "Aquarium auto top-off",
-    "description": "Tops up evaporated water from a reservoir with a pump, with a second sensor as overfill protection.",
+    "description": "The Aquarium ESPHome node already measures the ATO reservoir and pump water levels. Left to build: switching the top-off pump from HA/ESPHome, with a hard overfill cutoff.",
     "difficulty": "Intermediate",
     "requirements": [
       {
-        "query": "microcontroller wifi",
-        "qty": 1
-      },
-      {
-        "query": "water level sensor",
-        "qty": 1
+        "query": "ultrasonic",
+        "qty": 1,
+        "optional": true,
+        "note": "already installed on the aquarium node (ATO Water Level, Pump Water Level)"
       },
       {
         "query": "water pump",
@@ -908,28 +892,32 @@
     "status": "idea",
     "steps": [
       {
-        "text": "Place sensors at the target level",
+        "text": "Pick a free GPIO on the aquarium node for the pump switch",
         "done": false
       },
       {
-        "text": "Add a maximum run time per fill",
+        "text": "Add a switch with a maximum run time in ESPHome",
         "done": false
       },
       {
-        "text": "Fit a float switch as a hard cutoff",
+        "text": "Fit a float switch wired in series with the pump as hard overfill cutoff",
         "done": false
       },
       {
-        "text": "Alert when the reservoir is empty",
+        "text": "Add an HA automation: top off when the tank level is low and the reservoir is not empty",
+        "done": false
+      },
+      {
+        "text": "Alert when the reservoir is low",
         "done": false
       }
     ],
-    "notes": "Topic: Aquarium",
+    "notes": "Topic: Aquarium\nReuse the existing Aquarium ESPHome node if it has a free GPIO, otherwise add a second small ESP. Add pump run-time limit and a float switch as a hard cutoff independent of the software.",
     "photo": ""
   },
   {
     "name": "Aquarium monitor",
-    "description": "Logs water temperature with the waterproof probe and shows it on a web page; alerts when out of range.",
+    "description": "Built: Aquarium ESPHome node (ESP8266 NodeMCU) reports water temperature, air temperature/humidity and two ultrasonic water levels to Home Assistant.",
     "difficulty": "Beginner",
     "requirements": [
       {
@@ -952,22 +940,22 @@
       }
     ],
     "id": "proj-3f930a86",
-    "status": "idea",
+    "status": "done",
     "steps": [
       {
         "text": "Wire the probe with a 4.7k pull-up",
-        "done": false
+        "done": true
       },
       {
         "text": "Publish readings over WiFi",
-        "done": false
+        "done": true
       },
       {
         "text": "Add an alert threshold",
-        "done": false
+        "done": true
       }
     ],
-    "notes": "Topic: Aquarium",
+    "notes": "Topic: Aquarium\nSource: home-assistant repo, esphome/esphome-web-a7b32b.yaml. DS18B20 water temp, AM2302 air temp+humidity, 2x ultrasonic (ATO reservoir level, pump level). Firmware still on ESPHome 2024.12.2 (see HA docs/todo.md).",
     "photo": ""
   },
   {
@@ -1011,7 +999,7 @@
         "done": false
       }
     ],
-    "notes": "Topic: Aquarium",
+    "notes": "Topic: Aquarium\nBuild as an ESPHome device so it shows up in Home Assistant, like the existing aquarium, CO2 and weather nodes.",
     "photo": ""
   },
   {
@@ -1066,7 +1054,7 @@
         "done": false
       }
     ],
-    "notes": "Topic: Aquarium",
+    "notes": "Topic: Aquarium\nBuild as an ESPHome device so it shows up in Home Assistant, like the existing aquarium, CO2 and weather nodes.",
     "photo": ""
   },
   {
@@ -1108,7 +1096,7 @@
         "done": false
       }
     ],
-    "notes": "Topic: Aquarium / cats",
+    "notes": "Topic: Aquarium / cats\nBuild as an ESPHome device so it shows up in Home Assistant, like the existing aquarium, CO2 and weather nodes.",
     "photo": ""
   },
   {
@@ -1157,7 +1145,7 @@
         "done": false
       }
     ],
-    "notes": "Topic: Terrarium",
+    "notes": "Topic: Terrarium\nBuild as an ESPHome device so it shows up in Home Assistant, like the existing aquarium, CO2 and weather nodes.",
     "photo": ""
   },
   {
@@ -1208,7 +1196,7 @@
         "done": false
       }
     ],
-    "notes": "Topic: Terrarium",
+    "notes": "Topic: Terrarium\nBuild as an ESPHome device so it shows up in Home Assistant, like the existing aquarium, CO2 and weather nodes.",
     "photo": ""
   },
   {
@@ -1249,7 +1237,7 @@
         "done": false
       }
     ],
-    "notes": "Topic: Terrarium",
+    "notes": "Topic: Terrarium\nBuild as an ESPHome device so it shows up in Home Assistant, like the existing aquarium, CO2 and weather nodes.",
     "photo": ""
   },
   {
@@ -1307,7 +1295,7 @@
         "done": false
       }
     ],
-    "notes": "Topic: Cats",
+    "notes": "Topic: Cats\nTemplate: esphome/co2-monitor.yaml in the home-assistant repo (HX711 + calibration buttons + template sensors).\nBuild as an ESPHome device so it shows up in Home Assistant, like the existing aquarium, CO2 and weather nodes.",
     "photo": ""
   },
   {
@@ -1345,7 +1333,7 @@
         "done": false
       }
     ],
-    "notes": "Topic: Cats",
+    "notes": "Topic: Cats\nBuild as an ESPHome device so it shows up in Home Assistant, like the existing aquarium, CO2 and weather nodes.",
     "photo": ""
   },
   {
@@ -1388,7 +1376,7 @@
         "done": false
       }
     ],
-    "notes": "Topic: Cats",
+    "notes": "Topic: Cats\nBuild as an ESPHome device so it shows up in Home Assistant, like the existing aquarium, CO2 and weather nodes.",
     "photo": ""
   },
   {
@@ -1432,7 +1420,7 @@
         "done": false
       }
     ],
-    "notes": "Topic: Cats",
+    "notes": "Topic: Cats\nTemplate: esphome/co2-monitor.yaml in the home-assistant repo (HX711 + calibration buttons + template sensors).\nBuild as an ESPHome device so it shows up in Home Assistant, like the existing aquarium, CO2 and weather nodes.",
     "photo": ""
   },
   {
@@ -1465,7 +1453,37 @@
         "done": false
       }
     ],
-    "notes": "Topic: Cats",
+    "notes": "Topic: Cats\nCheck first: the Eufy Security integration is installed in Home Assistant, so a camera may already cover this.",
+    "photo": ""
+  },
+  {
+    "name": "CO2 bottle scale (aquarium)",
+    "description": "Built: ESP32 + HX711 + load cell weighs the aquarium CO2 bottle and reports gas remaining, daily usage and hourly consumption to Home Assistant.",
+    "difficulty": "Intermediate",
+    "requirements": [
+      {
+        "query": "hx711",
+        "qty": 1
+      },
+      {
+        "query": "esp32",
+        "qty": 1
+      },
+      {
+        "query": "load cell bar | load cell 5kg",
+        "qty": 1,
+        "note": "installed in the field; not in this inventory"
+      }
+    ],
+    "id": "proj-e95da4c1",
+    "status": "done",
+    "steps": [
+      {
+        "text": "Tare and calibrate (buttons exist in HA)",
+        "done": true
+      }
+    ],
+    "notes": "Source: home-assistant repo, esphome/co2-monitor.yaml. Good template for the other scale projects (spool scale, cat feeder, litter box).",
     "photo": ""
   }
 ]
