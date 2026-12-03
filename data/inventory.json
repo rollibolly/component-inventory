@@ -839,7 +839,7 @@
     "quantity": 1,
     "description": "Purple breakout board marked CJMCU-280 with pins VCC GND SDI SCK CSB SDO",
     "location": "",
-    "notes": "Board says 280 only. Check whether the chip is BMP280 (no humidity) or BME280.",
+    "notes": "Board says 280 only. Check whether the chip is BMP280 (no humidity) or BME280. A close-up of the chip lid shows a marking like '16H UP' and a small vent hole, but that does not settle BMP280 vs BME280 - run an I2C scan (BME280 id 0x60, BMP280 id 0x58).",
     "source": "",
     "tags": [
       "bmp280",
@@ -1595,6 +1595,470 @@
       "size": "unknown, thinner than the other set"
     },
     "photo": "magnets-neodymium-thin.jpg",
+    "confidence": "low",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-691f6078",
+    "name": "1-3 W high-power LED (white, round base)",
+    "category": "LED",
+    "quantity": 49,
+    "description": "Pile of white high-power LED emitters on white round bases with two solder tabs, in a plastic box",
+    "location": "",
+    "notes": "Count is an estimate from the photo. Five of them lie upside down (grey or red underside), assumed to be the same type. Power rating not marked, check with a datasheet or test.",
+    "source": "",
+    "tags": [
+      "high power",
+      "led",
+      "white",
+      "1w",
+      "3w",
+      "emitter",
+      "lighting"
+    ],
+    "specs": {
+      "color": "cool white",
+      "power": "1-3 W (not marked)",
+      "type": "high-power emitter"
+    },
+    "photo": "led-1w-highpower-pile.jpg",
+    "confidence": "medium",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-7dc74e19",
+    "name": "10W cool white LED chip with wires",
+    "category": "LED",
+    "quantity": 1,
+    "description": "COB LED chip with red and blue wires soldered on",
+    "location": "",
+    "notes": "Needs a heatsink and constant-current driver.",
+    "source": "",
+    "tags": [
+      "high power",
+      "cob",
+      "white",
+      "lighting"
+    ],
+    "specs": {
+      "power": "10W",
+      "color": "cool white",
+      "type": "COB high-power",
+      "wires": "red + blue"
+    },
+    "photo": "led-10w-cool-white-wired.jpg",
+    "confidence": "medium",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-006a3158",
+    "name": "10W warm white LED chip with wires",
+    "category": "LED",
+    "quantity": 1,
+    "description": "COB LED chip with red and blue wires soldered on",
+    "location": "",
+    "notes": "A second warm white chip, this one already wired. Needs a heatsink and driver.",
+    "source": "",
+    "tags": [
+      "high power",
+      "cob",
+      "warm white",
+      "lighting"
+    ],
+    "specs": {
+      "power": "10W",
+      "color": "warm white",
+      "type": "COB high-power",
+      "wires": "red + blue"
+    },
+    "photo": "led-10w-warm-white-wired.jpg",
+    "confidence": "medium",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-8384d7b2",
+    "name": "10W multicolour LED chip with wires",
+    "category": "LED",
+    "quantity": 4,
+    "description": "Four 10W COB chips with a 3x3 grid of dies that look grey/pink when off, wired with red and blue leads",
+    "location": "",
+    "notes": "Colour cannot be seen when they are off. Only two wires, so probably single-colour rather than RGB. Test one. One of these may be the same chip as the earlier '10W high-power LED with wires soldered on' item.",
+    "source": "",
+    "tags": [
+      "high power",
+      "cob",
+      "rgb",
+      "multicolour",
+      "lighting"
+    ],
+    "specs": {
+      "power": "10W",
+      "type": "COB high-power, multi-die",
+      "color": "unknown (RGB or coloured)",
+      "wires": "red + blue"
+    },
+    "photo": "led-10w-rgb-wired.jpg",
+    "confidence": "low",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-2a2a66da",
+    "name": "Mini peristaltic pump with DC motor",
+    "category": "Pump",
+    "quantity": 3,
+    "description": "Small peristaltic dosing pumps with clear heads, silicone tubing and red/blue wires",
+    "location": "",
+    "notes": "Voltage and flow rate unknown (motor label unreadable). Test with a low voltage supply, start around 5-6 V.",
+    "source": "",
+    "tags": [
+      "pump",
+      "peristaltic",
+      "dosing",
+      "water",
+      "liquid",
+      "terrarium",
+      "aquarium"
+    ],
+    "specs": {
+      "type": "peristaltic pump",
+      "drive": "small DC motor",
+      "tubing": "silicone",
+      "wires": "red + blue"
+    },
+    "photo": "pumps-peristaltic.jpg",
+    "confidence": "medium",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-fc3b0dca",
+    "name": "Solar panel 136x110 mm",
+    "category": "Power",
+    "quantity": 1,
+    "description": "Small solar panel labelled 136X110-3, with red/black lead and crocodile clips",
+    "location": "",
+    "notes": "Rated voltage and current not visible. Measure open-circuit voltage in sunlight.",
+    "source": "",
+    "tags": [
+      "solar",
+      "panel",
+      "power",
+      "energy",
+      "charging"
+    ],
+    "specs": {
+      "size": "136 x 110 mm",
+      "label": "136X110-3",
+      "connection": "2 wires + crocodile clips"
+    },
+    "photo": "solar-panel-136x110.jpg",
+    "confidence": "high",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-f82c63f8",
+    "name": "4-cell battery holder (18650)",
+    "category": "Power",
+    "quantity": 1,
+    "description": "Black plastic holder for four long cells with two flying leads",
+    "location": "",
+    "notes": "Check how the four slots are wired (series or parallel) before use.",
+    "source": "",
+    "tags": [
+      "battery",
+      "holder",
+      "18650",
+      "lithium",
+      "power"
+    ],
+    "specs": {
+      "cells": "4",
+      "cell type": "18650 (assumed from slot length)",
+      "leads": "red + black"
+    },
+    "photo": "battery-holder-4x18650.jpg",
+    "confidence": "medium",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-625373cf",
+    "name": "Arduino Mega 2560 board",
+    "category": "Microcontroller",
+    "quantity": 1,
+    "description": "Blue Arduino Mega 2560 style board with USB-B and barrel jack",
+    "location": "",
+    "notes": "May be a clone, board looks standard.",
+    "source": "",
+    "tags": [
+      "arduino",
+      "mega",
+      "mega2560",
+      "atmega",
+      "microcontroller"
+    ],
+    "specs": {
+      "chip": "ATmega2560",
+      "voltage": "5V logic",
+      "io": "54 digital, 16 analog",
+      "usb": "USB-B"
+    },
+    "photo": "arduino-mega-2560.jpg",
+    "confidence": "high",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-55947e37",
+    "name": "Arduino Uno R3 board",
+    "category": "Microcontroller",
+    "quantity": 1,
+    "description": "Blue board marked ARDUINO UNO with USB-B and DIP ATmega",
+    "location": "",
+    "notes": "Board text says 'Made in Italy', so possibly an original Arduino.",
+    "source": "",
+    "tags": [
+      "arduino",
+      "uno",
+      "atmega328",
+      "microcontroller"
+    ],
+    "specs": {
+      "chip": "ATmega328P (DIP)",
+      "voltage": "5V logic",
+      "io": "14 digital, 6 analog",
+      "usb": "USB-B"
+    },
+    "photo": "arduino-uno.jpg",
+    "confidence": "high",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-3d7a852f",
+    "name": "ESP32 DevKit board (USB-C)",
+    "category": "Microcontroller",
+    "quantity": 1,
+    "description": "ESP32 development board with USB-C, marked ESP-32 WiFi/Bluetooth",
+    "location": "",
+    "notes": "Different from the two micro-USB ESP32 boards.",
+    "source": "",
+    "tags": [
+      "esp32",
+      "wifi",
+      "bluetooth",
+      "microcontroller",
+      "devkit",
+      "usb-c"
+    ],
+    "specs": {
+      "chip": "ESP32",
+      "wifi": "2.4 GHz",
+      "bluetooth": "yes",
+      "usb": "USB-C",
+      "voltage": "3.3V logic",
+      "pins": "30"
+    },
+    "photo": "esp32-usbc.jpg",
+    "confidence": "high",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-32929e71",
+    "name": "8-channel relay module 5V",
+    "category": "Module",
+    "quantity": 1,
+    "description": "Eight JQC-3FF-S-Z 5 V relays with optocouplers and screw terminals",
+    "location": "",
+    "notes": "Handles mains voltage, handle with care.",
+    "source": "",
+    "tags": [
+      "relay",
+      "8 channel",
+      "switch",
+      "mains",
+      "module",
+      "5v"
+    ],
+    "specs": {
+      "channels": "8",
+      "coil voltage": "5V",
+      "contacts": "10A 250VAC",
+      "isolation": "optocoupler, JD-VCC jumper"
+    },
+    "photo": "relay-8ch.jpg",
+    "confidence": "high",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-1998d2f7",
+    "name": "LCD keypad shield 16x2 (Arduino)",
+    "category": "Display",
+    "quantity": 1,
+    "description": "16x2 character LCD on a shield with 5 buttons plus reset, jumper wires attached",
+    "location": "",
+    "notes": "Wires are soldered/attached to its header pads, remove them if you want to plug it into an Uno.",
+    "source": "",
+    "tags": [
+      "lcd",
+      "lcd1602",
+      "keypad",
+      "shield",
+      "arduino",
+      "display"
+    ],
+    "specs": {
+      "display": "16x2 characters",
+      "type": "LCD keypad shield",
+      "buttons": "select, left, up, down, right, reset",
+      "fits": "Arduino Uno"
+    },
+    "photo": "lcd-keypad-shield.jpg",
+    "confidence": "high",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-5ab2f4b6",
+    "name": "5 mm red LED",
+    "category": "LED",
+    "quantity": 20,
+    "description": "Diffused red through-hole LEDs from the assorted LED box",
+    "location": "LED assortment box",
+    "notes": "Count is an estimate from the photo. Size judged from the photo, measure one.",
+    "source": "",
+    "tags": [
+      "led",
+      "5mm",
+      "red",
+      "through-hole",
+      "indicator"
+    ],
+    "specs": {
+      "color": "red",
+      "size": "5 mm (assumed)",
+      "type": "diffused, through-hole"
+    },
+    "photo": "led-5mm-red.jpg",
+    "confidence": "medium",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-fddcfd78",
+    "name": "5 mm yellow LED",
+    "category": "LED",
+    "quantity": 20,
+    "description": "Diffused yellow through-hole LEDs from the assorted LED box",
+    "location": "LED assortment box",
+    "notes": "Count is an estimate from the photo. Size judged from the photo, measure one.",
+    "source": "",
+    "tags": [
+      "led",
+      "5mm",
+      "yellow",
+      "through-hole",
+      "indicator"
+    ],
+    "specs": {
+      "color": "yellow",
+      "size": "5 mm (assumed)",
+      "type": "diffused, through-hole"
+    },
+    "photo": "led-5mm-yellow.jpg",
+    "confidence": "medium",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-73d9fc98",
+    "name": "5 mm green LED",
+    "category": "LED",
+    "quantity": 20,
+    "description": "Diffused green through-hole LEDs from the assorted LED box",
+    "location": "LED assortment box",
+    "notes": "Count is an estimate from the photo. Size judged from the photo, measure one.",
+    "source": "",
+    "tags": [
+      "led",
+      "5mm",
+      "green",
+      "through-hole",
+      "indicator"
+    ],
+    "specs": {
+      "color": "green",
+      "size": "5 mm (assumed)",
+      "type": "diffused, through-hole"
+    },
+    "photo": "led-5mm-green.jpg",
+    "confidence": "medium",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-c705bc34",
+    "name": "5 mm blue LED",
+    "category": "LED",
+    "quantity": 20,
+    "description": "Diffused blue through-hole LEDs from the assorted LED box",
+    "location": "LED assortment box",
+    "notes": "Count is an estimate from the photo. Size judged from the photo, measure one.",
+    "source": "",
+    "tags": [
+      "led",
+      "5mm",
+      "blue",
+      "through-hole",
+      "indicator"
+    ],
+    "specs": {
+      "color": "blue",
+      "size": "5 mm (assumed)",
+      "type": "diffused, through-hole"
+    },
+    "photo": "led-5mm-blue.jpg",
+    "confidence": "medium",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-d836c18f",
+    "name": "5 mm orange LED",
+    "category": "LED",
+    "quantity": 15,
+    "description": "Diffused orange through-hole LEDs from the assorted LED box",
+    "location": "LED assortment box",
+    "notes": "Count is an estimate from the photo. Size judged from the photo, measure one.",
+    "source": "",
+    "tags": [
+      "led",
+      "5mm",
+      "orange",
+      "through-hole",
+      "indicator"
+    ],
+    "specs": {
+      "color": "orange",
+      "size": "5 mm (assumed)",
+      "type": "diffused, through-hole"
+    },
+    "photo": "led-5mm-orange.jpg",
+    "confidence": "medium",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-adadaabb",
+    "name": "Water-clear LEDs (assorted box, 5 compartments)",
+    "category": "LED",
+    "quantity": 100,
+    "description": "Five compartments of LEDs with clear lenses in the assorted LED box, left column (photo shows the whole box; the clear LEDs are the left column)",
+    "location": "LED assortment box",
+    "notes": "Count is an estimate from the photo. Clear lens hides the real colour. Light one up to find out, there are probably white and possibly other colours in the 5 compartments.",
+    "source": "",
+    "tags": [
+      "led",
+      "clear",
+      "white",
+      "through-hole"
+    ],
+    "specs": {
+      "lens": "water clear",
+      "size": "5 mm (assumed)",
+      "color": "unknown (white or other)"
+    },
+    "photo": "led-box-clear.jpg",
     "confidence": "low",
     "added": "2026-12-03"
   }
