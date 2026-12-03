@@ -506,7 +506,7 @@
       "material": "black coated steel"
     },
     "photo": "nema17-motor-bracket.jpg",
-    "confidence": "medium",
+    "confidence": "high",
     "added": "2026-12-03"
   },
   {
@@ -530,7 +530,7 @@
       "adjustable": "yes (trimmer)"
     },
     "photo": "boost-converters.jpg",
-    "confidence": "medium",
+    "confidence": "high",
     "added": "2026-12-03"
   },
   {
@@ -634,7 +634,7 @@
       "terminals": "screw"
     },
     "photo": "toggle-large.jpg",
-    "confidence": "medium",
+    "confidence": "high",
     "added": "2026-12-03"
   },
   {
@@ -656,7 +656,7 @@
       "pins": "3"
     },
     "photo": "toggle-mini.jpg",
-    "confidence": "medium",
+    "confidence": "high",
     "added": "2026-12-03"
   },
   {
@@ -754,7 +754,7 @@
       "pins": "GND, VCC, SCL, SDA"
     },
     "photo": "oled.jpg",
-    "confidence": "medium",
+    "confidence": "high",
     "added": "2026-12-03"
   },
   {
@@ -1198,6 +1198,404 @@
     },
     "photo": "pump.jpg",
     "confidence": "high",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-1633ba17",
+    "name": "1N4001 rectifier diode",
+    "category": "Diode",
+    "quantity": 20,
+    "description": "General purpose rectifier diode, 1 A, from the assorted diode box",
+    "location": "Diode assortment box",
+    "notes": "Quantity taken from the box label (20 pcs); the box is partly used if you have taken some out.",
+    "source": "",
+    "tags": [
+      "diode",
+      "rectifier",
+      "1n4001",
+      "through-hole"
+    ],
+    "specs": {
+      "type": "rectifier",
+      "voltage": "50 V (max reverse)",
+      "current": "1 A",
+      "package": "DO-41 (axial)"
+    },
+    "photo": "diode-assortment-box.jpg",
+    "confidence": "high",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-a742cb00",
+    "name": "1N4002 rectifier diode",
+    "category": "Diode",
+    "quantity": 20,
+    "description": "General purpose rectifier diode, 1 A, from the assorted diode box",
+    "location": "Diode assortment box",
+    "notes": "Quantity taken from the box label (20 pcs); the box is partly used if you have taken some out.",
+    "source": "",
+    "tags": [
+      "diode",
+      "rectifier",
+      "1n4002",
+      "through-hole"
+    ],
+    "specs": {
+      "type": "rectifier",
+      "voltage": "100 V (max reverse)",
+      "current": "1 A",
+      "package": "DO-41 (axial)"
+    },
+    "photo": "diode-assortment-box.jpg",
+    "confidence": "high",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-66bdb9ef",
+    "name": "1N4003 rectifier diode",
+    "category": "Diode",
+    "quantity": 20,
+    "description": "General purpose rectifier diode, 1 A, from the assorted diode box",
+    "location": "Diode assortment box",
+    "notes": "Quantity taken from the box label (20 pcs); the box is partly used if you have taken some out.",
+    "source": "",
+    "tags": [
+      "diode",
+      "rectifier",
+      "1n4003",
+      "through-hole"
+    ],
+    "specs": {
+      "type": "rectifier",
+      "voltage": "200 V (max reverse)",
+      "current": "1 A",
+      "package": "DO-41 (axial)"
+    },
+    "photo": "diode-assortment-box.jpg",
+    "confidence": "high",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-343c6b01",
+    "name": "1N4004 rectifier diode",
+    "category": "Diode",
+    "quantity": 20,
+    "description": "General purpose rectifier diode, 1 A, from the assorted diode box",
+    "location": "Diode assortment box",
+    "notes": "Quantity taken from the box label (20 pcs); the box is partly used if you have taken some out.",
+    "source": "",
+    "tags": [
+      "diode",
+      "rectifier",
+      "1n4004",
+      "through-hole"
+    ],
+    "specs": {
+      "type": "rectifier",
+      "voltage": "400 V (max reverse)",
+      "current": "1 A",
+      "package": "DO-41 (axial)"
+    },
+    "photo": "diode-assortment-box.jpg",
+    "confidence": "high",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-932f9fa3",
+    "name": "1N4005 rectifier diode",
+    "category": "Diode",
+    "quantity": 20,
+    "description": "General purpose rectifier diode, 1 A, from the assorted diode box",
+    "location": "Diode assortment box",
+    "notes": "Quantity taken from the box label (20 pcs); the box is partly used if you have taken some out.",
+    "source": "",
+    "tags": [
+      "diode",
+      "rectifier",
+      "1n4005",
+      "through-hole"
+    ],
+    "specs": {
+      "type": "rectifier",
+      "voltage": "600 V (max reverse)",
+      "current": "1 A",
+      "package": "DO-41 (axial)"
+    },
+    "photo": "diode-assortment-box.jpg",
+    "confidence": "high",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-9217a535",
+    "name": "1N4006 rectifier diode",
+    "category": "Diode",
+    "quantity": 20,
+    "description": "General purpose rectifier diode, 1 A, from the assorted diode box",
+    "location": "Diode assortment box",
+    "notes": "Quantity taken from the box label (20 pcs); the box is partly used if you have taken some out.",
+    "source": "",
+    "tags": [
+      "diode",
+      "rectifier",
+      "1n4006",
+      "through-hole"
+    ],
+    "specs": {
+      "type": "rectifier",
+      "voltage": "800 V (max reverse)",
+      "current": "1 A",
+      "package": "DO-41 (axial)"
+    },
+    "photo": "diode-assortment-box.jpg",
+    "confidence": "high",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-1474a44f",
+    "name": "1N4007 rectifier diode",
+    "category": "Diode",
+    "quantity": 20,
+    "description": "General purpose rectifier diode, 1 A, from the assorted diode box",
+    "location": "Diode assortment box",
+    "notes": "Quantity taken from the box label (20 pcs); the box is partly used if you have taken some out.",
+    "source": "",
+    "tags": [
+      "diode",
+      "rectifier",
+      "1n4007",
+      "through-hole"
+    ],
+    "specs": {
+      "type": "rectifier",
+      "voltage": "1000 V (max reverse)",
+      "current": "1 A",
+      "package": "DO-41 (axial)"
+    },
+    "photo": "diode-assortment-box.jpg",
+    "confidence": "high",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-3e2affb9",
+    "name": "1N5817 Schottky diode",
+    "category": "Diode",
+    "quantity": 20,
+    "description": "Schottky diode, 1 A, from the assorted diode box",
+    "location": "Diode assortment box",
+    "notes": "Quantity taken from the box label (20 pcs); the box is partly used if you have taken some out.",
+    "source": "",
+    "tags": [
+      "diode",
+      "schottky",
+      "1n5817",
+      "through-hole"
+    ],
+    "specs": {
+      "type": "Schottky",
+      "voltage": "20 V (max reverse)",
+      "current": "1 A",
+      "package": "DO-41 (axial)"
+    },
+    "photo": "diode-assortment-box.jpg",
+    "confidence": "high",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-cea1091d",
+    "name": "1N5818 Schottky diode",
+    "category": "Diode",
+    "quantity": 20,
+    "description": "Schottky diode, 1 A, from the assorted diode box",
+    "location": "Diode assortment box",
+    "notes": "Quantity taken from the box label (20 pcs); the box is partly used if you have taken some out.",
+    "source": "",
+    "tags": [
+      "diode",
+      "schottky",
+      "1n5818",
+      "through-hole"
+    ],
+    "specs": {
+      "type": "Schottky",
+      "voltage": "30 V (max reverse)",
+      "current": "1 A",
+      "package": "DO-41 (axial)"
+    },
+    "photo": "diode-assortment-box.jpg",
+    "confidence": "high",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-08b5151f",
+    "name": "1N5819 Schottky diode",
+    "category": "Diode",
+    "quantity": 20,
+    "description": "Schottky diode, 1 A, from the assorted diode box",
+    "location": "Diode assortment box",
+    "notes": "Quantity taken from the box label (20 pcs); the box is partly used if you have taken some out.",
+    "source": "",
+    "tags": [
+      "diode",
+      "schottky",
+      "1n5819",
+      "through-hole"
+    ],
+    "specs": {
+      "type": "Schottky",
+      "voltage": "40 V (max reverse)",
+      "current": "1 A",
+      "package": "DO-41 (axial)"
+    },
+    "photo": "diode-assortment-box.jpg",
+    "confidence": "high",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-0f9960b1",
+    "name": "10 kΩ linear potentiometer (B10K) with knob",
+    "category": "Potentiometer",
+    "quantity": 5,
+    "description": "Rotary potentiometers marked B10K, each with a black aluminium knob",
+    "location": "",
+    "notes": "Shaft is knurled with a flat; the knobs came with the pots.",
+    "source": "",
+    "tags": [
+      "potentiometer",
+      "10k",
+      "b10k",
+      "knob",
+      "analog"
+    ],
+    "specs": {
+      "resistance": "10 kΩ",
+      "taper": "linear (B)",
+      "type": "rotary, 3 pins",
+      "knob": "black aluminium"
+    },
+    "photo": "potentiometers-b10k.jpg",
+    "confidence": "high",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-708a3b55",
+    "name": "HX711 load cell amplifier module",
+    "category": "Module",
+    "quantity": 3,
+    "description": "24-bit ADC boards for load cells / strain gauges, in anti-static bags (header pins included, not soldered)",
+    "location": "",
+    "notes": "Quantity 3 = three bags in the photo.",
+    "source": "",
+    "tags": [
+      "hx711",
+      "load cell",
+      "scale",
+      "weight",
+      "adc",
+      "amplifier"
+    ],
+    "specs": {
+      "chip": "HX711",
+      "interface": "2-wire (DT, SCK)",
+      "load cell pins": "E+ E- A+ A- B+ B-",
+      "pins": "GND, DT, SCK, VCC"
+    },
+    "photo": "hx711-modules.jpg",
+    "confidence": "high",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-45cc80ae",
+    "name": "608ZZ ball bearings (8x22x7 mm)",
+    "category": "Mechanical",
+    "quantity": 31,
+    "description": "Shielded miniature ball bearings in three plastic tubes, plus one loose",
+    "location": "",
+    "notes": "Count is an estimate (about 10 per tube, 3 tubes, plus 1 loose). Size judged from appearance - measure one.",
+    "source": "",
+    "tags": [
+      "bearing",
+      "608",
+      "608zz",
+      "skate bearing",
+      "mechanical"
+    ],
+    "specs": {
+      "size": "8 x 22 x 7 mm (608ZZ, assumed)",
+      "type": "deep groove, metal shield"
+    },
+    "photo": "bearings-608zz-tubes.jpg",
+    "confidence": "medium",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-43ab2030",
+    "name": "Assorted sealed ball bearings",
+    "category": "Mechanical",
+    "quantity": 8,
+    "description": "Bag of rubber-sealed bearings of different sizes (black seals, one red seal, one open)",
+    "location": "",
+    "notes": "Sizes are mixed and unknown, count is a rough estimate. Sort and measure when needed.",
+    "source": "",
+    "tags": [
+      "bearing",
+      "2rs",
+      "sealed",
+      "mechanical",
+      "assorted"
+    ],
+    "specs": {
+      "type": "deep groove, rubber sealed (2RS)",
+      "sizes": "mixed"
+    },
+    "photo": "bearings-sealed-assorted.jpg",
+    "confidence": "low",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-7fded1d4",
+    "name": "Neodymium disc magnets (thicker)",
+    "category": "Magnet",
+    "quantity": 130,
+    "description": "Small nickel-plated round magnets, two long stacks in the photo",
+    "location": "",
+    "notes": "Count is a rough estimate from the stacks (about 65 each). Measure diameter and thickness.",
+    "source": "",
+    "tags": [
+      "magnet",
+      "neodymium",
+      "disc"
+    ],
+    "specs": {
+      "shape": "disc",
+      "material": "neodymium (assumed)",
+      "size": "unknown"
+    },
+    "photo": "magnets-neodymium-thick.jpg",
+    "confidence": "medium",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "item-f6fef2db",
+    "name": "Neodymium disc magnets (thin)",
+    "category": "Magnet",
+    "quantity": 160,
+    "description": "Very thin round magnets, long stack in the photo",
+    "location": "",
+    "notes": "Count is a very rough estimate and the photo is cut off at the edge. Measure and recount.",
+    "source": "",
+    "tags": [
+      "magnet",
+      "neodymium",
+      "disc",
+      "thin"
+    ],
+    "specs": {
+      "shape": "disc",
+      "material": "neodymium (assumed)",
+      "size": "unknown, thinner than the other set"
+    },
+    "photo": "magnets-neodymium-thin.jpg",
+    "confidence": "low",
     "added": "2026-12-03"
   }
 ]
